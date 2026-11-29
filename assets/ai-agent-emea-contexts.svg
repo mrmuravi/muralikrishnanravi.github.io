@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title description">
+  <title id="title">EMEA governance: shared foundations, local context</title>
+  <desc id="description">A common governance foundation connects to separate European Union, United Kingdom, and Middle East and Africa reviews. Each agent deployment then receives a country- and use-case-specific assessment.</desc>
+  <defs>
+    <linearGradient id="header" x1="0" x2="1">
+      <stop stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#344b9b"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#8492b5"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="760" rx="18" fill="#f8fafc"/>
+  <text x="600" y="52" text-anchor="middle" fill="#1f2328" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700">One EMEA strategy, different local contexts</text>
+
+  <rect x="54" y="82" width="1092" height="128" rx="16" fill="#edf2ff" stroke="#c8d4f1" stroke-width="2"/>
+  <text x="82" y="116" fill="#1e3a8a" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">SHARED GOVERNANCE FOUNDATION</text>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+    <rect x="82" y="136" width="238" height="48" rx="12" fill="#fff" stroke="#d7dfef"/>
+    <text x="201" y="166" fill="#263451" font-size="18" font-weight="600">Clear business purpose</text>
+    <rect x="350" y="136" width="238" height="48" rx="12" fill="#fff" stroke="#d7dfef"/>
+    <text x="469" y="166" fill="#263451" font-size="18" font-weight="600">Accountable owner</text>
+    <rect x="618" y="136" width="238" height="48" rx="12" fill="#fff" stroke="#d7dfef"/>
+    <text x="737" y="166" fill="#263451" font-size="18" font-weight="600">Evidence &amp; monitoring</text>
+    <rect x="886" y="136" width="232" height="48" rx="12" fill="#fff" stroke="#d7dfef"/>
+    <text x="1002" y="166" fill="#263451" font-size="18" font-weight="600">Human oversight</text>
+  </g>
+
+  <g fill="none" stroke="#8492b5" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M600 210V232H232V258"/>
+    <path d="M600 210V258"/>
+    <path d="M600 210V232H968V258"/>
+  </g>
+
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="54" y="268" width="344" height="248" rx="16" fill="#fff" stroke="#c8d4f1" stroke-width="2"/>
+    <path d="M70 268h312a16 16 0 0 1 16 16v54H54v-54a16 16 0 0 1 16-16z" fill="#eaf0ff"/>
+    <circle cx="92" cy="309" r="20" fill="#1e3a8a"/>
+    <text x="92" y="316" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">EU</text>
+    <text x="124" y="305" fill="#1f2328" font-size="20" font-weight="700">European Union</text>
+    <text x="78" y="370" fill="#374151" font-size="18" font-weight="600">Check the applicable EU framework</text>
+    <text x="78" y="402" fill="#596579" font-size="18">• AI system role and risk category</text>
+    <text x="78" y="430" fill="#596579" font-size="18">• Data protection and transfers</text>
+    <text x="78" y="458" fill="#596579" font-size="18">• Member-state and sector context</text>
+    <text x="78" y="490" fill="#1e3a8a" font-size="15" font-weight="600">Applicability depends on intended use</text>
+
+    <rect x="428" y="268" width="344" height="248" rx="16" fill="#fff" stroke="#c8d4f1" stroke-width="2"/>
+    <path d="M444 268h312a16 16 0 0 1 16 16v54H428v-54a16 16 0 0 1 16-16z" fill="#edf6f5"/>
+    <circle cx="466" cy="309" r="20" fill="#18756f"/>
+    <text x="466" y="316" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">UK</text>
+    <text x="498" y="305" fill="#1f2328" font-size="20" font-weight="700">United Kingdom</text>
+    <text x="452" y="370" fill="#374151" font-size="18" font-weight="600">Check UK-specific obligations</text>
+    <text x="452" y="402" fill="#596579" font-size="18">• Data and privacy requirements</text>
+    <text x="452" y="430" fill="#596579" font-size="18">• Regulator and sector guidance</text>
+    <text x="452" y="458" fill="#596579" font-size="18">• Workforce and user impacts</text>
+    <text x="452" y="490" fill="#18756f" font-size="15" font-weight="600">Do not assume EU rules apply unchanged</text>
+
+    <rect x="802" y="268" width="344" height="248" rx="16" fill="#fff" stroke="#c8d4f1" stroke-width="2"/>
+    <path d="M818 268h312a16 16 0 0 1 16 16v54H802v-54a16 16 0 0 1 16-16z" fill="#fff4e8"/>
+    <circle cx="840" cy="309" r="20" fill="#a75b17"/>
+    <path d="M830 310h20M833 304l7-6 7 6M834 316h12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="872" y="305" fill="#1f2328" font-size="20" font-weight="700">Middle East &amp; Africa</text>
+    <text x="826" y="370" fill="#374151" font-size="18" font-weight="600">Assess country by country</text>
+    <text x="826" y="402" fill="#596579" font-size="18">• National laws and regulators</text>
+    <text x="826" y="430" fill="#596579" font-size="18">• Data location and language</text>
+    <text x="826" y="458" fill="#596579" font-size="18">• Sector and local operating norms</text>
+    <text x="826" y="490" fill="#a75b17" font-size="15" font-weight="600">Not a single uniform legal regime</text>
+  </g>
+
+  <g fill="none" stroke="#8492b5" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M226 516V546H600V566"/>
+    <path d="M600 516V566"/>
+    <path d="M974 516V546H600V566"/>
+  </g>
+
+  <rect x="54" y="578" width="1092" height="124" rx="16" fill="url(#header)"/>
+  <text x="600" y="616" text-anchor="middle" fill="#dbeafe" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">DEPLOYMENT-SPECIFIC REVIEW</text>
+  <text x="600" y="650" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="600">Map every use case by jurisdiction, purpose, data, affected people and sector</text>
+  <text x="600" y="678" text-anchor="middle" fill="#dbeafe" font-family="Inter,Arial,sans-serif" font-size="15">Shared controls provide consistency; local review determines what applies.</text>
+</svg>

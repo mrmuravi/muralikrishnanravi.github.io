@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #1f2328; background: #fff; }
@@ -27,7 +28,8 @@
     body > header { border-bottom: 1px solid #f3f4f6; }
     main { max-width: 800px; margin: auto; padding: clamp(40px, 7vw, 72px) 24px 80px; }
     .eyebrow { color: #1e3a8a; text-transform: uppercase; letter-spacing: .15em; font-size: 12px; font-weight: 600; }
-    h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -.045em; line-height: 1.12; margin: 20px 0; }
+    article > header .eyebrow { margin: 0 0 12px; }
+    article > header h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); font-weight: 800; letter-spacing: -.045em; line-height: 1.12; margin: 0 0 18px; }
     h2 { font-size: 25px; line-height: 1.35; letter-spacing: -.025em; color: #1f2328; margin: 42px 0 16px; }
     h3 { font-size: 20px; line-height: 1.4; color: #1f2328; margin: 28px 0 10px; }
     .intro { font-size: 21px; line-height: 1.65; color: #4b5563; }
@@ -37,8 +39,8 @@
     .hero-figure figcaption { margin-top: 10px; color: #6b7280; font-size: 14px; line-height: 1.6; }
     .body { font-size: 18px; line-height: 1.78; color: #374151; }
     .body > p { max-width: 70ch; margin: 0 0 1.15em; }
-    .body h2 { scroll-margin-top: 24px; margin: 2.1em 0 .65em; }
-    .body h3 { margin: 1.7em 0 .55em; }
+    .body h2 { font-size: 25px; font-weight: 700; line-height: 1.35; letter-spacing: -.025em; color: #1f2328; scroll-margin-top: 24px; margin: 2.1em 0 .65em; }
+    .body h3 { font-size: 20px; font-weight: 600; line-height: 1.4; color: #1f2328; margin: 1.7em 0 .55em; }
     strong { color: #1f2328; }
     ul, ol { padding-left: 24px; }
     .body > ul, .body > ol { margin: 1em 0 1.5em; }
@@ -105,6 +107,24 @@
         <a href="mailto:?subject=AI%20Agent%20Visibility%20to%20Business%20Value%20-%20EMEA&amp;body=https%3A%2F%2Fmuralikrishnanravi.github.io%2Fblogs%2Fai-agent-visibility-business-value-emea.html" aria-label="Share by email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
         <span class="share-status" role="status" aria-live="polite"></span>
       </div>
+      <section class="my-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-7" aria-labelledby="snapshot-heading">
+        <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-blue-900">Executive snapshot</p>
+        <h2 id="snapshot-heading" class="m-0 mb-5 text-2xl font-bold tracking-tight text-slate-900">Three tests for responsible agent value</h2>
+        <div class="grid gap-4 md:grid-cols-3">
+          <div class="rounded-xl border border-slate-200 bg-white p-5">
+            <p class="mb-2 text-sm font-semibold text-slate-900">Connect activity to outcomes</p>
+            <p class="m-0 text-sm leading-6 text-slate-600">Link each agent run to a workflow, a business owner and a measurable result.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-5">
+            <p class="mb-2 text-sm font-semibold text-slate-900">Count the full cost</p>
+            <p class="m-0 text-sm leading-6 text-slate-600">Include inference, oversight, rework, integration and the risk of errors—not just tasks completed.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-5">
+            <p class="mb-2 text-sm font-semibold text-slate-900">Scale only with evidence</p>
+            <p class="m-0 text-sm leading-6 text-slate-600">Keep actions bounded and account for local laws, languages and human review before expanding autonomy.</p>
+          </div>
+        </div>
+      </section>
       <div class="body">
         <div class="note"><strong>Research note.</strong> This is an independent, analyst-style industry briefing, not a Gartner publication or endorsement. It synthesizes public research and regulatory material available on 24 November 2026. Market figures below retain their original source, scope and limitations.</div>
 
@@ -207,6 +227,10 @@
 
         <h2 id="emea-contexts">5. EMEA is a portfolio of regulatory and operating contexts</h2>
         <p>EMEA is a commercial region, not one legal regime. A group may operate under EU law, UK rules, and distinct national laws across the Middle East and Africa. Data residency, labor practices, language, procurement, sector rules and regulator expectations vary. A regional control framework can provide a common baseline, but country and use-case applicability still needs legal and compliance review.</p>
+        <figure class="visual-figure">
+          <img src="../assets/ai-agent-emea-contexts.svg" alt="Conceptual diagram: a shared governance baseline branches into separate European Union, United Kingdom, and Middle East and Africa reviews, then converges on a deployment-specific assessment." loading="lazy" decoding="async" />
+          <figcaption>Use shared governance foundations, but assess each deployment against its countries, purpose, data, affected people and sector. This is a conceptual guide, not a summary of legal requirements.</figcaption>
+        </figure>
         <p>For the EU, the European Commission’s current AI Act page states that the Act became applicable on 2 August 2026 with exceptions. The Commission also reports that the AI Omnibus entered into force on 27 July 2026: it sets 2 December 2027 for rules on high-risk systems in specified sensitive areas and 2 August 2028 for high-risk systems integrated into regulated products. The same page describes AI-generated content transparency requirements applying from August 2026 and GPAI obligations from August 2025.<sup><a href="#source-4">[4]</a></sup></p>
         <p>These dates do not mean every agent is automatically high-risk, nor that an agent is exempt if it is not marketed as one. Classification follows the system, intended purpose, role in the workflow and applicable law. Organizations should assess provider/deployer responsibilities and applicable requirements for each use, and verify the current legal text and implementation guidance before relying on a timeline.<sup><a href="#source-4">[4]</a><a href="#source-5">[5]</a></sup></p>
         <p>The operational implication is to make governance evidence part of the product design: identify the accountable entity, maintain system and use-case records, log actions proportionately, define human oversight, evaluate accuracy and robustness, and establish incident and change processes where required. GDPR and sector-specific obligations remain relevant independently; AI Act compliance is not a substitute for them.</p>
