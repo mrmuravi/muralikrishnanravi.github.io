@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mystery of Quantum Physics - Superposition | Muralikrishnan Ravi</title>
+  <meta name="description" content="Learn what quantum superposition means, how particles can occupy combinations of states and why measurement produces a definite result." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/blogs/quantum-superposition.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Mystery of Quantum Physics - Superposition" />
+  <meta property="og:description" content="A clear guide to one of the central ideas in quantum physics." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/blogs/quantum-superposition.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #1f2328; background: #fff; }
+    a { color: #1e3a8a; text-underline-offset: 4px; }
+    a:hover { color: #172554; }
+    a:focus-visible { outline: 2px solid #1e3a8a; outline-offset: 5px; }
+    nav { max-width: 1024px; margin: auto; padding: 22px 24px; display: flex; justify-content: space-between; gap: 24px; }
+    nav a { text-decoration: none; font-size: 14px; }
+    .brand { font-weight: 600; color: #1f2328; }
+    body > header { border-bottom: 1px solid #f3f4f6; }
+    main { max-width: 760px; margin: auto; padding: 72px 24px 80px; }
+    .eyebrow { color: #1e3a8a; text-transform: uppercase; letter-spacing: .15em; font-size: 12px; font-weight: 600; }
+    h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -.045em; line-height: 1.12; margin: 20px 0; }
+    .intro { font-size: 21px; line-height: 1.65; color: #4b5563; }
+    .meta { font-size: 14px; color: #6b7280; margin: 24px 0 48px; }
+    .body { font-size: 18px; line-height: 1.85; color: #374151; }
+    h2 { font-size: 25px; line-height: 1.35; letter-spacing: -.025em; color: #1f2328; margin: 42px 0 16px; }
+    strong { color: #1f2328; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 12px; }
+    .callout { background: #eff3ff; border-left: 3px solid #1e3a8a; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 32px 0; }
+    .equation { margin: 28px 0; padding: 18px 20px; border: 1px solid #e5e7eb; border-radius: 12px; text-align: center; font-family: Georgia, serif; font-size: 24px; color: #172554; }
+    figure { margin: 36px 0 44px; }
+    figure img { width: 100%; height: auto; display: block; border: 1px solid #e5e7eb; border-radius: 12px; }
+    figcaption { margin-top: 10px; font-size: 13px; line-height: 1.6; color: #6b7280; }
+    .tech-list li { display: flex; align-items: flex-start; gap: 12px; }
+    .tech-icon { width: 30px; height: 30px; flex: 0 0 30px; margin-top: 4px; }
+    .sources { border-top: 1px solid #e5e7eb; margin-top: 48px; font-size: 14px; line-height: 1.8; }
+    .sources li { margin-bottom: 12px; }
+    .share-actions { display: flex; align-items: center; gap: 10px; margin: -30px 0 44px; }
+    .share-actions button, .share-actions a { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #e5e7eb; border-radius: 50%; background: #fff; color: #4b5563; text-decoration: none; cursor: pointer; }
+    .share-actions button:hover, .share-actions a:hover { border-color: #1e3a8a; color: #1e3a8a; background: #eff3ff; }
+    .share-actions svg { width: 17px; height: 17px; }
+    .share-status { font-size: 12px; color: #6b7280; }
+    footer { border-top: 1px solid #f3f4f6; padding: 32px 24px; text-align: center; font-size: 14px; color: #6b7280; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 16px; top: 16px; padding: 12px; background: white; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to article</a>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#1e3a8a">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All blogs</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article aria-labelledby="post-title">
+      <header>
+        <p class="eyebrow">Quantum Physics</p>
+        <h1 id="post-title">Mystery of Quantum Physics - Superposition</h1>
+        <p class="intro">At the scale of atoms and particles, nature does not always behave like a tiny world following ordinary everyday rules. One of its most striking features is quantum superposition: the ability of a system to be described by a combination of several possible states.</p>
+        <p class="meta">By Muralikrishnan Ravi · <time datetime="2026-11-29">29 November 2026</time></p>
+      </header>
+      <figure>
+        <img src="../assets/quantum-superposition-hero.svg" alt="Mystical quantum particles and overlapping probability clouds" />
+        <figcaption>A particle's superposed state is a combination of possible outcomes, not an ordinary visible mixture of definite particles.</figcaption>
+      </figure>
+      <div class="share-actions" aria-label="Share this article">
+        <button type="button" class="share-button" aria-label="Share article" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.1M8.7 13.3l6.6 4.1"/></svg></button>
+        <a href="mailto:?subject=Mystery%20of%20Quantum%20Physics%20-%20Superposition&amp;body=https%3A%2F%2Fmuralikrishnanravi.github.io%2Fblogs%2Fquantum-superposition.html" aria-label="Share by email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        <span class="share-status" role="status" aria-live="polite"></span>
+      </div>
+      <div class="body">
+        <p>“A particle can be in two states at once” is a useful headline, but it needs care. A quantum particle is not a coin hiding a secret choice between heads and tails. Instead, its state can represent a <strong>coherent combination</strong> of the alternatives. The relative amounts and phases of those alternatives affect what may be observed.</p>
+
+        <h2>The simplest example: spin</h2>
+        <p>Consider an electron's spin measured along one axis. The measurement has two possible outcomes, often labelled <strong>spin-up</strong> and <strong>spin-down</strong>. A prepared electron can be in a superposition:</p>
+        <div class="equation" aria-label="State equals spin up plus spin down over square root of two">|ψ〉 = (|↑〉 + |↓〉) / √2</div>
+        <figure>
+          <img src="../assets/quantum-spin-superposition.svg" alt="Diagram comparing spin-up and spin-down states joined into a superposition" />
+          <figcaption>Equal superposition gives a spin measurement two possible outcomes with equal probability.</figcaption>
+        </figure>
+        <p>This expression does not usually mean that the electron has already selected an outcome and that we are merely ignorant of it. It means that the electron has a quantum state from which either result can emerge in a measurement.</p>
+
+        <h2>What happens when we measure?</h2>
+        <p>For the equal superposition above, an ideal spin measurement gives up or down with equal probability. The act of measurement produces a definite result, and the system's subsequent state is described by the outcome that was obtained.</p>
+        <p>Probability is fundamental to the standard quantum description, not just a result of poor instruments. We can precisely predict probability distributions by preparing and repeating experiments, even if we cannot predict one isolated outcome with certainty.</p>
+
+        <aside class="callout" aria-label="Key distinction">Superposition describes a system before a measurement. It is not simply “two ordinary states happening inside the particle at once” in a classical sense.</aside>
+
+        <h2>The double-slit experiment</h2>
+        <p>One of the clearest demonstrations uses particles sent through a barrier with two slits. If no attempt is made to determine which slit each particle takes, an interference pattern can build up after many particles arrive. The pattern is evidence that alternatives in the quantum state remain able to interfere with one another.</p>
+        <figure>
+          <img src="../assets/quantum-double-slit.svg" alt="Double-slit diagram showing quantum paths, interference bands and a detector" />
+          <figcaption>When which-path information is absent, overlapping alternatives produce an interference pattern.</figcaption>
+        </figure>
+        <p>Place a detector that reliably determines the path, and the interference disappears. The act of obtaining path information changes the experiment. It does not require a conscious observer; interaction with a measuring system can produce the relevant change.</p>
+
+        <h2>Why phases matter</h2>
+        <p>Superposition is more than a set of choices. The alternatives carry <strong>quantum amplitudes</strong> that can add or cancel. Same-sign contributions can reinforce, while opposite-phase contributions can cancel. This is why the precise arrangement of amplitudes changes the possible outcomes.</p>
+        <p>That idea is one reason quantum computing is powerful. A quantum computer can manipulate amplitudes across many computational states, using interference to suppress incorrect paths and amplify useful results. It does not simply try every answer simultaneously in the classical sense.</p>
+
+        <h2>Superposition is not ordinary uncertainty</h2>
+        <p>A shuffled card under a cup may appear unknown while there is a definite card in place. Quantum uncertainty is more subtle: before measurement, superposed alternatives can produce interference that ordinary hidden choices cannot explain in the same way.</p>
+        <p>This distinction was central to debates involving Niels Bohr, Albert Einstein and later Bell's theorem. It is also why “many worlds,” “pilot waves” and “collapse” remain interpretations of the formalism rather than settled everyday descriptions.</p>
+
+        <h2>What destroys superposition?</h2>
+        <p>The loss of coherent phase relationships is called <strong>decoherence</strong>. It happens when a quantum system interacts with its environment: stray light, temperature, vibration or nearby matter can record information and spread it beyond practical control.</p>
+        <figure>
+          <img src="../assets/quantum-decoherence.svg" alt="Diagram showing coherent quantum alternatives interacting with the environment and becoming mixed" />
+          <figcaption>Environmental interaction spreads phase information into the surroundings and suppresses visible interference.</figcaption>
+        </figure>
+        <p>Decoherence explains why superposition is difficult to observe in a cat, car or cup, even though quantum behaviour governs the atoms inside them. Large objects interact constantly with their surroundings, making interference extremely difficult to preserve and detect.</p>
+
+        <h2>Why it matters</h2>
+        <p>Superposition is not merely a philosophical mystery. It is used in technologies and experiments such as:</p>
+        <ul class="tech-list">
+          <li>
+            <svg class="tech-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="9" y="9" width="14" height="14" rx="3" fill="#eff3ff" stroke="#1e3a8a"/>
+              <circle cx="16" cy="16" r="3" fill="#bfcaff" stroke="#1e3a8a"/>
+              <path d="M16 9V5M16 23v4M9 16H5M23 16h4M11 11l-3-3M21 11l3-3M11 21l-3 3M21 21l3 3" stroke="#1e3a8a" stroke-linecap="round"/>
+              <circle cx="16" cy="16" r="1" fill="#1e3a8a" stroke="none"/>
+            </svg>
+            <span><strong>Quantum computing:</strong> interference and entanglement help specific algorithms explore and combine computational possibilities.</span>
+          </li>
+          <li>
+            <svg class="tech-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="16" cy="16" r="11" fill="#eff3ff" stroke="#1e3a8a"/>
+              <circle cx="16" cy="16" r="6" stroke="#5b67a8"/>
+              <path d="M16 16l7-7M16 16l-5 5" stroke="#1e3a8a" stroke-linecap="round"/>
+              <circle cx="16" cy="16" r="1.5" fill="#1e3a8a" stroke="none"/>
+              <path d="M23 9l3-3M26 6l2 2" stroke="#1e3a8a" stroke-linecap="round"/>
+            </svg>
+            <span><strong>Quantum sensors:</strong> superposed states can make extremely sensitive measurements of fields and time.</span>
+          </li>
+          <li>
+            <svg class="tech-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M16 3l10 4v7c0 7-4.2 11.8-10 15-5.8-3.2-10-8-10-15V7l10-4z" fill="#eff3ff" stroke="#1e3a8a"/>
+              <circle cx="14" cy="15" r="4" stroke="#1e3a8a"/>
+              <path d="M17 18l5 5M20 21l2-2M22 23l2-2" stroke="#1e3a8a" stroke-linecap="round"/>
+              <circle cx="14" cy="15" r="1" fill="#1e3a8a" stroke="none"/>
+            </svg>
+            <span><strong>Quantum cryptography:</strong> measurement reveals interference that unauthorised observers can disturb.</span>
+          </li>
+          <li>
+            <svg class="tech-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="16" cy="18" r="9" fill="#eff3ff" stroke="#1e3a8a"/>
+              <path d="M16 18l4-5M16 18l-3 3" stroke="#1e3a8a" stroke-linecap="round"/>
+              <circle cx="16" cy="18" r="1.5" fill="#1e3a8a" stroke="none"/>
+              <path d="M11 8l-2-3M21 8l2-3M9 5h5M18 5h5" stroke="#1e3a8a" stroke-linecap="round"/>
+              <path d="M13 28h6M15 27v-1M17 27v-1" stroke="#1e3a8a" stroke-linecap="round"/>
+            </svg>
+            <span><strong>Atomic clocks:</strong> coherent quantum states support precise timekeeping.</span>
+          </li>
+        </ul>
+
+        <h2>The mystery and the method</h2>
+        <p>Quantum superposition challenges classical intuition, but it is also one of physics' most precisely tested principles. The theory does not tell us to picture particles as tiny balls with two identities. It gives us states, amplitudes and rules that predict the statistics of experiments with extraordinary accuracy.</p>
+        <p>That is the real mystery: not that nature is vague, but that reality is describable in a way that is fundamentally more relational and probabilistic than our everyday experience suggests.</p>
+      </div>
+      <section class="sources" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Sources &amp; further reading</h2>
+        <ol>
+          <li><a href="https://science.nasa.gov/resource/quantum-particles/">NASA: Quantum particles and behaviour</a>.</li>
+          <li><a href="https://home.cern/science/physics/quantum-world">CERN: Exploring the quantum world</a>.</li>
+          <li><a href="https://www.nist.gov/quantum-information">NIST: Quantum information science</a>.</li>
+          <li><a href="https://science.nasa.gov/mission/double-slit-experiment/">NASA: The double-slit experiment</a>.</li>
+          <li><a href="https://www.nobelprize.org/prizes/physics/2022/summary/">Nobel Prize: Quantum entanglement and the Bell theorem work recognised in 2022</a>.</li>
+        </ol>
+      </section>
+    </article>
+    <p style="margin-top:40px"><a href="../index.html#blogs">&larr; Back to all blogs</a></p>
+  </main>
+  <script>
+    document.querySelector('.share-button').addEventListener('click', async () => {
+      const status = document.querySelector('.share-status');
+      const data = { title: document.title, url: window.location.href };
+      if (navigator.share) {
+        try { await navigator.share(data); } catch (error) { if (error.name !== 'AbortError') status.textContent = 'Unable to share'; }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(window.location.href);
+        status.textContent = 'Link copied';
+      } else {
+        status.textContent = window.location.href;
+      }
+    });
+  </script>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>

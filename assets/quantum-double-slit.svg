@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs><linearGradient id="beam"><stop stop-color="#8fd8ff"/><stop offset=".5" stop-color="#756fff"/><stop offset="1" stop-color="#ecbaff"/></linearGradient></defs>
+  <rect width="1200" height="620" rx="16" fill="#f8fafc"/>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle" fill="#1f2328"><text x="600" y="58" font-size="28" font-weight="700">Double-slit interference</text></g>
+  <circle cx="150" cy="310" r="38" fill="#1e3a8a"/><path d="M188 310H420" stroke="url(#beam)" stroke-width="20" opacity=".55"/>
+  <rect x="420" y="80" width="26" height="460" rx="8" fill="#263451"/><rect x="420" y="220" width="26" height="72" fill="#f8fafc"/><rect x="420" y="328" width="26" height="72" fill="#f8fafc"/>
+  <g fill="none" stroke="#8177d8" stroke-width="3" opacity=".75"><path d="M446 256C620 190 790 170 980 310"/><path d="M446 364C620 430 790 450 980 310"/></g>
+  <rect x="1080" y="95" width="18" height="430" rx="8" fill="#263451"/>
+  <g fill="#7c65c8" opacity=".9">
+    <rect x="1098" y="116" width="38" height="12" rx="6"/><rect x="1098" y="148" width="30" height="12" rx="6"/><rect x="1098" y="180" width="48" height="12" rx="6"/><rect x="1098" y="212" width="26" height="12" rx="6"/><rect x="1098" y="244" width="55" height="12" rx="6"/><rect x="1098" y="276" width="34" height="12" rx="6"/><rect x="1098" y="308" width="62" height="12" rx="6"/><rect x="1098" y="340" width="36" height="12" rx="6"/><rect x="1098" y="372" width="50" height="12" rx="6"/><rect x="1098" y="404" width="28" height="12" rx="6"/><rect x="1098" y="436" width="45" height="12" rx="6"/><rect x="1098" y="468" width="31" height="12" rx="6"/>
+  </g>
+  <g font-family="Inter,Arial,sans-serif" font-size="17" fill="#4b5563" text-anchor="middle"><text x="150" y="375">SOURCE</text><text x="433" y="575">TWO SLITS</text><text x="1098" y="575">DETECTOR</text></g>
+</svg>

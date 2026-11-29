@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" rx="16" fill="#f8fafc"/>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle" fill="#1f2328"><text x="600" y="58" font-size="28" font-weight="700">Coherence to decoherence</text></g>
+  <g transform="translate(230 300)">
+    <circle r="118" fill="#eef3ff" stroke="#1e3a8a" stroke-width="3"/><circle r="70" fill="none" stroke="#6e75c8" stroke-width="3" stroke-dasharray="14 8"/><path d="M-42 0H42M0-42V42" stroke="#1e3a8a" stroke-width="3"/><circle cx="-42" cy="0" r="12" fill="#7bcfff"/><circle cx="42" cy="0" r="12" fill="#b48cff"/>
+  </g>
+  <g transform="translate(600 300)">
+    <circle r="118" fill="#f3f0ff" stroke="#675fa2" stroke-width="3"/><circle r="70" fill="none" stroke="#8b83bb" stroke-width="3" stroke-dasharray="14 8"/>
+    <g fill="#a6b9d8"><circle cx="-80" cy="-25" r="8"/><circle cx="-50" cy="-82" r="7"/><circle cx="74" cy="-55" r="9"/><circle cx="92" cy="32" r="7"/><circle cx="15" cy="86" r="8"/><circle cx="-85" cy="58" r="9"/></g>
+  </g>
+  <g transform="translate(970 300)">
+    <circle r="118" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/><circle cx="-38" cy="0" r="35" fill="#b9cbef"/><circle cx="38" cy="0" r="35" fill="#d7c6ef"/>
+  </g>
+  <g stroke="#94a3b8" stroke-width="3" fill="none"><path d="M380 300H470"/><path d="M750 300H840"/></g>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle" fill="#374151" font-size="18" font-weight="600"><text x="230" y="470">COHERENT STATE</text><text x="600" y="470">ENVIRONMENT INTERACTS</text><text x="970" y="470">DECOHERED STATE</text></g>
+</svg>

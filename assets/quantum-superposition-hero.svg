@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="74%">
+      <stop offset="0" stop-color="#243c7a"/><stop offset=".48" stop-color="#101932"/><stop offset="1" stop-color="#050816"/>
+    </radialGradient>
+    <radialGradient id="core"><stop stop-color="#fff"/><stop offset=".12" stop-color="#c4f1ff"/><stop offset=".38" stop-color="#6ec7ff"/><stop offset="1" stop-color="#7c3cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="orbit"><stop stop-color="#8bdcff"/><stop offset=".5" stop-color="#aa8cff"/><stop offset="1" stop-color="#f0b4ff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g opacity=".17" fill="#b8d4ff"><circle cx="82" cy="92" r="2"/><circle cx="1104" cy="95" r="2"/><circle cx="1042" cy="578" r="3"/><circle cx="194" cy="548" r="2"/><circle cx="934" cy="260" r="2"/><circle cx="310" cy="126" r="1.5"/></g>
+  <g fill="none" stroke="url(#orbit)" filter="url(#glow)">
+    <ellipse cx="600" cy="338" rx="330" ry="136" stroke-width="3" opacity=".55" transform="rotate(-8 600 338)"/>
+    <ellipse cx="600" cy="338" rx="282" ry="178" stroke-width="2" opacity=".42" transform="rotate(38 600 338)"/>
+    <ellipse cx="600" cy="338" rx="220" ry="260" stroke-width="2" opacity=".32" transform="rotate(72 600 338)"/>
+  </g>
+  <g filter="url(#glow)">
+    <ellipse cx="600" cy="338" rx="142" ry="90" fill="#6acfff" opacity=".10"/><ellipse cx="600" cy="338" rx="94" ry="58" fill="#9b79ff" opacity=".16"/><circle cx="600" cy="338" r="86" fill="url(#core)" opacity=".92"/>
+  </g>
+  <g fill="#fff" filter="url(#glow)">
+    <circle cx="348" cy="286" r="13"/><circle cx="826" cy="225" r="9"/><circle cx="872" cy="468" r="12"/><circle cx="300" cy="448" r="7"/><circle cx="720" cy="542" r="8"/><circle cx="795" cy="348" r="5"/>
+  </g>
+  <g fill="none" stroke="#d7bdff" stroke-width="1.5" opacity=".7">
+    <path d="M348 286C430 250 510 270 600 338"/><path d="M826 225C760 250 690 290 600 338"/><path d="M872 468C790 500 690 440 600 338"/><path d="M300 448C390 465 490 420 600 338"/>
+  </g>
+  <g fill="#dff7ff" font-family="Inter,Arial,sans-serif" text-anchor="middle"><text x="600" y="610" font-size="24" letter-spacing="8" opacity=".82">SUPERPOSITION</text></g>
+</svg>
