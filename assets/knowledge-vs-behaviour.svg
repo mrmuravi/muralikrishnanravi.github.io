@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">Knowledge and behaviour shape how we live</title>
+  <desc id="desc">Two complementary ideas, knowledge and behaviour, connect to everyday choices and character.</desc>
+  <rect width="1000" height="560" rx="22" fill="#f8fafc"/>
+  <path d="M190 270h620" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M290 270c50 0 70-76 130-76h160c60 0 80 76 130 76" fill="none" stroke="#1e3a8a" stroke-width="5"/>
+  <circle cx="270" cy="270" r="118" fill="#dbeafe" stroke="#1e3a8a" stroke-width="5"/>
+  <circle cx="730" cy="270" r="118" fill="#dcfce7" stroke="#15803d" stroke-width="5"/>
+  <text x="270" y="252" text-anchor="middle" fill="#172554" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800">KNOW</text>
+  <text x="270" y="296" text-anchor="middle" fill="#334155" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="600">understand · learn</text>
+  <text x="730" y="252" text-anchor="middle" fill="#14532d" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800">BEHAVE</text>
+  <text x="730" y="296" text-anchor="middle" fill="#334155" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="600">choose · practice</text>
+  <path d="M470 202l30-30 30 30M500 172v100" fill="none" stroke="#1e3a8a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="300" y="418" width="400" height="76" rx="18" fill="#1e3a8a"/>
+  <text x="500" y="466" text-anchor="middle" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">Choices shape character</text>
+  <path d="M500 334v74" stroke="#64748b" stroke-width="4" stroke-dasharray="9 9"/>
+</svg>
