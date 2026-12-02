@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Subduction zone and plate tectonics</title>
+  <desc id="desc">Clear cross-section showing an oceanic plate moving beneath a continental plate, with a deep ocean trench, earthquakes, rising magma and a volcanic mountain.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf3ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="mantle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fed7aa"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0l10 5-10 5z" fill="#1e3a8a"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="700" rx="20" fill="#ffffff"/>
+  <rect x="24" y="24" width="1152" height="652" rx="16" fill="url(#sky)" stroke="#dbe3ef" stroke-width="2"/>
+
+  <!-- Ocean and seafloor -->
+  <rect x="24" y="160" width="1152" height="170" fill="#dbeafe"/>
+  <path d="M24 158c120 12 240 12 360 0 120-12 240-12 360 0 120 12 240 12 432 0" fill="none" stroke="#60a5fa" stroke-width="5"/>
+  <path d="M24 178c120 10 240 10 360 0 120-10 240-10 360 0 120 10 240 10 432 0" fill="none" stroke="#93c5fd" stroke-width="3"/>
+  <rect x="24" y="208" width="1152" height="122" fill="#bfdbfe" opacity=".72"/>
+
+  <!-- Oceanic plate -->
+  <path d="M24 258L390 258 540 330 760 430 1040 560 24 560Z" fill="#64748b" stroke="#334155" stroke-width="4"/>
+  <path d="M24 258L390 258 540 330 760 430 1040 560" fill="none" stroke="#cbd5e1" stroke-width="10"/>
+
+  <!-- Continental plate -->
+  <path d="M390 258L540 258 654 278 790 254 1176 226 1176 560 1040 560 760 430 540 330Z" fill="#d9d6bd" stroke="#787c63" stroke-width="4"/>
+  <path d="M390 258L540 258 654 278 790 254 1176 226" fill="none" stroke="#b8c49e" stroke-width="12"/>
+
+  <!-- Mantle -->
+  <path d="M24 560L1040 560 1176 560 1176 676 24 676Z" fill="url(#mantle)" stroke="#ea580c" stroke-width="3"/>
+
+  <!-- Deep trench -->
+  <path d="M390 258L430 314 540 330Z" fill="#1e3a8a"/>
+
+  <!-- Magma chamber and rising magma -->
+  <ellipse cx="820" cy="454" rx="78" ry="42" fill="#dc2626" stroke="#991b1b" stroke-width="4"/>
+  <path d="M820 446C808 390 824 348 872 310" fill="none" stroke="#b91c1c" stroke-width="34" stroke-linecap="round"/>
+  <path d="M820 446C808 390 824 348 872 310" fill="none" stroke="#fde047" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Volcanic mountain -->
+  <path d="M872 310L815 378 930 378Z" fill="#78716c" stroke="#57534e" stroke-width="4"/>
+  <path d="M872 310l58 68H930z" fill="#57534e"/>
+  <path d="M872 310l-18 28h36z" fill="#dc2626"/>
+  <path d="M872 282c-10-20 1-34 16-46 10 18 7 34-16 46z" fill="#94a3b8" opacity=".9"/>
+
+  <!-- Earthquake rupture points -->
+  <g fill="#dc2626" stroke="#ffffff" stroke-width="3">
+    <circle cx="470" cy="302" r="11"/>
+    <circle cx="540" cy="344" r="11"/>
+    <circle cx="650" cy="378" r="11"/>
+    <circle cx="738" cy="420" r="11"/>
+  </g>
+
+  <!-- Title -->
+  <rect x="56" y="48" width="1088" height="66" rx="12" fill="#ffffff" stroke="#1e3a8a" stroke-width="3"/>
+  <text x="600" y="91" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#172554">Subduction zone: how tectonic plates interact</text>
+
+  <!-- Left callouts -->
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="56" y="134" width="230" height="58" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <text x="171" y="169" text-anchor="middle" font-size="22" font-weight="800" fill="#0f172a">Oceanic plate</text>
+    <path d="M286 163h70" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="56" y="286" width="230" height="58" rx="10" fill="#ffffff" stroke="#1e3a8a" stroke-width="2"/>
+    <text x="171" y="321" text-anchor="middle" font-size="22" font-weight="800" fill="#172554">Deep ocean trench</text>
+    <path d="M286 315h104" fill="none" stroke="#1e3a8a" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Right callouts -->
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="914" y="146" width="230" height="58" rx="10" fill="#ffffff" stroke="#787c63" stroke-width="2"/>
+    <text x="1029" y="181" text-anchor="middle" font-size="22" font-weight="800" fill="#4d513c">Continental plate</text>
+    <path d="M914 175h-90" fill="none" stroke="#787c63" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="914" y="264" width="230" height="58" rx="10" fill="#ffffff" stroke="#78716c" stroke-width="2"/>
+    <text x="1029" y="299" text-anchor="middle" font-size="22" font-weight="800" fill="#57534e">Volcanic arc</text>
+    <path d="M914 293h-52l-20 17" fill="none" stroke="#57534e" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="914" y="382" width="230" height="58" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+    <text x="1029" y="417" text-anchor="middle" font-size="22" font-weight="800" fill="#991b1b">Earthquake zone</text>
+    <path d="M914 411h-92" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="914" y="500" width="230" height="58" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <text x="1029" y="535" text-anchor="middle" font-size="22" font-weight="800" fill="#9a3412">Rising magma</text>
+    <path d="M914 529h-56l-38-66" fill="none" stroke="#ea580c" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Bottom labels -->
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="56" y="598" width="278" height="58" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+    <text x="195" y="632" text-anchor="middle" font-size="22" font-weight="800" fill="#334155">Dense oceanic crust</text>
+
+    <rect x="700" y="598" width="300" height="58" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <text x="850" y="632" text-anchor="middle" font-size="22" font-weight="800" fill="#9a3412">Flexible mantle rock</text>
+  </g>
+
+  <!-- Plate motion arrows -->
+  <g fill="none" stroke="#1e3a8a" stroke-width="5" marker-end="url(#arrow)">
+    <path d="M160 396h170"/>
+    <path d="M390 396l96 38"/>
+  </g>
+  <g font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#172554">
+    <rect x="170" y="360" width="220" height="36" rx="8" fill="#ffffff"/>
+    <text x="280" y="385" text-anchor="middle">Oceanic plate motion</text>
+  </g>
+</svg>

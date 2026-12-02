@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">Ring of Fire around the Pacific Ocean</title>
+  <desc id="desc">Map-style illustration locating the Pacific Ring of Fire and selected earthquake and volcano regions.</desc>
+  <rect width="1000" height="560" fill="#eff6ff"/>
+  <path d="M0 0h1000v560H0z" fill="#eaf4f7"/>
+  <g fill="#d5deca" stroke="#aab89a" stroke-width="2">
+    <path d="M10 80l75-48 95 12 65 46-32 54-66 14-18 58-75 31-44-31z"/>
+    <path d="M135 244l72 20 52 58-18 78-58 91-35-31-20-100z"/>
+    <path d="M300 95l85-62 175-2 72 39-73 44-84-5-70 31z"/>
+    <path d="M547 115l88-17 57 31-26 48-69 8z"/>
+    <path d="M633 191l52-10 38 31-22 45-61 10z"/>
+    <path d="M718 100l82-54 125 18 55 62-43 58-91-6-54 36-71-18z"/>
+    <path d="M738 289l71-18 69 29 25 72-52 67-83-13-42-76z"/>
+  </g>
+  <g fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M92 132C35 226 116 388 180 474"/>
+    <path d="M180 474c72 10 116-40 145-94"/>
+    <path d="M325 380c86-13 145-50 198-86"/>
+    <path d="M523 294c75-66 124-112 118-190"/>
+    <path d="M641 104c58-42 131-67 206-50"/>
+    <path d="M847 54c75 60 110 155 86 240"/>
+    <path d="M933 294c-2 91-54 174-115 223"/>
+  </g>
+  <g fill="#dc2626" stroke="#fff" stroke-width="3">
+    <circle cx="124" cy="145" r="11"/><circle cx="86" cy="250" r="11"/><circle cx="170" cy="432" r="11"/>
+    <circle cx="305" cy="382" r="11"/><circle cx="445" cy="334" r="11"/>
+    <circle cx="612" cy="250" r="11"/><circle cx="641" cy="104" r="11"/>
+    <circle cx="847" cy="54" r="11"/><circle cx="933" cy="294" r="11"/><circle cx="818" cy="517" r="11"/>
+  </g>
+  <g fill="#111827" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">
+    <text x="70" y="118">Alaska</text><text x="35" y="275">Cascadia</text><text x="105" y="470">California</text>
+    <text x="272" y="358">Mexico &amp; Central America</text><text x="452" y="355">Andes</text>
+    <text x="570" y="240">Japan</text><text x="610" y="82">Kamchatka</text>
+    <text x="805" y="42">Aleutians</text><text x="872" y="278">Indonesia</text><text x="744" y="540">New Zealand</text>
+  </g>
+  <g transform="translate(28 30)">
+    <rect width="214" height="78" rx="12" fill="#fff" opacity=".96"/>
+    <text x="16" y="29" fill="#1f2328" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800">Pacific Ring of Fire</text>
+    <line x1="16" y1="43" x2="58" y2="43" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+    <text x="68" y="48" fill="#4b5563" font-family="Inter,Arial,sans-serif" font-size="13">seismic &amp; volcanic belt</text>
+  </g>
+</svg>
