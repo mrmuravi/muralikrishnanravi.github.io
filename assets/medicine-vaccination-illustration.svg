@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Vaccination illustration</title><desc id="desc">A vaccine vial and syringe represent immunization.</desc>
+  <rect width="640" height="300" rx="20" fill="#eff6ff"/>
+  <circle cx="488" cy="142" r="92" fill="#dbeafe"/>
+  <rect x="162" y="100" width="154" height="150" rx="18" fill="#fff" stroke="#1e3a8a" stroke-width="8"/>
+  <rect x="185" y="76" width="108" height="30" rx="7" fill="#94a3b8" stroke="#334155" stroke-width="5"/>
+  <rect x="182" y="147" width="114" height="56" rx="8" fill="#bfdbfe"/>
+  <path d="M239 158v33m-16-16h32" stroke="#1e3a8a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M402 226l102-103 29 29-103 103-45 16z" fill="#fff" stroke="#334155" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M420 208l28 28m-8-64l28 28m-8-64l28 28" stroke="#60a5fa" stroke-width="8"/>
+  <path d="M530 123l30-30m-20 41l30-30" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <path d="M386 242l-30 30" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <text x="320" y="48" text-anchor="middle" fill="#172554" font-family="Arial,sans-serif" font-size="24" font-weight="700">VACCINATION</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Blood transfusion illustration</title><desc id="desc">A blood collection bag and tube illustrate transfusion after compatibility testing.</desc>
+  <rect width="640" height="300" rx="20" fill="#fff1f2"/>
+  <text x="320" y="44" text-anchor="middle" fill="#881337" font-family="Arial,sans-serif" font-size="24" font-weight="700">BLOOD GROUPS &amp; TRANSFUSION</text>
+  <path d="M247 82h146l-12 153q-61 36-122 0z" fill="#fff" stroke="#475569" stroke-width="7"/>
+  <path d="M257 157h126l-7 74q-56 26-112 0z" fill="#ef4444"/>
+  <path d="M283 82v-20h74v20" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+  <path d="M320 178c-19 20-25 29-25 40a25 25 0 0 0 50 0c0-11-7-20-25-40z" fill="#fff" opacity=".92"/>
+  <path d="M320 235v34q0 15 20 15h58" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="442" cy="248" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="5"/>
+  <path d="M430 248l9 9 17-20" fill="none" stroke="#15803d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="462" y="126" text-anchor="middle" fill="#7f1d1d" font-family="Arial,sans-serif" font-size="17" font-weight="700">Compatibility</text>
+  <text x="462" y="149" text-anchor="middle" fill="#7f1d1d" font-family="Arial,sans-serif" font-size="17" font-weight="700">check</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Kidney transplantation illustration</title><desc id="desc">A simplified kidney diagram between donor and recipient symbols.</desc>
+  <rect width="640" height="300" rx="20" fill="#fff7ed"/>
+  <text x="320" y="44" text-anchor="middle" fill="#7c2d12" font-family="Arial,sans-serif" font-size="24" font-weight="700">ORGAN TRANSPLANTATION</text>
+  <g fill="#dbeafe" stroke="#1e3a8a" stroke-width="5">
+    <circle cx="145" cy="145" r="35"/><path d="M83 250q10-70 62-70t62 70z"/>
+    <circle cx="495" cy="145" r="35"/><path d="M433 250q10-70 62-70t62 70z"/>
+  </g>
+  <path d="M298 114c-30-28-67-2-58 39 7 31 36 52 62 43 23-8 21-40 3-45 26-14 17-28-7-37z" fill="#ef4444" stroke="#991b1b" stroke-width="5"/>
+  <path d="M317 156h61" stroke="#15803d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M366 143l15 13-15 13" fill="none" stroke="#15803d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="145" y="282" text-anchor="middle" fill="#334155" font-family="Arial,sans-serif" font-size="17" font-weight="700">Donor</text>
+  <text x="495" y="282" text-anchor="middle" fill="#334155" font-family="Arial,sans-serif" font-size="17" font-weight="700">Recipient</text>
+  <text x="320" y="232" text-anchor="middle" fill="#7f1d1d" font-family="Arial,sans-serif" font-size="16" font-weight="700">Kidney</text>
+</svg>

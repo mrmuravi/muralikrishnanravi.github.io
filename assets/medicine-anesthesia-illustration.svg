@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Anesthesia illustration</title><desc id="desc">A face mask connected to an anesthesia breathing circuit.</desc>
+  <rect width="640" height="300" rx="20" fill="#f5f3ff"/>
+  <circle cx="300" cy="156" r="112" fill="#ede9fe"/>
+  <path d="M232 96q68-42 136 0l-10 110q-58 52-116 0z" fill="#fff" stroke="#5b21b6" stroke-width="8"/>
+  <path d="M252 112q48-25 96 0v67q-48 38-96 0z" fill="#c4b5fd" stroke="#6d28d9" stroke-width="6"/>
+  <path d="M270 147h60m-30-28v56" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M367 144h70q40 0 40 40v31q0 34 36 34" fill="none" stroke="#0f766e" stroke-width="13" stroke-linecap="round"/>
+  <rect x="494" y="226" width="82" height="43" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="6"/>
+  <path d="M522 226v-22h26v22" fill="none" stroke="#0f766e" stroke-width="6"/>
+  <text x="320" y="48" text-anchor="middle" fill="#3b0764" font-family="Arial,sans-serif" font-size="24" font-weight="700">ANESTHESIA</text>
+  <text x="320" y="275" text-anchor="middle" fill="#475569" font-family="Arial,sans-serif" font-size="16">Pain relief and controlled awareness during surgery</text>
+</svg>

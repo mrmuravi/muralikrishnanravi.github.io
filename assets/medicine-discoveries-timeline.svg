@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">Timeline of medicine and healthcare discoveries</title>
+  <desc id="desc">Illustrated timeline from vaccination and antisepsis to antibiotics, genomics, gene therapies and future healthspan research.</desc>
+  <rect width="1000" height="560" rx="22" fill="#f8fafc"/>
+  <text x="500" y="66" text-anchor="middle" fill="#172554" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800">A changing story of medicine</text>
+  <text x="500" y="102" text-anchor="middle" fill="#475569" font-family="Inter,Arial,sans-serif" font-size="18">Knowledge becomes care through discovery, testing and access</text>
+  <path d="M100 270H900" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/>
+  <path d="M100 270H900" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(120 270)">
+      <circle r="24" fill="#fff" stroke="#1e3a8a" stroke-width="7"/>
+      <text y="-62" fill="#1e3a8a" font-size="24" font-weight="800">1796</text>
+      <text y="68" fill="#1f2937" font-size="17" font-weight="700">Vaccination</text>
+      <text y="94" fill="#64748b" font-size="14">prevention</text>
+    </g>
+    <g transform="translate(310 270)">
+      <circle r="24" fill="#fff" stroke="#2563eb" stroke-width="7"/>
+      <text y="-62" fill="#1e3a8a" font-size="24" font-weight="800">1800s</text>
+      <text y="68" fill="#1f2937" font-size="17" font-weight="700">Antisepsis</text>
+      <text y="94" fill="#64748b" font-size="14">safer surgery</text>
+    </g>
+    <g transform="translate(500 270)">
+      <circle r="24" fill="#fff" stroke="#0f766e" stroke-width="7"/>
+      <text y="-62" fill="#0f766e" font-size="24" font-weight="800">1920s</text>
+      <text y="68" fill="#1f2937" font-size="17" font-weight="700">Insulin &amp; antibiotics</text>
+      <text y="94" fill="#64748b" font-size="14">treatments transform care</text>
+    </g>
+    <g transform="translate(690 270)">
+      <circle r="24" fill="#fff" stroke="#7c3aed" stroke-width="7"/>
+      <text y="-62" fill="#6d28d9" font-size="24" font-weight="800">2000s</text>
+      <text y="68" fill="#1f2937" font-size="17" font-weight="700">Genomics</text>
+      <text y="94" fill="#64748b" font-size="14">medicine gets precise</text>
+    </g>
+    <g transform="translate(880 270)">
+      <circle r="24" fill="#fff" stroke="#16a34a" stroke-width="7"/>
+      <text y="-62" fill="#15803d" font-size="24" font-weight="800">Future</text>
+      <text y="68" fill="#1f2937" font-size="17" font-weight="700">Healthspan</text>
+      <text y="94" fill="#64748b" font-size="14">longer, healthier lives</text>
+    </g>
+  </g>
+  <rect x="128" y="438" width="744" height="62" rx="16" fill="#e0e7ff"/>
+  <text x="500" y="477" text-anchor="middle" fill="#172554" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Breakthroughs matter most when they reach everyone</text>
+</svg>

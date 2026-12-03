@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Insulin therapy illustration</title><desc id="desc">An insulin vial and syringe represent hormone replacement therapy for diabetes.</desc>
+  <rect width="640" height="300" rx="20" fill="#ecfdf5"/>
+  <text x="320" y="44" text-anchor="middle" fill="#14532d" font-family="Arial,sans-serif" font-size="24" font-weight="700">INSULIN THERAPY</text>
+  <rect x="147" y="104" width="142" height="142" rx="18" fill="#fff" stroke="#15803d" stroke-width="7"/>
+  <rect x="169" y="80" width="98" height="30" rx="7" fill="#94a3b8" stroke="#475569" stroke-width="5"/>
+  <rect x="165" y="148" width="106" height="57" rx="7" fill="#bbf7d0"/>
+  <text x="218" y="184" text-anchor="middle" fill="#14532d" font-family="Arial,sans-serif" font-size="21" font-weight="700">INSULIN</text>
+  <path d="M372 225l101-101m-9-17l28 28m-129 111l-23-23m28-65l30 30m-8-57l30 30" fill="none" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+  <path d="M470 124l30-30" stroke="#334155" stroke-width="4"/>
+  <path d="M356 242l-24 24" stroke="#334155" stroke-width="4"/>
+  <circle cx="500" cy="225" r="37" fill="#dcfce7" stroke="#16a34a" stroke-width="5"/>
+  <path d="M480 225h40m-20-20v40" stroke="#15803d" stroke-width="7" stroke-linecap="round"/>
+  <text x="320" y="281" text-anchor="middle" fill="#475569" font-family="Arial,sans-serif" font-size="16">Replacing a hormone the body needs</text>
+</svg>

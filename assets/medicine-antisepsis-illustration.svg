@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Antisepsis and hand hygiene illustration</title><desc id="desc">Clean hands under running water beside a sterilized surgical instrument.</desc>
+  <rect width="640" height="300" rx="20" fill="#ecfeff"/>
+  <text x="320" y="48" text-anchor="middle" fill="#134e4a" font-family="Arial,sans-serif" font-size="24" font-weight="700">ANTISEPSIS &amp; HYGIENE</text>
+  <path d="M186 92v56m-22-16h44m-36 22c0 26 9 44 31 44" fill="none" stroke="#0891b2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M203 202c0 22 17 40 40 40h45c22 0 38-16 38-37v-27c0-12-17-12-17 0v-37c0-13-18-13-18 0v-14c0-13-18-13-18 0v14c0-13-18-13-18 0v31l-13-15c-10-11-25 3-16 14l22 28" fill="#f8c9a7" stroke="#9a5b3e" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M388 203l120-89m-10-12l22 23m-149 93l25 24" stroke="#334155" stroke-width="11" stroke-linecap="round"/>
+  <path d="M435 168l25 25" stroke="#0f766e" stroke-width="8"/>
+  <circle cx="473" cy="76" r="8" fill="#22d3ee"/><circle cx="510" cy="64" r="6" fill="#22d3ee"/><circle cx="542" cy="88" r="7" fill="#22d3ee"/>
+  <text x="320" y="279" text-anchor="middle" fill="#475569" font-family="Arial,sans-serif" font-size="16">Clean hands · sterile tools · safer care</text>
+</svg>

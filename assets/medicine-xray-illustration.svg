@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">X-ray imaging illustration</title><desc id="desc">A stylized hand skeleton is visible on an X-ray screen.</desc>
+  <rect width="640" height="300" rx="20" fill="#e0f2fe"/>
+  <text x="320" y="44" text-anchor="middle" fill="#0c4a6e" font-family="Arial,sans-serif" font-size="24" font-weight="700">X-RAY IMAGING</text>
+  <rect x="214" y="62" width="212" height="207" rx="12" fill="#0f2942" stroke="#0284c7" stroke-width="7"/>
+  <path d="M313 232l-6-61m7 7l-43-48m45 49l-14-73m18 73l11-84m5 88l30-65m-83 62l-24-14m42 21l-20-10m23 10l-18-8" fill="none" stroke="#bae6fd" stroke-width="8" stroke-linecap="round"/>
+  <path d="M302 173l23-1m-28 15l34-1m-28 15l35-2m-30 15l29-1" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="270" cy="126" r="5" fill="#fff"/><circle cx="300" cy="103" r="5" fill="#fff"/><circle cx="338" cy="97" r="5" fill="#fff"/><circle cx="366" cy="118" r="5" fill="#fff"/>
+  <text x="320" y="289" text-anchor="middle" fill="#334155" font-family="Arial,sans-serif" font-size="16">See inside without surgery</text>
+</svg>
