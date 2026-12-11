@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fullstack Developer Checklist, Stacks and Roadmap | Muralikrishnan Ravi</title>
+  <meta name="description" content="A practical fullstack developer checklist covering frontend, backend, databases, DevOps, security, testing and popular technology stacks." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/learning/fullstack-developer-checklist-stacks-roadmap.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Fullstack Developer Checklist and Different Stacks" />
+  <meta property="og:description" content="Learn the essential fullstack skills, compare popular stacks and follow a practical roadmap." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/learning/fullstack-developer-checklist-stacks-roadmap.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #1f2328; background: #fff; }
+    a { color: #1e3a8a; text-underline-offset: 4px; }
+    a:hover { color: #172554; }
+    a:focus-visible { outline: 2px solid #1e3a8a; outline-offset: 5px; }
+    nav { max-width: 1024px; margin: auto; padding: 22px 24px; display: flex; justify-content: space-between; gap: 24px; }
+    nav a { text-decoration: none; font-size: 14px; }
+    .brand { font-weight: 600; color: #1f2328; }
+    body > header { border-bottom: 1px solid #f3f4f6; }
+    main { max-width: 800px; margin: auto; padding: 72px 24px 80px; }
+    .eyebrow { color: #1e3a8a; text-transform: uppercase; letter-spacing: .15em; font-size: 12px; font-weight: 600; }
+    h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -.045em; line-height: 1.12; margin: 20px 0; }
+    h2 { font-size: 25px; line-height: 1.35; letter-spacing: -.025em; color: #1f2328; margin: 42px 0 16px; }
+    h3 { font-size: 20px; line-height: 1.4; color: #1f2328; margin: 28px 0 10px; }
+    .intro { font-size: 21px; line-height: 1.65; color: #4b5563; }
+    .meta { font-size: 14px; color: #6b7280; margin: 24px 0 48px; }
+    .body { font-size: 18px; line-height: 1.85; color: #374151; }
+    strong { color: #1f2328; }
+    ul, ol { padding-left: 24px; }
+    li { margin: 8px 0; }
+    code { background: #f3f4f6; border-radius: 4px; padding: 2px 5px; font-size: .9em; }
+    table { width: 100%; border-collapse: collapse; margin: 24px 0 36px; font-size: 15px; }
+    th, td { border: 1px solid #e5e7eb; padding: 12px; text-align: left; vertical-align: top; }
+    th { background: #f9fafb; color: #1f2328; }
+    .callout { background: #eff3ff; border-left: 3px solid #1e3a8a; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 32px 0; }
+    .roadmap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 24px 0 36px; }
+    .roadmap article { border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; line-height: 1.55; }
+    .roadmap h3 { margin: 0 0 8px; font-size: 18px; }
+    .roadmap p { margin: 0; font-size: 16px; }
+    .share-actions { display: flex; align-items: center; gap: 10px; margin: -30px 0 44px; }
+    .share-actions button, .share-actions a { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #e5e7eb; border-radius: 50%; background: #fff; color: #4b5563; text-decoration: none; cursor: pointer; }
+    .share-actions button:hover, .share-actions a:hover { border-color: #1e3a8a; color: #1e3a8a; background: #eff3ff; }
+    .share-actions svg { width: 17px; height: 17px; }
+    .share-status { font-size: 12px; color: #6b7280; }
+    footer { border-top: 1px solid #f3f4f6; padding: 32px 24px; text-align: center; font-size: 14px; color: #6b7280; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 16px; top: 16px; padding: 12px; background: white; }
+    @media (max-width: 640px) { nav { align-items: flex-start; } .roadmap { grid-template-columns: 1fr; } table { font-size: 14px; } th, td { padding: 8px; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to article</a>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#1e3a8a">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All blogs</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article aria-labelledby="post-title">
+      <header>
+        <p class="eyebrow">Technical Interview</p>
+        <h1 id="post-title">Fullstack Developer Checklist and Different Stacks</h1>
+        <p class="intro">A fullstack developer is not someone who merely knows a frontend framework and a backend language. The role requires the ability to turn a user need into a reliable, secure and observable product from interface to infrastructure.</p>
+        <p class="meta">By Muralikrishnan Ravi · <time datetime="2026-12-11">11 December 2026</time></p>
+      </header>
+      <div class="share-actions" aria-label="Share this article">
+        <button type="button" class="share-button" aria-label="Share article" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.1M8.7 13.3l6.6 4.1"/></svg></button>
+        <a href="mailto:?subject=Fullstack%20Developer%20Checklist&amp;body=https%3A%2F%2Fmuralikrishnanravi.github.io%2Flearning%2Ffullstack-developer-checklist-stacks-roadmap.html" aria-label="Share by email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        <span class="share-status" role="status" aria-live="polite"></span>
+      </div>
+      <div class="body">
+        <div class="callout"><strong>Interview principle:</strong> depth matters more than a long list of tools. Be ready to explain a feature's data flow, trade-offs, failure behaviour, test strategy and deployment in one clear walkthrough.</div>
+
+        <h2>Essential Fullstack Developer Checklist</h2>
+        <h3>Frontend and User Experience</h3>
+        <ul>
+          <li>HTML, semantic structure, accessibility and browser rendering basics.</li>
+          <li>Modern CSS, responsive layouts, component styling and design-system usage.</li>
+          <li>JavaScript or TypeScript fundamentals: types, closures, promises, modules and DOM events.</li>
+          <li>One frontend framework in depth, such as Angular, React or Vue.</li>
+          <li>Routing, forms, validation, state management, API integration and error handling.</li>
+          <li>Responsive design, keyboard navigation, screen-reader support and performance.</li>
+          <li>Unit, component and end-to-end testing.</li>
+        </ul>
+
+        <h3>Backend and API Development</h3>
+        <ul>
+          <li>REST, HTTP methods and status codes, plus GraphQL or gRPC when applicable.</li>
+          <li>Authentication, authorization, sessions or tokens, and secure API design.</li>
+          <li>Layered architecture: controllers, services, repositories and domain logic.</li>
+          <li>Validation, idempotency, pagination, rate limiting and structured error responses.</li>
+          <li>Async tasks, messaging, caching and distributed transactions.</li>
+          <li>API documentation, versioning and contract testing.</li>
+        </ul>
+
+        <h3>Data and Storage</h3>
+        <ul>
+          <li>Relational database fundamentals: joins, indexes, constraints and transactions.</li>
+          <li>At least one SQL database such as PostgreSQL or MySQL and one NoSQL concept.</li>
+          <li>Schema design, migrations, normalization and denormalization trade-offs.</li>
+          <li>Query planning, connection pooling and backup/restore behaviour.</li>
+          <li>Cache strategies and consistency implications.</li>
+        </ul>
+
+        <h3>Engineering, Security and Operations</h3>
+        <ul>
+          <li>Git branching, pull requests, code review and conflict resolution.</li>
+          <li>Automated build, unit/integration tests and CI/CD pipelines.</li>
+          <li>Docker basics, environment configuration and cloud deployment.</li>
+          <li>HTTPS, secrets, OWASP Top 10 risks and least-privilege access.</li>
+          <li>Logging, metrics, traces, health checks and alerting.</li>
+          <li>Requirements analysis, estimation, documentation and debugging methodology.</li>
+        </ul>
+
+        <h2>Popular Fullstack Combinations</h2>
+        <table>
+          <thead>
+            <tr><th>Stack</th><th>Frontend</th><th>Backend</th><th>Database / Platform</th><th>Best fit</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Java + Angular</strong></td><td>Angular, RxJS, TypeScript</td><td>Java, Spring Boot, REST</td><td>PostgreSQL, Kafka, Docker, Kubernetes</td><td>Enterprise, banking, healthcare and large distributed systems</td></tr>
+            <tr><td><strong>Java + React</strong></td><td>React, TypeScript</td><td>Java, Spring Boot or Quarkus</td><td>PostgreSQL, Redis, cloud services</td><td>Enterprise products needing a flexible UI and robust APIs</td></tr>
+            <tr><td><strong>Java + Vue</strong></td><td>Vue, TypeScript</td><td>Java, Spring Boot</td><td>PostgreSQL or MySQL, Redis</td><td>Teams preferring simpler progressive frontend development</td></tr>
+            <tr><td><strong>JavaScript</strong></td><td>React or Angular</td><td>Node.js, Express or NestJS</td><td>PostgreSQL or MongoDB</td><td>Single-language product teams and high-throughput I/O applications</td></tr>
+            <tr><td><strong>Python + React</strong></td><td>React, TypeScript</td><td>Python, Django or FastAPI</td><td>PostgreSQL, Redis, object storage</td><td>Rapid product development, AI-assisted and data-rich applications</td></tr>
+            <tr><td><strong>Python + Angular</strong></td><td>Angular, TypeScript</td><td>Django or FastAPI</td><td>PostgreSQL, Celery or Kafka</td><td>Enterprise dashboards and Python data/platform ecosystems</td></tr>
+            <tr><td><strong>Python + Vue</strong></td><td>Vue, TypeScript</td><td>Django or FastAPI</td><td>PostgreSQL, Redis</td><td>Lean startups and internal tools</td></tr>
+            <tr><td><strong>PHP + Vue/React</strong></td><td>Vue or React</td><td>PHP, Laravel</td><td>MySQL or PostgreSQL, Redis</td><td>Content platforms, e-commerce and mature hosting environments</td></tr>
+            <tr><td><strong>.NET + Angular/React</strong></td><td>Angular or React</td><td>C#, ASP.NET Core</td><td>SQL Server or PostgreSQL, Azure</td><td>Microsoft ecosystems and enterprise integration</td></tr>
+            <tr><td><strong>Go + React</strong></td><td>React, TypeScript</td><td>Go, standard HTTP or Gin</td><td>PostgreSQL, Redis</td><td>Cloud services, infrastructure tools and high-concurrency APIs</td></tr>
+          </tbody>
+        </table>
+        <p>No stack is universally “best.” Choose it based on team experience, ecosystem fit, hiring, performance, security requirements, operational maturity and the long-term maintenance cost.</p>
+
+        <h2>Core Computer Science Skills</h2>
+        <ul>
+          <li><strong>Data structures:</strong> arrays, lists, maps, stacks, queues, trees and graphs.</li>
+          <li><strong>Algorithms:</strong> searching, sorting, recursion, graph traversal and complexity analysis.</li>
+          <li><strong>Networking:</strong> DNS, TCP, TLS, HTTP, latency and connection reuse.</li>
+          <li><strong>Concurrency:</strong> threads, synchronization, async work and race conditions.</li>
+          <li><strong>System design:</strong> boundaries, APIs, caching, queues, sharding and availability.</li>
+          <li><strong>Databases:</strong> indexing, transactions, locks and consistency trade-offs.</li>
+        </ul>
+
+        <h2>Roadmap to Become a Fullstack Developer</h2>
+        <div class="roadmap">
+          <article><h3>Months 1-2: Web Fundamentals</h3><p>Master HTML, CSS, JavaScript, Git and browser developer tools. Build three responsive pages and deploy them.</p></article>
+          <article><h3>Months 2-4: Frontend Framework</h3><p>Choose Angular, React or Vue. Learn components, routing, forms, state, accessibility and testing. Build a complete single-page application.</p></article>
+          <article><h3>Months 4-6: Backend and APIs</h3><p>Choose Java, Python, PHP, C#, Node.js or Go. Build REST APIs with validation, authentication, logging and automated tests.</p></article>
+          <article><h3>Months 6-8: Databases</h3><p>Practice SQL, transactions, schema migrations, relationships, indexes and one caching or document database.</p></article>
+          <article><h3>Months 8-10: Fullstack Integration</h3><p>Connect frontend and backend. Add authorization, file uploads, background jobs, pagination and end-to-end tests.</p></article>
+          <article><h3>Months 10-12: DevOps and Projects</h3><p>Containerize the application, configure CI/CD, deploy to cloud, instrument it and document architecture decisions.</p></article>
+        </div>
+
+        <h2>A Strong Portfolio Should Include</h2>
+        <ol>
+          <li><strong>One production-style application:</strong> authentication, database, external integration, tests and deployment.</li>
+          <li><strong>One API or backend project:</strong> demonstrate contracts, validation, security and observability.</li>
+          <li><strong>One algorithm or system-design exercise:</strong> explain complexity, constraints and trade-offs.</li>
+          <li><strong>Clear README files:</strong> architecture, setup, decisions, screenshots and known limitations.</li>
+          <li><strong>Evidence of quality:</strong> CI status, test coverage, code review, linting and monitoring.</li>
+        </ol>
+
+        <h2>Technical Interview Preparation</h2>
+        <ul>
+          <li>Practice coding without a framework: arrays, strings, maps, recursion and O(n) analysis.</li>
+          <li>Explain every solution in terms of correctness, complexity and edge cases.</li>
+          <li>Prepare a five-minute project walkthrough covering problem, architecture, role, trade-offs and measurable result.</li>
+          <li>Study debugging: reproduce, isolate, inspect, change, test and prevent recurrence.</li>
+          <li>Prepare system-design answers using requirements, estimates, components, data flow, failure handling and monitoring.</li>
+          <li>Review security fundamentals and be able to explain authentication versus authorization.</li>
+        </ul>
+
+        <div class="callout"><strong>Final checklist:</strong> choose one stack, build two to three complete projects, understand HTTP and SQL deeply, learn testing and CI/CD, practise system design, and communicate decisions clearly. Employers hire fullstack developers for judgment and end-to-end ownership, not just framework familiarity.</div>
+
+        <p>#FullstackDevelopment #Java #Angular #React #Python #PHP #Laravel #SpringBoot #Roadmap #TechnicalInterview #SystemDesign</p>
+      </div>
+    </article>
+    <p style="margin-top:40px"><a href="../index.html#blogs">&larr; Back to all blogs</a></p>
+  </main>
+  <script>
+    document.querySelector('.share-button').addEventListener('click', async () => {
+      const status = document.querySelector('.share-status');
+      const data = { title: document.title, url: window.location.href };
+      if (navigator.share) {
+        try { await navigator.share(data); } catch (error) { if (error.name !== 'AbortError') status.textContent = 'Unable to share'; }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(window.location.href);
+        status.textContent = 'Link copied';
+      } else {
+        status.textContent = window.location.href;
+      }
+    });
+  </script>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
