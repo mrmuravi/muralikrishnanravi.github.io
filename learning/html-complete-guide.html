@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML - Complete Guide: Visual Interview Reference | Muralikrishnan Ravi</title>
+  <meta name="description" content="A visual HTML interview guide from basic to senior level, covering semantics, forms, accessibility, browser parsing, performance, SEO and practical examples." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/learning/html-complete-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="HTML - Complete Guide: Visual Interview Reference" />
+  <meta property="og:description" content="Learn HTML from document structure and semantic elements to accessibility, performance and senior-level trade-offs—with visual examples." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/learning/html-complete-guide.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#10172a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #566176;
+      --line: #e3e8f0;
+      --paper: #fff;
+      --wash: #f5f7fb;
+      --blue: #3156d3;
+      --blue-soft: #edf1ff;
+      --green: #14866d;
+      --code: #111827;
+      --radius: 16px;
+      font-family: Inter, system-ui, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
+    a { color: var(--blue); text-underline-offset: 3px; }
+    a:hover { color: #203da4; }
+    a:focus-visible { outline: 3px solid #f0ad3d; outline-offset: 3px; }
+    .skip { position: absolute; left: -9999px; top: 8px; z-index: 3; padding: 10px 14px; background: white; }
+    .skip:focus { left: 12px; }
+    .topbar { border-bottom: 1px solid var(--line); }
+    .topbar nav { max-width: 1120px; margin: auto; padding: 16px 24px; display: flex; justify-content: space-between; gap: 20px; }
+    .brand { color: var(--ink); text-decoration: none; font-weight: 700; }
+    .hero { color: white; background: radial-gradient(ellipse at 82% 10%, #304a88 0, transparent 38%), #10172a; padding: 76px 24px 68px; }
+    .hero-inner, main, footer { max-width: 1120px; margin: auto; }
+    .eyebrow { margin: 0 0 12px; color: #9db4ff; text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: 700; }
+    h1 { max-width: 800px; margin: 0; font-size: clamp(2.5rem, 7vw, 5rem); letter-spacing: -.06em; line-height: 1.02; }
+    .hero p:not(.eyebrow) { max-width: 760px; margin: 22px 0 0; color: #d3dbef; font-size: clamp(1.05rem, 2.2vw, 1.3rem); }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+    .hero-pills span { border: 1px solid #54617e; border-radius: 99px; padding: 5px 11px; color: #e1e8fa; font-size: 12px; }
+    main { padding: 44px 24px 90px; }
+    .toc { padding: 24px; margin-bottom: 56px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--wash); }
+    .toc h2 { margin: 0 0 12px; font-size: 18px; }
+    .toc ol { columns: 2; column-gap: 32px; margin: 0; padding-left: 22px; }
+    .toc li { break-inside: avoid; margin: 5px 0; font-size: 14px; }
+    section.guide-section { padding-top: 12px; margin-top: 48px; scroll-margin-top: 20px; }
+    h2 { margin: 0 0 16px; font-size: clamp(1.65rem, 4vw, 2.25rem); letter-spacing: -.04em; line-height: 1.2; }
+    h3 { margin: 28px 0 10px; font-size: 1.2rem; letter-spacing: -.02em; }
+    p { margin: 10px 0 16px; color: var(--muted); }
+    ul, ol { padding-left: 24px; color: var(--muted); }
+    li { margin: 6px 0; }
+    strong { color: var(--ink); }
+    code, pre { font-family: "DM Mono", ui-monospace, SFMono-Regular, Consolas, monospace; }
+    :not(pre) > code { padding: 2px 6px; border-radius: 5px; background: var(--blue-soft); color: #263d9a; font-size: .88em; }
+    .lead { max-width: 850px; font-size: 1.12rem; }
+    .callout { padding: 18px 20px; margin: 24px 0; border-left: 4px solid var(--blue); border-radius: 0 12px 12px 0; background: var(--blue-soft); color: #37456f; }
+    .callout p { margin: 4px 0; color: inherit; }
+    .table-wrap { overflow-x: auto; margin: 20px 0 28px; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 14px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--wash); color: var(--ink); }
+    tr:last-child td { border-bottom: 0; }
+    pre { max-width: 100%; overflow-x: auto; margin: 18px 0; padding: 16px 18px; border-radius: 12px; color: #e4e9f4; background: var(--code); font-size: 13px; line-height: 1.7; white-space: pre; }
+    pre code { color: inherit; }
+    .diagram { overflow-x: auto; margin: 20px 0 28px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--wash); }
+    .flow { min-width: 590px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+    .flow span, .tree-node { display: grid; min-height: 58px; place-items: center; padding: 10px 14px; border: 1px solid #cbd5eb; border-radius: 10px; background: white; color: #26334b; text-align: center; font-size: 13px; font-weight: 600; }
+    .flow span:nth-of-type(2) { border-color: #9eafea; background: #e9edff; }
+    .flow span:nth-of-type(4) { border-color: #8bcbb8; background: #e7f6f1; }
+    .arrow { color: var(--blue); font-size: 20px; font-weight: 700; }
+    .tree { min-width: 600px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .tree-branches { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .tree-branches.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tree-node.root { border-color: #9eafea; background: #e9edff; }
+    .tree-node.landmark { border-color: #8bcbb8; background: #e7f6f1; }
+    .tree-node small { display: block; color: var(--muted); font-weight: 400; }
+    .levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 20px 0; }
+    .level { padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+    .level span { display: inline-block; margin-bottom: 8px; color: var(--blue); text-transform: uppercase; letter-spacing: .08em; font-size: 11px; font-weight: 700; }
+    .level h3 { margin: 0 0 6px; font-size: 16px; }
+    .level p { margin: 0; font-size: 13px; }
+    .form-demo { max-width: 520px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+    .form-demo label { display: block; margin: 10px 0 5px; color: var(--ink); font-size: 13px; font-weight: 600; }
+    .form-demo input, .form-demo select { width: 100%; padding: 10px 12px; border: 1px solid #aeb8ca; border-radius: 7px; color: var(--ink); background: white; font: inherit; }
+    .form-demo button { margin-top: 14px; padding: 10px 15px; border: 0; border-radius: 7px; color: white; background: var(--blue); font: inherit; font-weight: 600; }
+    .checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0; list-style: none; }
+    .checklist li { margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); }
+    .checklist li::before { content: "✓"; margin-right: 8px; color: var(--green); font-weight: 700; }
+    footer { padding: 28px 24px; border-top: 1px solid var(--line); color: #707b90; text-align: center; font-size: 13px; }
+    @media (max-width: 760px) {
+      .hero { padding: 58px 20px 52px; }
+      main { padding: 32px 18px 64px; }
+      .toc ol { columns: 1; }
+      .levels, .checklist { grid-template-columns: 1fr 1fr; }
+      .topbar nav { padding: 14px 18px; }
+    }
+    @media (max-width: 480px) { .levels, .checklist { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to guide</a>
+  <header class="topbar">
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#3156d3">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All learning guides</a>
+    </nav>
+  </header>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Technical Interview · Front-End Reference</p>
+      <h1>HTML - Complete Guide</h1>
+      <p>A visual path from your first semantic document to senior-level decisions about accessibility, resilient forms, browser behavior, performance and maintainable front-end systems.</p>
+      <div class="hero-pills" aria-label="Guide topics">
+        <span>Basic to senior</span><span>Visual examples</span><span>Semantic HTML</span><span>Interview-ready</span>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="toc" aria-label="Table of contents">
+      <h2>In this guide</h2>
+      <ol>
+        <li><a href="#levels">Interview levels</a></li>
+        <li><a href="#mental-model">HTML mental model</a></li>
+        <li><a href="#document">Document structure</a></li>
+        <li><a href="#semantics">Semantic elements</a></li>
+        <li><a href="#content">Text, links, images &amp; lists</a></li>
+        <li><a href="#forms">Forms &amp; validation</a></li>
+        <li><a href="#accessibility">Accessibility</a></li>
+        <li><a href="#browser">Browser parsing &amp; loading</a></li>
+        <li><a href="#metadata">Metadata, SEO &amp; sharing</a></li>
+        <li><a href="#performance">Performance &amp; responsive media</a></li>
+        <li><a href="#advanced">Advanced HTML &amp; security</a></li>
+        <li><a href="#questions">Interview questions &amp; practice</a></li>
+        <li><a href="#checklist">Interview checklist</a></li>
+      </ol>
+    </nav>
+
+    <section class="guide-section" id="levels">
+      <h2>1. A practical path from basic to senior</h2>
+      <p class="lead">HTML interviews move from writing correct markup toward making sound product and platform decisions. The level labels below are a study guide, not a universal hiring rubric.</p>
+      <div class="levels">
+        <article class="level"><span>Level 1</span><h3>Basic</h3><p>Document skeleton, headings, paragraphs, links, images, lists and valid nesting.</p></article>
+        <article class="level"><span>Level 2</span><h3>Intermediate</h3><p>Semantic regions, forms, tables, native controls, responsive images and metadata.</p></article>
+        <article class="level"><span>Level 3</span><h3>Advanced</h3><p>Accessibility names, browser parsing, resource loading, progressive enhancement and security boundaries.</p></article>
+        <article class="level"><span>Level 4</span><h3>Senior</h3><p>Standards-led design systems, resilience, performance trade-offs, governance and cross-team quality.</p></article>
+      </div>
+      <div class="callout"><p><strong>At every level:</strong> explain the user need, choose the simplest semantic element, describe its browser behavior, and say how you would verify the result with a keyboard, assistive technology and real content.</p></div>
+    </section>
+
+    <section class="guide-section" id="mental-model">
+      <h2>2. The HTML mental model</h2>
+      <p class="lead">HTML (HyperText Markup Language) gives content structure and meaning. It is not a programming language or a visual styling system. Elements form a document tree that browsers use to build the DOM (Document Object Model), expose accessibility information, and coordinate with CSS and JavaScript.</p>
+      <div class="diagram" role="img" aria-label="HTML source is parsed into a DOM, combined with CSS and scripts, and rendered as an interactive page.">
+        <div class="flow"><span>HTML source<br />structure &amp; meaning</span><b class="arrow" aria-hidden="true">&rarr;</b><span>DOM tree<br />browser representation</span><b class="arrow" aria-hidden="true">&rarr;</b><span>Style + behavior<br />CSS and JavaScript</span><b class="arrow" aria-hidden="true">&rarr;</b><span>Rendered page<br />pixels + interaction</span></div>
+      </div>
+      <ul>
+        <li><strong>Elements</strong> identify content or structure, for example <code>&lt;button&gt;</code> or <code>&lt;article&gt;</code>.</li>
+        <li><strong>Tags</strong> are the markup syntax surrounding an element's content. Some elements, such as <code>&lt;img&gt;</code>, are void elements and have no end tag.</li>
+        <li><strong>Attributes</strong> configure or describe an element, such as <code>href</code>, <code>lang</code>, <code>alt</code> or <code>aria-label</code>.</li>
+        <li><strong>DOM</strong> is the browser's in-memory document interface; it is related to, but not simply the original source text.</li>
+      </ul>
+      <div class="callout"><p><strong>Interview distinction:</strong> HTML describes document semantics. CSS controls presentation. JavaScript can update behavior and content. Use each layer for its intended job and preserve useful behavior when scripting or styling is unavailable.</p></div>
+    </section>
+
+    <section class="guide-section" id="document">
+      <h2>3. The document structure</h2>
+      <p>A reliable document declares its standard, language, character encoding, viewport behavior, title and meaningful page content.</p>
+      <pre><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+    &lt;title&gt;Page title | Site name&lt;/title&gt;
+    &lt;meta name="description" content="A concise page summary."&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;...&lt;/header&gt;
+    &lt;main&gt;...&lt;/main&gt;
+    &lt;footer&gt;...&lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Declaration / element</th><th>Purpose</th><th>Interview note</th></tr></thead>
+        <tbody>
+          <tr><td><code>&lt;!doctype html&gt;</code></td><td>Requests standards mode in modern browsers.</td><td>It is a declaration, not an HTML element.</td></tr>
+          <tr><td><code>&lt;html lang="en"&gt;</code></td><td>Root element and primary document language.</td><td>Use the appropriate BCP 47 language tag for the content.</td></tr>
+          <tr><td><code>&lt;meta charset="utf-8"&gt;</code></td><td>Declares character encoding.</td><td>Keep it near the beginning of the head.</td></tr>
+          <tr><td>Viewport meta</td><td>Sets mobile layout viewport behavior.</td><td>Do not disable zoom; users need to enlarge content.</td></tr>
+          <tr><td><code>&lt;title&gt;</code></td><td>Names the document in tabs, bookmarks and search results.</td><td>Make it specific and concise.</td></tr>
+          <tr><td><code>&lt;main&gt;</code></td><td>Identifies the page's dominant content.</td><td>Normally one visible main landmark per page.</td></tr>
+        </tbody>
+      </table></div>
+      <h3>HTML tree and page landmarks</h3>
+      <div class="diagram" role="img" aria-label="A document tree: html contains head and body; body contains header, navigation, main content, complementary aside, and footer.">
+        <div class="tree">
+          <div class="tree-node root">&lt;html lang="en"&gt;</div>
+          <div class="tree-branches" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="tree-node">&lt;head&gt;<small>title · metadata · links</small></div>
+            <div class="tree-node landmark">&lt;body&gt;<small>document content</small></div>
+          </div>
+          <div class="tree-branches four">
+            <div class="tree-node landmark">&lt;header&gt;<small>site or section intro</small></div>
+            <div class="tree-node landmark">&lt;nav&gt;<small>navigation links</small></div>
+            <div class="tree-node landmark">&lt;main&gt;<small>primary page content</small></div>
+            <div class="tree-node landmark">&lt;footer&gt;<small>related footer content</small></div>
+          </div>
+          <div class="tree-branches">
+            <div class="tree-node">&lt;article&gt;<small>self-contained content</small></div>
+            <div class="tree-node">&lt;section&gt;<small>thematic grouping</small></div>
+            <div class="tree-node landmark">&lt;aside&gt;<small>complementary content</small></div>
+          </div>
+        </div>
+      </div>
+      <p>The diagram is a simplified conceptual map, not a required page template. Use semantic regions where they describe the content and navigation model; avoid adding landmarks purely to create more outline levels.</p>
+    </section>
+
+    <section class="guide-section" id="semantics">
+      <h2>4. Semantic elements and content structure</h2>
+      <p>Choose an element for its meaning and native behavior, not merely its default appearance. A heading should be a heading even if CSS later changes how it looks.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Element</th><th>Use it for</th><th>Common misuse</th></tr></thead>
+        <tbody>
+          <tr><td><code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code></td><td>Introductory or closing content for the page or a section.</td><td>Assuming a header/footer can appear only once or only at page level.</td></tr>
+          <tr><td><code>&lt;nav&gt;</code></td><td>A significant group of navigation links.</td><td>Wrapping every cluster of links in a navigation landmark.</td></tr>
+          <tr><td><code>&lt;main&gt;</code></td><td>The dominant content unique to the current page.</td><td>Using it for a site-wide sidebar or repeated site chrome.</td></tr>
+          <tr><td><code>&lt;article&gt;</code></td><td>Self-contained content that can stand on its own.</td><td>Choosing it solely because a card has a border.</td></tr>
+          <tr><td><code>&lt;section&gt;</code></td><td>A thematic group, usually with a heading.</td><td>Replacing every generic wrapper with a section.</td></tr>
+          <tr><td><code>&lt;aside&gt;</code></td><td>Related but complementary content.</td><td>Using it for any content placed at the side by CSS.</td></tr>
+          <tr><td><code>&lt;div&gt;</code>, <code>&lt;span&gt;</code></td><td>Generic grouping when no semantic element fits.</td><td>Thinking non-semantic containers are inherently bad.</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Headings create a navigable hierarchy</h3>
+      <p>Use headings to describe the content that follows. Do not select a heading level just to get a particular font size; use CSS for presentation. A skipped level may be appropriate in some structures, but a coherent hierarchy is easier for all readers to navigate.</p>
+      <pre><code>&lt;main&gt;
+  &lt;h1&gt;Accessible travel guide&lt;/h1&gt;
+  &lt;section aria-labelledby="planning-title"&gt;
+    &lt;h2 id="planning-title"&gt;Plan your trip&lt;/h2&gt;
+    &lt;h3&gt;Choose a destination&lt;/h3&gt;
+    &lt;p&gt;...&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</code></pre>
+      <h3>Native controls versus generic elements</h3>
+      <p>Use <code>&lt;button&gt;</code> for an action and <code>&lt;a href="..."&gt;</code> for navigation. Native elements support keyboard and accessibility behavior that a clickable <code>&lt;div&gt;</code> does not provide automatically.</p>
+    </section>
+
+    <section class="guide-section" id="content">
+      <h2>5. Text, links, images and lists</h2>
+      <h3>Text and inline meaning</h3>
+      <ul>
+        <li><code>&lt;p&gt;</code> represents a paragraph; use <code>&lt;br&gt;</code> for a meaningful line break, not for layout spacing.</li>
+        <li><code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code> convey importance and stress emphasis; use CSS when the intent is only visual bold or italics.</li>
+        <li><code>&lt;code&gt;</code>, <code>&lt;pre&gt;</code>, <code>&lt;blockquote&gt;</code>, <code>&lt;time&gt;</code> and <code>&lt;abbr&gt;</code> communicate specific content roles.</li>
+        <li>Use <code>&lt;ul&gt;</code> for an unordered group, <code>&lt;ol&gt;</code> when order matters, and <code>&lt;dl&gt;</code> for terms and associated descriptions.</li>
+      </ul>
+      <h3>Links and images</h3>
+      <pre><code>&lt;a href="/guides/forms"&gt;Read the forms guide&lt;/a&gt;
+
+&lt;img src="/images/city-800.webp"
+     alt="The old town beside the river at sunset"
+     width="800" height="533"&gt;
+
+&lt;figure&gt;
+  &lt;img src="/images/diagram.svg" alt="Request flow from browser to API"&gt;
+  &lt;figcaption&gt;A request passes through the gateway before reaching the service.&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+      <ul>
+        <li>Write link text that makes sense out of context; avoid repeated vague labels such as “click here.”</li>
+        <li>For images, convey the meaningful information in alternative text. Use <code>alt=""</code> for decorative images so they can be ignored by assistive technology.</li>
+        <li>Provide intrinsic <code>width</code> and <code>height</code> when known to reserve layout space and reduce layout shift.</li>
+        <li>Do not put a second link inside an already linked card; structure the card to avoid nested interactive controls.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="forms">
+      <h2>6. Forms, labels and native validation</h2>
+      <p>Forms are a contract between the person, the browser and the server. Use the appropriate input type, associate every control with a visible label, and validate on the server even when client-side constraints are present.</p>
+      <div class="diagram">
+        <form class="form-demo" action="#forms" method="get" aria-label="Example event registration form">
+          <label for="demo-email">Email address</label>
+          <input id="demo-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required />
+          <label for="demo-guests">Number of guests</label>
+          <select id="demo-guests" name="guests">
+            <option value="1">1 guest</option><option value="2">2 guests</option>
+          </select>
+          <button type="submit">Preview form behavior</button>
+        </form>
+      </div>
+      <pre><code>&lt;form action="/register" method="post"&gt;
+  &lt;label for="email"&gt;Email address&lt;/label&gt;
+  &lt;input id="email" name="email" type="email"
+         autocomplete="email" required&gt;
+  &lt;button type="submit"&gt;Register&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      <p>The example above demonstrates native browser validation. Submitting it does not register anyone; the sample form intentionally has no application backend.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Attribute / control</th><th>Why it matters</th><th>Remember</th></tr></thead>
+        <tbody>
+          <tr><td><code>name</code></td><td>Provides the field key in submitted form data.</td><td>An input without a name is generally not included in submission.</td></tr>
+          <tr><td><code>label</code> + <code>for</code></td><td>Provides an accessible, clickable name.</td><td>The <code>for</code> value must match the control's unique <code>id</code>.</td></tr>
+          <tr><td><code>type</code></td><td>Enables suitable input UI, keyboard and validation.</td><td>Use meaningful types such as email, date, number and password.</td></tr>
+          <tr><td><code>required</code>, <code>min</code>, <code>pattern</code></td><td>Express constraints and native constraint validation.</td><td>Client validation improves UX; the server remains authoritative.</td></tr>
+          <tr><td><code>autocomplete</code></td><td>Hints the purpose of common information fields.</td><td>Use the correct token so autofill can help the user.</td></tr>
+          <tr><td><code>fieldset</code> and <code>legend</code></td><td>Group related controls and name the group.</td><td>Useful for radio groups and related checkbox sets.</td></tr>
+          <tr><td><code>button</code></td><td>Creates a native form action.</td><td>Set <code>type="button"</code> for a non-submit button inside a form.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="callout"><p><strong>Practical form checklist:</strong> keyboard-operable controls, visible labels, clear error messages, preserved values after errors, appropriate autocomplete, server-side validation and a success state that assistive technology can discover.</p></div>
+    </section>
+
+    <section class="guide-section" id="accessibility">
+      <h2>7. Accessibility starts with HTML</h2>
+      <p>Accessible HTML gives assistive technology reliable names, roles, states and relationships. Prefer built-in semantics; add ARIA only when native HTML cannot express the needed information or interaction.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Need</th><th>Prefer</th><th>Test by asking</th></tr></thead>
+        <tbody>
+          <tr><td>Action</td><td><code>&lt;button&gt;</code> with a clear accessible name.</td><td>Can I reach and activate it by keyboard?</td></tr>
+          <tr><td>Navigation</td><td><code>&lt;a href&gt;</code> with descriptive link text.</td><td>Does the destination or purpose make sense?</td></tr>
+          <tr><td>Input name</td><td>A visible, programmatically associated <code>&lt;label&gt;</code>.</td><td>Is the label announced when the field receives focus?</td></tr>
+          <tr><td>Image meaning</td><td>Context-aware alternative text or empty alt for decoration.</td><td>Would removing the image lose information?</td></tr>
+          <tr><td>Page regions</td><td>Semantic landmarks with distinct labels if repeated.</td><td>Can a user jump directly to the primary content?</td></tr>
+          <tr><td>Dynamic state</td><td>Native state where possible; concise ARIA when needed.</td><td>Is the state exposed and updated at the right time?</td></tr>
+        </tbody>
+      </table></div>
+      <h3>ARIA: useful but not a replacement for semantics</h3>
+      <ul>
+        <li>ARIA can communicate roles, names, states and relationships; it does not automatically implement keyboard behavior.</li>
+        <li>Adding a role does not change the default behavior of an element. A custom widget still needs focus management and keyboard interaction.</li>
+        <li>Do not override native semantics without a clear reason. Incorrect ARIA can make the experience less accessible.</li>
+        <li>Use <code>aria-labelledby</code> to reference visible naming text where that is appropriate; use <code>aria-label</code> when a visible label is unavailable and the control still needs a name.</li>
+      </ul>
+      <div class="callout"><p><strong>Good verification:</strong> inspect the accessibility tree, navigate without a mouse, test zoom and reflow, and involve assistive technology users or established manual test procedures. Automated checkers catch some issues, not all of them.</p></div>
+    </section>
+
+    <section class="guide-section" id="browser">
+      <h2>8. Browser parsing and resource loading</h2>
+      <p>The browser parses HTML incrementally and can construct the DOM before the entire response has arrived. Resource discovery and loading interact with parsing; script placement and attributes affect when scripts fetch and execute.</p>
+      <div class="diagram" role="img" aria-label="A simplified browser loading sequence from HTML response, parsing, resource discovery and DOM construction to style, layout and paint.">
+        <div class="flow"><span>HTML response<br />bytes arrive</span><b class="arrow" aria-hidden="true">&rarr;</b><span>Parse HTML<br />build DOM</span><b class="arrow" aria-hidden="true">&rarr;</b><span>Discover resources<br />CSS · images · scripts</span><b class="arrow" aria-hidden="true">&rarr;</b><span>Style · layout<br />paint · interaction</span></div>
+      </div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Script approach</th><th>Behavior</th><th>Typical consideration</th></tr></thead>
+        <tbody>
+          <tr><td>Classic script in head</td><td>Can pause HTML parsing while fetched and executed.</td><td>May delay rendering and DOM availability if not deferred.</td></tr>
+          <tr><td><code>defer</code></td><td>Fetches in parallel, executes after parsing, preserves order among deferred classic scripts.</td><td>Good default for scripts that need the parsed document.</td></tr>
+          <tr><td><code>async</code></td><td>Fetches in parallel and executes as soon as ready; execution order is not guaranteed.</td><td>Use for independent scripts that do not depend on parse order.</td></tr>
+          <tr><td><code>type="module"</code></td><td>Uses module loading; deferred by default and supports imports.</td><td>Account for module dependency graph and deployment headers.</td></tr>
+          <tr><td>Script near end of body</td><td>Often runs after preceding markup has been parsed.</td><td>Still consider module/defer semantics and avoid relying on placement alone.</td></tr>
+        </tbody>
+      </table></div>
+      <p>CSS can block rendering while styles are being resolved. Images are generally fetched as resources. Exact timing depends on browser, cache, network, priority and page state; describe the general behavior rather than claiming every browser follows an identical timeline.</p>
+    </section>
+
+    <section class="guide-section" id="metadata">
+      <h2>9. Metadata, SEO and sharing</h2>
+      <p>Metadata helps browsers, search engines and link previews understand a page. It complements useful content and a sensible information architecture; metadata alone cannot make weak content authoritative.</p>
+      <pre><code>&lt;head&gt;
+  &lt;title&gt;HTML Forms: Labels and Validation | Example&lt;/title&gt;
+  &lt;meta name="description"
+        content="Learn to build accessible HTML forms with native controls."&gt;
+  &lt;link rel="canonical" href="https://example.com/guides/forms"&gt;
+  &lt;meta property="og:title" content="HTML Forms: Labels and Validation"&gt;
+  &lt;meta property="og:description"
+        content="A practical guide to accessible, resilient forms."&gt;
+  &lt;meta property="og:type" content="article"&gt;
+&lt;/head&gt;</code></pre>
+      <ul>
+        <li>Use a unique, descriptive title and accurate description for each important page.</li>
+        <li>Set the document language and use meaningful headings and link text.</li>
+        <li>Use canonical URLs only when the page has a clear preferred address; avoid pointing unrelated pages to one canonical.</li>
+        <li>Keep social metadata consistent with the visible page. Provide relevant image dimensions and alternate descriptions when using preview images.</li>
+        <li>Structured data is optional and must accurately describe content visible on the page.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="performance">
+      <h2>10. Performance and responsive media</h2>
+      <p>Good HTML makes important resources discoverable, avoids unnecessary bytes, and reserves space for media. Tune loading based on content priority and measurements rather than applying attributes everywhere.</p>
+      <pre><code>&lt;img
+  src="/images/team-800.webp"
+  srcset="/images/team-480.webp 480w,
+          /images/team-800.webp 800w,
+          /images/team-1200.webp 1200w"
+  sizes="(max-width: 600px) 100vw, 800px"
+  width="1200" height="800"
+  alt="The product team reviewing a design"&gt;
+
+&lt;img src="/images/related-story.webp"
+     loading="lazy"
+     width="640" height="420"
+     alt="A commuter using the travel app"&gt;</code></pre>
+      <ul>
+        <li><strong><code>srcset</code> and <code>sizes</code>:</strong> let the browser select a suitable image source for resolution and layout conditions.</li>
+        <li><strong><code>loading="lazy"</code>:</strong> can defer off-screen images; do not lazy-load the likely Largest Contentful Paint image by default.</li>
+        <li><strong>Dimensions:</strong> intrinsic width and height help reserve aspect ratio before image bytes arrive.</li>
+        <li><strong><code>&lt;picture&gt;</code>:</strong> supports art direction and format alternatives; retain a usable fallback <code>&lt;img&gt;</code>.</li>
+        <li><strong>Media alternatives:</strong> provide captions or transcripts where needed and avoid autoplaying disruptive audio.</li>
+        <li><strong>Measurement:</strong> inspect Core Web Vitals and real user data; verify improvements on target devices and networks.</li>
+      </ul>
+      <div class="callout"><p><strong>Senior trade-off:</strong> loading priority should reflect what is visible and useful first. Eagerly fetching every image wastes bandwidth; delaying the main hero can hurt perceived performance. Measure and prioritize intentionally.</p></div>
+    </section>
+
+    <section class="guide-section" id="advanced">
+      <h2>11. Advanced HTML, security and resilience</h2>
+      <h3>Progressive enhancement</h3>
+      <p>Start with meaningful content and functional links/forms, then enhance the experience with CSS and JavaScript. When a feature is unavailable or fails, users should retain a usable path wherever possible.</p>
+      <h3>Tables and structured data</h3>
+      <ul>
+        <li>Use tables for genuinely tabular data, not for page layout.</li>
+        <li>Provide column or row headers with <code>&lt;th&gt;</code>; use <code>scope</code> when it clarifies header relationships.</li>
+        <li>Use <code>&lt;caption&gt;</code> to identify the table. For complex tables, plan explicit header associations and test the result.</li>
+      </ul>
+      <h3>Security-sensitive markup</h3>
+      <ul>
+        <li>When opening a new tab, use <code>rel="noopener"</code> (modern browsers commonly imply it for <code>target="_blank"</code>, but explicit intent remains clear); consider whether <code>noreferrer</code> is appropriate.</li>
+        <li>HTML escaping and safe DOM APIs matter when rendering untrusted text. Do not concatenate user input into HTML and inject it unsafely.</li>
+        <li>Browser form validation is not authorization or security validation. Treat all client-supplied values as untrusted on the server.</li>
+        <li>Use a Content Security Policy and other security headers as part of the application/server configuration; HTML alone is not a complete security boundary.</li>
+      </ul>
+      <h3>Maintainability at team scale</h3>
+      <ul>
+        <li>Define semantic patterns in the design system and component API, while allowing meaningful content-specific markup.</li>
+        <li>Lint templates and validate representative pages in CI; keep exceptions explicit rather than weakening checks globally.</li>
+        <li>Review actual rendered DOM and accessibility output, not only component source snapshots.</li>
+        <li>Use browser-native features where they meet product needs; custom widgets create ongoing keyboard, screen-reader and maintenance obligations.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="questions">
+      <h2>12. Interview questions and practice prompts</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Question</th><th>What a clear answer should cover</th></tr></thead>
+        <tbody>
+          <tr><td>What is semantic HTML?</td><td>Meaningful elements, native behavior, accessibility exposure and maintainability—not just tag names.</td></tr>
+          <tr><td>When do you choose section or article?</td><td>Whether content is thematic grouping or self-contained/reusable content; explain the actual context.</td></tr>
+          <tr><td>What is the difference between a button and a link?</td><td>Action versus navigation, built-in interaction behavior and correct destination/action semantics.</td></tr>
+          <tr><td>How do you make a form accessible?</td><td>Labels, grouping, input types, instructions, errors, keyboard use and server-side validation.</td></tr>
+          <tr><td>What does defer do?</td><td>Parallel fetch, execution after parsing, and ordered execution for deferred classic scripts.</td></tr>
+          <tr><td>How do you choose image alt text?</td><td>Purpose and context; meaningful alternative for informative images, empty alt for decorative images.</td></tr>
+          <tr><td>When would you use ARIA?</td><td>After native semantics are considered; explain naming/state needs and required behavior/testing.</td></tr>
+          <tr><td>How would you improve a slow content page?</td><td>Measure first, inspect critical resources and images, reduce unnecessary bytes, reserve layout and validate outcome.</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Practice exercise: review an event signup page</h3>
+      <ol>
+        <li>Identify the page title, primary heading, landmarks and content hierarchy.</li>
+        <li>Make the signup form keyboard-operable and provide associated labels, helpful errors and suitable autocomplete.</li>
+        <li>Check each link for a descriptive name and each image for context-appropriate alternative text.</li>
+        <li>Explain what happens if JavaScript fails, the server rejects an address, or the page is used at high zoom.</li>
+        <li>For a senior answer, discuss how a shared component would preserve these behaviors and how you would test it in CI and real browsers.</li>
+      </ol>
+      <div class="callout"><p><strong>Answer structure:</strong> state the user need → choose the semantic markup → describe native and assistive-technology behavior → mention failure cases → explain how you would test. Add trade-offs where they are relevant.</p></div>
+    </section>
+
+    <section class="guide-section" id="checklist">
+      <h2>13. HTML interview checklist</h2>
+      <ul class="checklist">
+        <li>Write a valid, language-tagged document skeleton.</li>
+        <li>Use headings and landmarks to describe content hierarchy.</li>
+        <li>Choose links for navigation and buttons for actions.</li>
+        <li>Build labelled forms with correct types and names.</li>
+        <li>Explain accessible names, image alternatives and ARIA restraint.</li>
+        <li>Describe DOM construction and script loading trade-offs.</li>
+        <li>Use responsive images and prioritize resources intentionally.</li>
+        <li>Discuss progressive enhancement and safe handling of input.</li>
+        <li>Test keyboard use, zoom, assistive technology and real content.</li>
+        <li>Explain measurable trade-offs rather than reciting tag lists.</li>
+      </ul>
+      <div class="callout"><p><strong>Takeaway:</strong> strong HTML is a dependable content contract. It gives users and browsers meaningful structure, keeps native interactions intact, and gives the rest of the front-end a sound foundation.</p></div>
+      <p>#HTML #TechnicalInterview #Accessibility #FrontendDevelopment #WebPerformance #SemanticHTML</p>
+    </section>
+  </main>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
