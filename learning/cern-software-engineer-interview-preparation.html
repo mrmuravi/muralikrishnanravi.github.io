@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CERN Software Engineer Interview Preparation: 30-Day Plan | Muralikrishnan Ravi</title>
+  <meta name="description" content="A CERN FAP Business Computing Software Engineer preparation guide based on vacancy FAP-BC-DL-2026-236-LD: Java/Spring, React, Oracle SQL, AI-assisted development, the published interview timeline and a focused 30-day plan." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/learning/cern-software-engineer-interview-preparation.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="CERN Software Engineer Interview Preparation: 30-Day Plan" />
+  <meta property="og:description" content="A vacancy-specific preparation plan for CERN Software Engineer FAP-BC-DL-2026-236-LD, including technical and final interview preparation." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/learning/cern-software-engineer-interview-preparation.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #1f2328; background: #fff; }
+    a { color: #1e3a8a; text-underline-offset: 4px; }
+    a:hover { color: #172554; }
+    a:focus-visible { outline: 2px solid #1e3a8a; outline-offset: 5px; }
+    nav { max-width: 1024px; margin: auto; padding: 22px 24px; display: flex; justify-content: space-between; gap: 24px; }
+    nav a { text-decoration: none; font-size: 14px; }
+    .brand { font-weight: 600; color: #1f2328; }
+    body > header { border-bottom: 1px solid #f3f4f6; }
+    main { max-width: 860px; margin: auto; padding: 72px 24px 80px; }
+    .eyebrow { color: #1e3a8a; text-transform: uppercase; letter-spacing: .15em; font-size: 12px; font-weight: 600; }
+    h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -.045em; line-height: 1.12; margin: 20px 0; }
+    h2 { font-size: 25px; line-height: 1.35; letter-spacing: -.025em; color: #1f2328; margin: 42px 0 16px; }
+    h3 { font-size: 20px; line-height: 1.4; color: #1f2328; margin: 28px 0 10px; }
+    .intro { font-size: 21px; line-height: 1.65; color: #4b5563; }
+    .meta { font-size: 14px; color: #6b7280; margin: 24px 0 48px; }
+    .body { font-size: 17px; line-height: 1.8; color: #374151; }
+    .body p { margin: 0 0 1.1em; }
+    strong { color: #1f2328; }
+    ul, ol { padding-left: 24px; }
+    li { margin: 8px 0; }
+    .callout { background: #eff3ff; border-left: 3px solid #1e3a8a; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 32px 0; }
+    .toc { padding: 22px 24px; margin-bottom: 40px; border: 1px solid #e5e7eb; border-radius: 12px; background: #f9fafb; }
+    .toc h2 { margin: 0 0 10px; font-size: 18px; }
+    .toc ul { columns: 2; margin: 0; }
+    .table-scroll { overflow-x: auto; margin: 24px 0 32px; }
+    table { width: 100%; min-width: 650px; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
+    th, td { border: 1px solid #e5e7eb; padding: 11px 12px; text-align: left; vertical-align: top; }
+    th { background: #f9fafb; color: #1f2328; }
+    .week { padding: 18px 20px; margin: 20px 0; border: 1px solid #e5e7eb; border-radius: 12px; }
+    .week h3 { margin: 0 0 10px; }
+    .week p:last-child { margin-bottom: 0; }
+    .sources { border-top: 1px solid #e5e7eb; margin-top: 48px; font-size: 14px; line-height: 1.8; }
+    .sources li { margin: 12px 0; }
+    .share-actions { display: flex; align-items: center; gap: 10px; margin: -30px 0 44px; }
+    .share-actions button, .share-actions a { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #e5e7eb; border-radius: 50%; background: #fff; color: #4b5563; text-decoration: none; cursor: pointer; }
+    .share-actions button:hover, .share-actions a:hover { border-color: #1e3a8a; color: #1e3a8a; background: #eff3ff; }
+    .share-actions svg { width: 17px; height: 17px; }
+    .share-status { font-size: 12px; color: #6b7280; }
+    footer { border-top: 1px solid #f3f4f6; padding: 32px 24px; text-align: center; font-size: 14px; color: #6b7280; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 16px; top: 16px; padding: 12px; background: white; }
+    @media (max-width: 640px) { main { padding: 48px 18px 64px; } nav { align-items: flex-start; } .toc ul { columns: 1; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to preparation plan</a>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#1e3a8a">.</span>Ravi</a>
+      <a href="../index.html#learning">&larr; Technical Interview</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article aria-labelledby="post-title">
+      <header>
+        <p class="eyebrow">Technical Interview · Strategic Preparation</p>
+        <h1 id="post-title">CERN Software Engineer Interview Preparation: A Strategic 30-Day Plan</h1>
+        <p class="intro">A vacancy-specific preparation system for CERN Business Computing: strengthen Java/Spring and full-stack engineering, demonstrate responsible AI-assisted development, and prepare for the published technical and final interview stages.</p>
+        <p class="meta">By Muralikrishnan Ravi · <time datetime="2026-12-13">13 December 2026</time></p>
+      </header>
+      <div class="share-actions" aria-label="Share this article">
+        <button type="button" class="share-button" aria-label="Share article" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.1M8.7 13.3l6.6 4.1"/></svg></button>
+        <a href="mailto:?subject=CERN%20Software%20Engineer%20Interview%20Preparation&amp;body=https%3A%2F%2Fmuralikrishnanravi.github.io%2Flearning%2Fcern-software-engineer-interview-preparation.html" aria-label="Share by email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        <span class="share-status" role="status" aria-live="polite"></span>
+      </div>
+      <div class="body">
+        <aside class="callout" aria-label="Vacancy reference"><strong>Reference vacancy:</strong> <a href="https://careers.cern/jobs/fap-bc-dl-2026-236-ld/">Software Engineer, FAP-BC-DL-2026-236-LD</a>, in CERN's Business Computing group within Finance and Administrative Processes. The vacancy lists an application deadline of <strong>13 January 2027 at 23:59 Geneva time</strong>, a technical test and interview at the end of January, and a final interview in early/mid-February. These dates and vacancy details can change; confirm them on the official posting and in any invitation.</aside>
+
+        <nav class="toc" aria-label="Contents">
+          <h2>In this guide</h2>
+          <ul>
+            <li><a href="#strategy">Set a target and baseline</a></li>
+            <li><a href="#role-map">Map preparation to the role</a></li>
+            <li><a href="#shortlist">Shortlist roles strategically</a></li>
+            <li><a href="#schedule">Efficient study schedule</a></li>
+            <li><a href="#timeline">Work backward from the interviews</a></li>
+            <li><a href="#plan">The 30-day plan</a></li>
+            <li><a href="#interviews">Interview execution strategy</a></li>
+            <li><a href="#application">Application and readiness checklist</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="strategy">1. Start with the vacancy and a skills baseline</h2>
+        <p>This posting describes a multidisciplinary agile product team delivering and operating business-critical applications across areas such as HR, Finance, Procurement, Logistics and Accelerator Operations. The work spans understanding business needs, design, development, testing, integration, modernization, deployment and operational support. It emphasizes high-quality, secure and maintainable delivery, collaboration with product owners and stakeholders, and critical evaluation of AI-generated outputs.</p>
+        <p>Before studying, turn those responsibilities into evidence. For each requirement, identify one real example, your specific contribution, a decision you made, and an outcome or lesson. Separate <strong>required experience</strong> from additional profile items; do not treat every technology named in the posting as equally weighted.</p>
+        <ol>
+          <li><strong>Translate requirements into evidence.</strong> Build a requirement-to-evidence matrix for Java/Spring, frontend, SQL/data, delivery quality, AI tools, integration/operations and teamwork.</li>
+          <li><strong>Find gaps.</strong> Mark each skill as strong, workable or weak, based on evidence rather than confidence alone.</li>
+          <li><strong>Choose measurable outcomes.</strong> For example, implement and test a small Spring feature, explain a relational query and index, or tell a clear production-incident story.</li>
+          <li><strong>Set available hours.</strong> The plan allocates about 100 hours over 30 days before the stated application deadline. Preserve deliberate practice and review if you need to reduce the hours.</li>
+        </ol>
+        <p>Take a short baseline: solve one unfamiliar coding problem under a 40-minute limit, sketch a system you know without notes, explain one AI-assisted coding example and answer two behavioral questions. Record where correctness, depth or clarity break down. Repeat comparable exercises weekly.</p>
+
+        <h2 id="role-map">2. Turn the job description into a focused topic map</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Vacancy signal</th><th>Preparation focus</th><th>Evidence to rehearse</th></tr></thead>
+            <tbody>
+              <tr><td>Java and Spring ecosystem</td><td>Java collections, generics, exceptions, concurrency basics; Spring Boot request flow, dependency injection, configuration, validation, persistence and security fundamentals.</td><td>Walk through a Java/Spring feature from request to data store; explain tests, error handling and a design trade-off.</td></tr>
+              <tr><td>Modern frontend: JavaScript/TypeScript and React, Angular or similar</td><td>Choose the framework you know best; review component/state flow, forms, API integration, async behavior, error/loading states and frontend testing.</td><td>Describe a full-stack feature and how client and server contracts, validation and failures were handled.</td></tr>
+              <tr><td>REST APIs and relational databases; Oracle/PL/SQL is listed</td><td>Resource design, HTTP semantics, validation, idempotency, SQL joins/aggregations, transactions, indexes and schema evolution. Review Oracle SQL/PL/SQL concepts if unfamiliar; prioritize transferable relational fundamentals.</td><td>Design an API and schema for a business workflow; explain query behavior, constraints, transaction boundaries and safe change/migration.</td></tr>
+              <tr><td>Git, automated tests, CI/CD and software lifecycle</td><td>Branch/review workflow, unit/integration testing, test data, pipeline stages, quality gates, deployment, rollback and release confidence.</td><td>Explain how a change moved from commit through review and automated checks to deployment, including a failure caught before production.</td></tr>
+              <tr><td>AI-assisted development with critical review</td><td>Use AI for bounded generation, refactoring, tests or code analysis; verify requirements, behavior, security, privacy, licensing/dependencies and maintainability.</td><td>Give a concrete example: task and context supplied, generated suggestion, how it was validated, what was rejected or changed, and who remained accountable.</td></tr>
+              <tr><td>Containers, Kubernetes, messaging and integration</td><td>Docker images/containers, Kubernetes deployment/service/configuration/health concepts; event-driven patterns, retries, ordering, duplicates and failure handling.</td><td>Sketch an integration and explain how it handles timeouts, retries, duplicate events, observability and operational ownership.</td></tr>
+              <tr><td>Legacy modernization and application ownership</td><td>Characterization tests, incremental replacement, compatibility, data migration, business continuity, monitoring, troubleshooting and root-cause analysis.</td><td>Tell a modernization or incident case from discovery through rollout and measurable follow-up, including risks and stakeholder communication.</td></tr>
+              <tr><td>Agile collaboration and business understanding</td><td>Requirement discovery, clarifying assumptions, iterative delivery, code review, constructive challenge, concise communication and knowledge sharing.</td><td>Describe how you aligned a stakeholder need with a technical solution, surfaced a disagreement and delivered a dependable outcome.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The profile lists a Master's degree or equivalent relevant experience. It also names spoken and written English and a commitment to learn French. Treat those, and the nationality/previous CERN staff-contract criteria, as explicit checks against the live vacancy—not as topics to infer or improvise during an interview.</p>
+
+        <h2 id="shortlist">3. Application fit and shortlisting strategy</h2>
+        <p>For this specific opening, first verify eligibility on the live posting: CERN states that applicants must be nationals of a Member or Associate Member State, lists current nationality ceiling exclusions, and says people who previously held a CERN Staff contract are not eligible for these positions. Check the exact current criteria yourself before investing in the application; do not rely on an old copy of the posting.</p>
+        <p>Then evaluate the role with the weighted rubric below. Build a broader shortlist only from roles whose eligibility and core responsibilities fit; track each independently rather than sending the same materials everywhere.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Fit dimension</th><th>Questions to ask</th><th>Suggested weight</th></tr></thead>
+            <tbody>
+              <tr><td>Core engineering match</td><td>Can I show strong evidence for the required language, software delivery and problem-solving experience?</td><td>30%</td></tr>
+              <tr><td>Role responsibilities</td><td>Have I built, operated, modernized or supported systems similar to the work described?</td><td>25%</td></tr>
+              <tr><td>Domain and mission</td><td>Can I explain why this organization, environment or mission genuinely interests me?</td><td>15%</td></tr>
+              <tr><td>Growth and learning fit</td><td>Are gaps realistic to close, and does the role build on strengths I want to use?</td><td>15%</td></tr>
+              <tr><td>Practical constraints</td><td>Do location, work authorization, contract, timing and other stated conditions work for me?</td><td>15%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Score each dimension from 1 to 5, multiply by its weight, and use the result to prioritize research—not as an automatic pass/fail rule. Check all eligibility requirements separately: a strong skills score cannot override a mandatory condition. For this role, show evidence for Java/Spring and end-to-end software delivery first; then make your frontend, SQL, AI-validation and operational strengths easy to find. Do not claim Oracle/PL/SQL, Kubernetes or CERN-specific experience you do not have; state the closest transferable work and how you would close the gap.</p>
+        <h3>Build a tailored application pack</h3>
+        <ul>
+          <li><strong>CV:</strong> CERN's application tips recommend a clear, concise CV, ideally no more than two A4 pages, in English or French. Put relevant engineering evidence near the top and quantify only what you can substantiate. Follow the vacancy's current document instructions.</li>
+          <li><strong>Project stories:</strong> Prepare two or three examples spanning delivery, reliability, collaboration, modernization or problem-solving. Explain your individual contribution precisely.</li>
+          <li><strong>Motivation:</strong> Connect the organization's mission and the role's work to a real interest or experience. Avoid generic praise.</li>
+          <li><strong>Motivation:</strong> Connect your experience to reliable business systems that enable CERN's scientific organization, and explain genuine interest in the role's FAP Business Computing context.</li>
+          <li><strong>Application questions:</strong> Answer each prompt directly, accurately and in the requested format. The vacancy asks for a CV and any relevant supporting document; check the current portal for the exact required fields.</li>
+          <li><strong>Submission hygiene:</strong> Submit through the official CERN careers/SmartRecruiters flow before 13 January 2027, 23:59 Geneva time. Review every field and attachment, save the submitted version and monitor the application portal/email.</li>
+        </ul>
+
+        <h2 id="schedule">4. An efficient daily schedule</h2>
+        <p>A repeatable routine beats occasional marathon sessions. The default is around 3 hours 20 minutes per day, averaging 100 hours across the month. Adjust the blocks to your calendar; keep one lighter review day each week and protect sleep and recovery.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Block</th><th>Time</th><th>How to use it</th></tr></thead>
+            <tbody>
+              <tr><td>Retrieval warm-up</td><td>10 min</td><td>Recall yesterday's patterns or explain one concept without notes.</td></tr>
+              <tr><td>Focused technical study</td><td>45 min</td><td>Study one narrow topic, then close the reference and summarize it.</td></tr>
+              <tr><td>Break</td><td>10 min</td><td>Step away from the screen.</td></tr>
+              <tr><td>Deliberate practice</td><td>60 min</td><td>Solve a problem, design a system, or implement a small exercise under realistic constraints.</td></tr>
+              <tr><td>Engineering depth</td><td>40 min</td><td>Prioritize Java/Spring and full-stack delivery; rotate React, SQL/Oracle, tests/CI, AI validation and operations.</td></tr>
+              <tr><td>Interview communication</td><td>20 min</td><td>Record a concise explanation, behavioral story or design summary.</td></tr>
+              <tr><td>Learning log</td><td>15 min</td><td>Write what worked, the gap to revisit and the next concrete task.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Practice loop:</strong> attempt first → explain your approach → check correctness and complexity → compare alternatives → note the failure mode → revisit the pattern after one, three and seven days. Maintain an error log with categories such as missed edge case, wrong invariant, API confusion, weak trade-off explanation or time management.</p>
+
+        <h2 id="timeline">5. Work backward from the published interview dates</h2>
+        <p>The vacancy provides more specific timing than the general CERN recruitment page. It states <strong>“Technical test and interview: end of January”</strong> and <strong>“Final interview: early/mid February.”</strong> It does not publish the test format, duration, platform, exact dates or interview panel. The general CERN process page notes that recruitment can include technical and behavioral assessments, panel interviews, asynchronous video interviews or informal discussions depending on the role; do not assume every format applies here. Follow the actual invitation if shortlisted.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Window</th><th>Primary objective</th><th>Practical focus</th></tr></thead>
+            <tbody>
+              <tr><td>13 Dec 2026–11 Jan 2027</td><td>Build fundamentals, role evidence and a tailored application.</td><td>Follow this 30-day plan; use 12 Jan as a submission buffer before the 13 Jan, 23:59 Geneva deadline.</td></tr>
+              <tr><td>13–20 Jan</td><td>Shift from broad learning to test-ready practice.</td><td>Daily timed coding/debugging, Java/Spring review, SQL/API exercises and clear verbal walkthroughs. Confirm logistics and format as soon as communicated.</td></tr>
+              <tr><td>Final week of January</td><td>Prepare for the stated technical test and interview.</td><td>Practice under the confirmed constraints; explain assumptions, design decisions, tests and trade-offs. Do not cram new frameworks the night before.</td></tr>
+              <tr><td>After the technical stage–early/mid-February</td><td>Prepare for the published final interview stage.</td><td>Review the first-stage questions and feedback, deepen project stories, collaboration examples, motivation for CERN/FAP, and questions for the team.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The dates above translate the vacancy's stated timing into a preparation cadence; they are not extra dates published by CERN. If the actual invitation differs, use that schedule. Since the posting does not specify whether the technical test is live coding, an offline task or another assessment, prepare transferable skills and ask the recruiter about permitted tools, format and logistics where appropriate.</p>
+
+        <h2 id="plan">6. The 30-day preparation plan</h2>
+        <p>Each day should produce a small artifact: a solved problem with notes, a diagram, a tested API, a concise story or a recorded mock answer. The listed problems are practice goals, not a requirement to maximize problem count at the expense of understanding.</p>
+        <div class="week">
+          <h3>Week 1 · DSA foundations and Java refresh</h3>
+          <p><strong>Day 1:</strong> Arrays, complexity, constraints and edge cases; solve three easy array problems and explain Big-O.</p>
+          <p><strong>Day 2:</strong> Strings and sliding windows; solve three focused problems and write down the window invariant.</p>
+          <p><strong>Day 3:</strong> HashMap/HashSet and frequency counting; solve three problems and compare expected versus worst-case behavior.</p>
+          <p><strong>Day 4:</strong> Two pointers and duplicate detection; solve two problems and state why the pointer movement is safe.</p>
+          <p><strong>Day 5:</strong> Sorting and binary search; implement or trace the core patterns and solve two search problems.</p>
+          <p><strong>Day 6:</strong> Java Collections, generics, streams, Optional and functional interfaces; implement small examples and explain when not to use streams.</p>
+          <p><strong>Day 7:</strong> Weekly retrieval and review; solve five mixed problems, redo one missed question, and record a 10-minute Java fundamentals explanation.</p>
+        </div>
+        <div class="week">
+          <h3>Week 2 · Intermediate DSA, SQL and data fundamentals</h3>
+          <p><strong>Day 8:</strong> Linked lists, reversal and fast/slow pointers; draw pointer updates before coding.</p>
+          <p><strong>Day 9:</strong> Stacks, queues and valid parentheses; introduce monotonic-stack reasoning with one example.</p>
+          <p><strong>Day 10:</strong> Queue operations and BFS; trace a graph or grid with a visited set and discuss complexity.</p>
+          <p><strong>Day 11:</strong> Trees, DFS traversals and BFS; solve traversal and depth-style problems recursively and iteratively.</p>
+          <p><strong>Day 12:</strong> Binary search trees and invariants; implement search/insert and solve one validation or traversal problem.</p>
+          <p><strong>Day 13:</strong> SQL joins, grouping, aggregation and NULL behavior; write queries from plain-language requirements and review Oracle SQL syntax differences if relevant.</p>
+          <p><strong>Day 14:</strong> Data modeling, indexes, transactions and ACID; sketch a schema, inspect query access patterns, review PL/SQL procedure/package fundamentals and complete a weekly DSA review.</p>
+        </div>
+        <div class="week">
+          <h3>Week 3 · Enterprise engineering and system design</h3>
+          <p><strong>Day 15:</strong> REST resource modeling, HTTP methods and status codes; design a small API and define validation rules.</p>
+          <p><strong>Day 16:</strong> Versioning, errors, pagination and idempotency; describe safe retries and consistent error responses.</p>
+          <p><strong>Day 17:</strong> Spring Boot, dependency injection, configuration, validation and security basics; trace a request through controller, service, repository and database layers.</p>
+          <p><strong>Day 18:</strong> React or your strongest frontend framework; connect a form and API to the backend, cover loading/errors and explain client/server validation.</p>
+          <p><strong>Day 19:</strong> Event-driven integration; explain messaging, retries, ordering, duplicate processing and how to observe asynchronous workflows.</p>
+          <p><strong>Day 20:</strong> Automated testing and CI/CD; create a test pyramid for a feature and describe review, pipeline quality gates, release and rollback.</p>
+          <p><strong>Day 21:</strong> Docker and Kubernetes concepts; review legacy modernization, deployment, monitoring and operational support with one end-to-end example.</p>
+        </div>
+        <div class="week">
+          <h3>Week 4 · AI-assisted engineering and interview readiness</h3>
+          <p><strong>Day 22:</strong> AI-assisted development workflow; use an approved tool on a bounded Java/Spring change or test-writing task and document the verification steps.</p>
+          <p><strong>Day 23:</strong> Critically review AI-generated output for functional fit, correctness, security, privacy, dependencies and maintainability; prepare a concrete example of a suggestion you rejected or modified.</p>
+          <p><strong>Day 24:</strong> Legacy modernization; prepare a case study covering discovery, characterization tests, compatibility, incremental change, data migration and rollback.</p>
+          <p><strong>Day 25:</strong> Lifecycle and production support; practice a monitoring/troubleshooting/root-cause story, including stakeholder updates and preventive follow-up.</p>
+          <p><strong>Day 26:</strong> Product-system design mock; design a business-critical workflow, clarifying stakeholder needs before addressing API, data, integration, security and operations.</p>
+          <p><strong>Day 27:</strong> Java/Spring plus frontend mock; implement or explain a small end-to-end feature, test it and discuss maintainability and deployment.</p>
+          <p><strong>Day 28:</strong> Technical test simulation; complete timed coding and SQL exercises, then review correctness, edge cases and communication.</p>
+          <p><strong>Day 29:</strong> Interview simulation; combine technical deep dive with behavioral stories on teamwork, ownership, problem-solving, quality and continuous improvement.</p>
+          <p><strong>Day 30:</strong> Final review; revisit the error log, tailor the CV and application to the vacancy, verify eligibility/documents and submit before the deadline. Continue short daily technical practice for the end-of-January test and interview.</p>
+        </div>
+
+        <h2>7. Allocate the 100 hours by impact</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Preparation area</th><th>Hours</th><th>Evidence of progress</th></tr></thead>
+            <tbody>
+              <tr><td>DSA and problem solving</td><td>30</td><td>Explain a repeatable approach; solve representative patterns with tested code.</td></tr>
+              <tr><td>Java, Spring Boot and frontend integration</td><td>20</td><td>Trace an end-to-end feature and justify design, testing and security choices.</td></tr>
+              <tr><td>APIs, system design and lifecycle</td><td>20</td><td>Clarify business requirements; design, integrate, deploy and operate a maintainable service.</td></tr>
+              <tr><td>SQL, relational databases and Oracle/PLSQL review</td><td>10</td><td>Write correct queries and explain schema, indexing and transaction choices.</td></tr>
+              <tr><td>Cloud-native, testing and integration</td><td>10</td><td>Explain containers/orchestration, automated quality gates, messaging and observability.</td></tr>
+              <tr><td>AI-assisted engineering</td><td>10</td><td>Demonstrate a verification-first workflow and articulate risks and controls.</td></tr>
+              <tr><th>Total</th><th>100</th><th>Adjust weights to the vacancy's stated emphasis and your baseline gaps.</th></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Use a simple weekly checkpoint: green means you can explain and demonstrate it without prompts; amber means you understand it but need practice; red means you need a focused revisit. Move time toward high-impact amber and red areas, but retain some mixed practice so knowledge transfers across topics.</p>
+
+        <h2 id="interviews">8. Prepare for each interview stage</h2>
+        <p><strong>Confirmed for this vacancy:</strong> a technical test and interview at the end of January, followed by a final interview in early/mid-February. The exact test format and the detailed agenda for either stage are not stated in the posting. The approaches below prepare for the capabilities the role asks for; they are not predictions of specific questions.</p>
+        <h3>Technical test and interview · end of January</h3>
+        <ul>
+          <li><strong>Timed coding:</strong> Practice reading requirements carefully, stating assumptions, producing clear Java code, using suitable collections, handling edge cases and testing. Review complexity, but prioritize correct, maintainable solutions.</li>
+          <li><strong>Practical engineering:</strong> Rehearse a small feature or debugging task that could touch API behavior, persistence, tests or a frontend integration. This is a practice format, not a claim about the actual test.</li>
+          <li><strong>Technical explanation:</strong> Explain a Java/Spring system you have worked on, its data flow, tests, security considerations, deployment and a trade-off you owned.</li>
+          <li><strong>Role-specific depth:</strong> Be ready to discuss REST, SQL/relational design, Git/reviews, CI/CD, integration patterns, containers and the way you verify AI-assisted work.</li>
+          <li><strong>During the session:</strong> Clarify the task, communicate progress, ask focused questions and describe how you would verify uncertain assumptions. If stuck, explain a safe next step rather than bluffing.</li>
+        </ul>
+        <h3>Final interview · early/mid-February</h3>
+        <ul>
+          <li>Revisit the role and department context: FAP Business Computing delivers business computing solutions and supports organizational processes; explain why that work interests you without pretending to have domain knowledge you do not possess.</li>
+          <li>Prepare concise examples of stakeholder collaboration, challenging an assumption respectfully, team contribution, taking ownership, delivering quality on time and learning from a mistake.</li>
+          <li>Deepen one application-lifecycle story and one modernization/integration story. Discuss impact, reliability, security, maintainability and operational follow-through.</li>
+          <li>Prepare a balanced AI engineering example showing value and critical evaluation, including security and long-term maintenance considerations.</li>
+          <li>Bring thoughtful questions about the product team's responsibilities, engineering practices, application landscape, operational expectations and how success is evaluated.</li>
+        </ul>
+        <p>After the first stage, write down the topics you were asked about while they are fresh, identify gaps and make a targeted review plan for the final interview. Do not assume that the final stage repeats the same technical format.</p>
+        <h3>Coding and problem-solving rounds</h3>
+        <ol>
+          <li>Restate the problem and ask about input constraints, expected behavior and edge cases.</li>
+          <li>Offer a simple baseline, then improve it; state the invariant and complexity before or while coding.</li>
+          <li>Use clear names and small steps. Narrate decisions, not every keystroke.</li>
+          <li>Test a normal case, a boundary case and a failure or empty case. Fix issues openly and calmly.</li>
+          <li>At the end, summarize complexity, assumptions and a possible improvement.</li>
+        </ol>
+        <h3>System design rounds</h3>
+        <p>Start with users, functional requirements, scale assumptions and quality attributes. Sketch the main request and data flows before selecting technologies. Then cover API boundaries, data ownership, consistency, caching, asynchronous work, security, observability, capacity and failure recovery. Explain at least one alternative and why you would not choose it for this scenario.</p>
+        <h3>Technical deep dives</h3>
+        <p>Prepare to walk through one system you know well: user need → architecture → your contribution → important trade-off → test and release approach → operational outcome → lesson learned. Be precise about what you personally built versus what the team or platform provided.</p>
+        <h3>Behavioral stories</h3>
+        <p>Prepare six adaptable stories: impact, disagreement, failure, ambiguity, collaboration and learning. Use a concise structure—context, responsibility, actions, result and reflection. Include measurable outcomes only when defensible, and explain what you would change next time.</p>
+        <h3>AI-assisted development discussion</h3>
+        <p>Describe AI as an aid, not an authority. Explain how you constrain context, protect sensitive information, review generated code, run tests and security checks, verify dependencies and retain human ownership. A strong answer includes a case where you rejected or corrected a plausible-looking suggestion.</p>
+
+        <h2 id="application">9. Final application and interview readiness checklist</h2>
+        <ul>
+          <li><strong>Eligibility:</strong> I checked the current nationality, prior CERN Staff contract and qualification criteria on the official vacancy.</li>
+          <li><strong>Role fit:</strong> I can evidence Java/Spring, relevant frontend, databases, testing/release, AI verification and collaborative lifecycle ownership.</li>
+          <li><strong>CV:</strong> The relevant accomplishments are easy to find, accurate and consistent with my application answers; I followed the live portal's document instructions.</li>
+          <li><strong>DSA:</strong> I can clarify requirements, explain a pattern, code carefully and test without relying on memorized solutions.</li>
+          <li><strong>Engineering:</strong> I can explain Java/Spring, API, database, testing and operational decisions from practical examples.</li>
+          <li><strong>Design:</strong> I can clarify scope, sketch a service and discuss trade-offs, security, resilience and observability.</li>
+          <li><strong>Communication:</strong> I can deliver a concise introduction, technical walkthrough and behavioral story, then listen and adapt.</li>
+          <li><strong>Logistics:</strong> I know the format and tools only if specified, have checked Geneva time and have prepared thoughtful questions.</li>
+          <li><strong>Recovery:</strong> I can say what I do not know, state a reasonable assumption and describe how I would verify it.</li>
+        </ul>
+        <aside class="callout"><strong>Final principle:</strong> preparation is not a race to list technologies. Show how you think, how you build dependable software with others, and how you learn when the problem is unfamiliar.</aside>
+
+        <section class="sources" aria-labelledby="sources-heading">
+          <h2 id="sources-heading">Recommended resources</h2>
+          <ol>
+            <li><a href="https://careers.cern/jobs/fap-bc-dl-2026-236-ld/">CERN vacancy FAP-BC-DL-2026-236-LD</a> — role, eligibility, deadline and published interview schedule.</li>
+            <li><a href="https://careers.cern/hiring-process/">CERN Hiring Process</a> — general recruitment overview; programme-specific details take precedence.</li>
+            <li><a href="https://careers.cern/what-happens-after-you-apply/">What Happens After You Apply?</a> — application review and possible recruitment stages.</li>
+            <li><a href="https://careers.cern/top-tips/">CERN Application Tips</a> — CV, eligibility, accuracy and submission guidance.</li>
+            <li><a href="https://careers.cern/">CERN Careers</a> — current vacancies and official application guidance.</li>
+            <li><a href="https://docs.oracle.com/en/java/">Oracle Java Documentation</a> — language and platform references.</li>
+            <li><a href="https://docs.spring.io/spring-boot/index.html">Spring Boot Reference Documentation</a>.</li>
+            <li><a href="https://leetcode.com/">LeetCode</a> — timed coding practice; focus on learning patterns and reviewing mistakes.</li>
+            <li><a href="https://github.com/donnemartin/system-design-primer">System Design Primer</a> — open learning resource for system design concepts.</li>
+            <li><a href="https://kubernetes.io/docs/concepts/">Kubernetes Concepts</a> — official overview of Kubernetes objects and concepts.</li>
+          </ol>
+        </section>
+      </div>
+    </article>
+    <p style="margin-top:40px"><a href="../index.html#learning">&larr; Back to Learning &amp; Development</a></p>
+  </main>
+  <script>
+    document.querySelector('.share-button').addEventListener('click', async () => {
+      const status = document.querySelector('.share-status');
+      const data = { title: document.title, url: window.location.href };
+      if (navigator.share) {
+        try { await navigator.share(data); } catch (error) { if (error.name !== 'AbortError') status.textContent = 'Unable to share'; }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(window.location.href);
+        status.textContent = 'Link copied';
+      } else {
+        status.textContent = window.location.href;
+      }
+    });
+  </script>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
