@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS - Complete Guide: Visual Front-End Reference | Muralikrishnan Ravi</title>
+  <meta name="description" content="A visual, practical CSS reference covering selectors, the cascade, box model, layout, responsive design, modern CSS, accessibility, performance and interview concepts." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/learning/css-complete-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="CSS - Complete Guide: Visual Front-End Reference" />
+  <meta property="og:description" content="Learn CSS from the cascade and box model to responsive layouts, modern features and accessible UI patterns—with visual examples." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/learning/css-complete-guide.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#10172a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #566176;
+      --line: #e3e8f0;
+      --paper: #fff;
+      --wash: #f5f7fb;
+      --blue: #3156d3;
+      --blue-soft: #edf1ff;
+      --green: #14866d;
+      --code: #111827;
+      --radius: 16px;
+      font-family: Inter, system-ui, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
+    a { color: var(--blue); text-underline-offset: 3px; }
+    a:hover { color: #203da4; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #f0ad3d; outline-offset: 3px; }
+    .skip { position: absolute; left: -9999px; top: 8px; z-index: 3; padding: 10px 14px; background: white; }
+    .skip:focus { left: 12px; }
+    .topbar { border-bottom: 1px solid var(--line); }
+    .topbar nav { max-width: 1120px; margin: auto; padding: 16px 24px; display: flex; justify-content: space-between; gap: 20px; }
+    .brand { color: var(--ink); text-decoration: none; font-weight: 700; }
+    .hero { color: white; background: radial-gradient(ellipse at 82% 10%, #304a88 0, transparent 38%), #10172a; padding: 76px 24px 68px; }
+    .hero-inner, main, footer { max-width: 1120px; margin: auto; }
+    .eyebrow { margin: 0 0 12px; color: #9db4ff; text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: 700; }
+    h1 { max-width: 800px; margin: 0; font-size: clamp(2.5rem, 7vw, 5rem); letter-spacing: -.06em; line-height: 1.02; }
+    .hero p:not(.eyebrow) { max-width: 760px; margin: 22px 0 0; color: #d3dbef; font-size: clamp(1.05rem, 2.2vw, 1.3rem); }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+    .hero-pills span { border: 1px solid #54617e; border-radius: 99px; padding: 5px 11px; color: #e1e8fa; font-size: 12px; }
+    main { padding: 44px 24px 90px; }
+    .toc { padding: 24px; margin-bottom: 56px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--wash); }
+    .toc h2 { margin: 0 0 12px; font-size: 18px; }
+    .toc ol { columns: 2; column-gap: 32px; margin: 0; padding-left: 22px; }
+    .toc li { break-inside: avoid; margin: 5px 0; font-size: 14px; }
+    section.guide-section { padding-top: 12px; margin-top: 48px; scroll-margin-top: 20px; }
+    h2 { margin: 0 0 16px; font-size: clamp(1.65rem, 4vw, 2.25rem); letter-spacing: -.04em; line-height: 1.2; }
+    h3 { margin: 28px 0 10px; font-size: 1.2rem; letter-spacing: -.02em; }
+    p { margin: 10px 0 16px; color: var(--muted); }
+    ul, ol { padding-left: 24px; color: var(--muted); }
+    li { margin: 6px 0; }
+    strong { color: var(--ink); }
+    code, pre { font-family: "DM Mono", ui-monospace, SFMono-Regular, Consolas, monospace; }
+    :not(pre) > code { padding: 2px 6px; border-radius: 5px; background: var(--blue-soft); color: #263d9a; font-size: .88em; }
+    .lead { max-width: 850px; font-size: 1.12rem; }
+    .callout { padding: 18px 20px; margin: 24px 0; border-left: 4px solid var(--blue); border-radius: 0 12px 12px 0; background: var(--blue-soft); color: #37456f; }
+    .callout p { margin: 4px 0; color: inherit; }
+    .table-wrap { overflow-x: auto; margin: 20px 0 28px; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 14px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--wash); color: var(--ink); }
+    tr:last-child td { border-bottom: 0; }
+    pre { max-width: 100%; overflow-x: auto; }
+    .demo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
+    .demo-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: white; }
+    .demo-head { padding: 12px 16px; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 700; }
+    .preview { min-height: 135px; display: grid; place-items: center; padding: 18px; background-color: #f8faff; background-image: radial-gradient(#d5ddef 1px, transparent 1px); background-size: 16px 16px; }
+    .demo-card pre { overflow-x: auto; margin: 0; padding: 14px 16px; color: #e4e9f4; background: var(--code); font-size: 12px; line-height: 1.7; white-space: pre; }
+    .swatch-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .swatch { width: 74px; height: 66px; display: grid; place-items: end center; padding-bottom: 5px; border-radius: 10px; color: #fff; font: 11px "DM Mono", monospace; box-shadow: inset 0 0 0 1px #0001; }
+    .box-demo { width: 100%; max-width: 330px; padding: 14px; border: 8px solid #f5a623; background: #dce8ff; outline: 2px dashed #7b61d1; outline-offset: 3px; color: #25345a; font-size: 13px; }
+    .box-demo span { display: block; padding: 8px; background: white; text-align: center; }
+    .flex-demo { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px; border: 1px dashed #99a7c2; }
+    .flex-demo span, .grid-demo span { display: grid; min-width: 38px; min-height: 38px; place-items: center; border-radius: 8px; background: #526fe0; color: white; font: 13px "DM Mono", monospace; }
+    .grid-demo { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .grid-demo span:nth-child(2) { grid-column: span 2; background: #14866d; }
+    .grid-demo span:nth-child(4) { grid-row: span 2; background: #e58b35; }
+    .position-demo { position: relative; width: 100%; height: 105px; border: 1px dashed #99a7c2; background: white; }
+    .position-demo span { position: absolute; right: 8px; bottom: 8px; padding: 6px 10px; border-radius: 8px; background: #526fe0; color: white; font-size: 12px; }
+    .type-demo { width: 100%; max-width: 320px; color: #26334b; }
+    .type-demo strong { display: block; font-size: clamp(22px, 5vw, 34px); letter-spacing: -.05em; line-height: 1.05; }
+    .type-demo span { display: block; margin-top: 8px; font-size: 13px; color: #63718a; }
+    .responsive-demo { width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 100px), 1fr)); gap: 8px; }
+    .responsive-demo span { min-height: 50px; display: grid; place-items: center; border-radius: 8px; background: #e8edff; color: #334aab; font-size: 12px; }
+    .pseudo-demo { padding: 12px 16px; border-left: 3px solid #3156d3; background: white; color: #26334b; }
+    .pseudo-demo::before { content: "“"; color: #3156d3; font-size: 30px; line-height: 0; vertical-align: -9px; margin-right: 5px; }
+    .pseudo-demo::after { content: "”"; color: #3156d3; font-size: 30px; line-height: 0; vertical-align: -9px; margin-left: 4px; }
+    .motion-demo { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg, #617ff0, #8b5bd4); animation: float 2s ease-in-out infinite alternate; }
+    @keyframes float { to { transform: translateY(-13px) rotate(8deg); } }
+    .recipe-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .recipe { min-width: 0; padding: 18px; border: 1px solid var(--line); border-radius: 14px; }
+    .recipe h3 { margin: 0 0 8px; }
+    .recipe pre { overflow-x: auto; padding: 13px; margin: 12px 0 0; border-radius: 9px; background: var(--code); color: #e4e9f4; font-size: 12px; line-height: 1.65; }
+    .checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0; list-style: none; }
+    .checklist li { margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); }
+    .checklist li::before { content: "✓"; margin-right: 8px; color: var(--green); font-weight: 700; }
+    footer { padding: 28px 24px; border-top: 1px solid var(--line); color: #707b90; text-align: center; font-size: 13px; }
+    @media (max-width: 700px) {
+      .hero { padding: 58px 20px 52px; }
+      main { padding: 32px 18px 64px; }
+      .toc ol { columns: 1; }
+      .demo-grid, .recipe-grid, .checklist { grid-template-columns: 1fr; }
+      .topbar nav { padding: 14px 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to guide</a>
+  <header class="topbar">
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#3156d3">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All learning guides</a>
+    </nav>
+  </header>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Technical Interview · Front-End Reference</p>
+      <h1>CSS - Complete Guide</h1>
+      <p>A visual field guide to styling the web: understand how CSS decides what wins, build dependable layouts, make them responsive and accessible, and debug with confidence.</p>
+      <div class="hero-pills" aria-label="Guide topics">
+        <span>Visual examples</span><span>Modern CSS</span><span>Responsive layouts</span><span>Interview-ready</span>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="toc" aria-label="Table of contents">
+      <h2>In this guide</h2>
+      <ol>
+        <li><a href="#mental-model">The CSS mental model</a></li>
+        <li><a href="#cascade">Cascade, specificity &amp; selectors</a></li>
+        <li><a href="#box-model">Box model &amp; sizing</a></li>
+        <li><a href="#values">Values, units &amp; color</a></li>
+        <li><a href="#typography">Typography &amp; text</a></li>
+        <li><a href="#layout">Display, Flexbox &amp; Grid</a></li>
+        <li><a href="#positioning">Positioning &amp; stacking</a></li>
+        <li><a href="#responsive">Responsive design</a></li>
+        <li><a href="#visual-details">Backgrounds, borders &amp; effects</a></li>
+        <li><a href="#interaction">States, pseudo-elements &amp; motion</a></li>
+        <li><a href="#modern">Modern CSS toolkit</a></li>
+        <li><a href="#architecture">Maintainable CSS</a></li>
+        <li><a href="#accessibility">Accessibility &amp; performance</a></li>
+        <li><a href="#recipes">Practical layout recipes</a></li>
+        <li><a href="#debugging">Debugging &amp; interview questions</a></li>
+      </ol>
+    </nav>
+
+    <section class="guide-section" id="mental-model">
+      <h2>1. The CSS mental model</h2>
+      <p class="lead">CSS (Cascading Style Sheets) describes how a document's elements should be presented. The browser parses HTML into a DOM, parses CSS into rules, matches selectors to elements, resolves competing declarations, then computes and paints the result.</p>
+      <ol>
+        <li><strong>Parse:</strong> CSS syntax is read into rules: selector, declarations, properties and values.</li>
+        <li><strong>Match:</strong> selectors identify elements in the DOM.</li>
+        <li><strong>Cascade:</strong> origin, importance, layers, specificity and source order resolve conflicts.</li>
+        <li><strong>Compute:</strong> inheritance, relative units, custom properties and layout constraints produce computed values.</li>
+        <li><strong>Render:</strong> layout calculates boxes; paint draws pixels; compositing combines layers.</li>
+      </ol>
+      <div class="callout"><p><strong>Rule anatomy:</strong> <code>.card { padding: 1rem; }</code> has a selector (<code>.card</code>) and a declaration block. A declaration is a property-value pair ending in a semicolon.</p></div>
+      <h3>Ways to apply CSS</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Method</th><th>Example</th><th>Typical use</th></tr></thead>
+        <tbody>
+          <tr><td>External stylesheet</td><td><code>&lt;link rel="stylesheet" href="app.css"&gt;</code></td><td>Default for reusable, cacheable site styling.</td></tr>
+          <tr><td>Internal stylesheet</td><td><code>&lt;style&gt;…&lt;/style&gt;</code></td><td>Small standalone documents or critical styles.</td></tr>
+          <tr><td>Inline style</td><td><code>&lt;p style="color: navy"&gt;</code></td><td>Rare, genuinely dynamic values; avoid for general design.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="guide-section" id="cascade">
+      <h2>2. Cascade, specificity &amp; selectors</h2>
+      <p>The <em>cascade</em> is the algorithm that picks a winning declaration when several rules set the same property. In practice, author normal declarations, cascade layer order, selector specificity, scoping proximity and source order all matter. Important declarations have a separate priority order; avoid using <code>!important</code> as a routine override.</p>
+      <h3>Specificity at a glance</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Selector kind</th><th>Example</th><th>Specificity (IDs, classes, types)</th></tr></thead>
+        <tbody>
+          <tr><td>Inline style attribute</td><td><code>style="color: red"</code></td><td>Higher than normal selector rules</td></tr>
+          <tr><td>ID</td><td><code>#header</code></td><td><code>1-0-0</code></td></tr>
+          <tr><td>Class, attribute, pseudo-class</td><td><code>.active</code>, <code>[disabled]</code>, <code>:hover</code></td><td><code>0-1-0</code></td></tr>
+          <tr><td>Type, pseudo-element</td><td><code>button</code>, <code>::before</code></td><td><code>0-0-1</code></td></tr>
+          <tr><td>Universal, combinators</td><td><code>*</code>, <code>&gt;</code>, <code>+</code></td><td><code>0-0-0</code></td></tr>
+        </tbody>
+      </table></div>
+      <p>Specificity is compared as columns, not as a decimal number: one ID outweighs any number of classes. <code>:where(...)</code> always has zero specificity; <code>:is(...)</code>, <code>:not(...)</code> and <code>:has(...)</code> take the specificity of their most specific argument.</p>
+      <h3>Selectors you will use often</h3>
+      <pre><code>article              /* type selector */
+.notice              /* class */
+#main                 /* id */
+input[type="email"]   /* attribute */
+.menu a               /* descendant */
+.menu &gt; a             /* direct child */
+h2 + p                 /* next sibling */
+h2 ~ p                 /* following siblings */
+button:hover           /* state pseudo-class */
+li:nth-child(odd)      /* structural pseudo-class */
+a:focus-visible        /* keyboard-visible focus */
+p::first-line          /* pseudo-element */</code></pre>
+      <div class="callout"><p><strong>Debugging order:</strong> inspect the computed style first, find the winning declaration, then check whether the intended selector matches and whether a cascade layer or higher priority rule is involved. Don't start by increasing specificity.</p></div>
+    </section>
+
+    <section class="guide-section" id="box-model">
+      <h2>3. The box model &amp; sizing</h2>
+      <p>Every element generates a box made of <strong>content</strong>, <strong>padding</strong>, <strong>border</strong> and <strong>margin</strong>. With the default <code>content-box</code>, declared width covers only content. With <code>border-box</code>, width includes content, padding and border—usually the easier sizing model.</p>
+      <div class="demo-grid">
+        <div class="demo-card"><div class="demo-head">Box layers (outline sits outside border)</div><div class="preview"><div class="box-demo"><span>Content area</span>Padding · border · margin are visible as nested spacing</div></div><pre><code>* { box-sizing: border-box; }
+.card {
+  width: 280px;
+  padding: 16px;
+  border: 8px solid orange;
+  margin: 12px;
+}</code></pre></div>
+        <div class="demo-card"><div class="demo-head">Responsive width without overflow</div><div class="preview"><div class="box-demo" style="max-width:240px;width:100%;border-width:3px;outline:0">width: 100%; max-width: 240px</div></div><pre><code>.container {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}</code></pre></div>
+      </div>
+      <ul>
+        <li><code>width</code>/<code>height</code> set preferred dimensions; <code>min-*</code> and <code>max-*</code> constrain them.</li>
+        <li><code>margin</code> is outside the border; vertical margins of normal block boxes may collapse.</li>
+        <li><code>padding</code> is inside the border and contributes to the clickable/painted area.</li>
+        <li><code>overflow: auto | hidden | clip | scroll</code> controls content outside a box. Choose intentionally: overflow can clip focus rings or create scroll containers.</li>
+        <li><code>aspect-ratio: 16 / 9</code> reserves a predictable shape without padding hacks.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="values">
+      <h2>4. Values, units &amp; color</h2>
+      <h3>Units cheat sheet</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Unit</th><th>Relative to</th><th>Good for</th></tr></thead>
+        <tbody>
+          <tr><td><code>px</code></td><td>CSS reference pixel</td><td>Borders and fine details; not a physical screen pixel.</td></tr>
+          <tr><td><code>rem</code></td><td>Root element font size</td><td>Type and spacing that respect user font preferences.</td></tr>
+          <tr><td><code>em</code></td><td>Computed font size of the element (context varies by property)</td><td>Component-relative sizing and typography.</td></tr>
+          <tr><td><code>%</code></td><td>Containing block or property-specific reference</td><td>Fluid sizing and proportional values.</td></tr>
+          <tr><td><code>vw</code>, <code>vh</code></td><td>Viewport dimensions</td><td>Viewport-relative sizing; use dynamic viewport units for mobile browser chrome cases.</td></tr>
+          <tr><td><code>cqi</code>, <code>cqw</code></td><td>Query container inline/block size</td><td>Components responsive to their container.</td></tr>
+          <tr><td><code>fr</code></td><td>Available grid free space</td><td>Flexible CSS Grid tracks.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Useful functions include <code>calc()</code> for arithmetic, <code>min()</code>/<code>max()</code> for bounds, <code>clamp(min, preferred, max)</code> for fluid values, and <code>var(--token, fallback)</code> for custom properties.</p>
+      <div class="demo-grid">
+        <div class="demo-card"><div class="demo-head">Color formats</div><div class="preview"><div class="swatch-row"><div class="swatch" style="background:#3156d3">HEX</div><div class="swatch" style="background:rgb(20 134 109)">RGB</div><div class="swatch" style="background:hsl(28 78% 53%)">HSL</div><div class="swatch" style="background:color(display-p3 0.3 0.4 0.9)">P3*</div></div></div><pre><code>color: #3156d3;
+color: rgb(49 86 211 / 80%);
+color: hsl(228 65% 51%);</code></pre></div>
+        <div class="demo-card"><div class="demo-head">Fluid type with a safe range</div><div class="preview"><div class="type-demo"><strong>Scale with the viewport</strong><span>Clamped between a readable minimum and maximum.</span></div></div><pre><code>.title {
+  font-size: clamp(2rem, 5vw, 4rem);
+}</code></pre></div>
+      </div>
+      <p><small>* Wide-gamut color support depends on the display and browser; provide a conventional fallback before newer color spaces.</small></p>
+    </section>
+
+    <section class="guide-section" id="typography">
+      <h2>5. Typography &amp; text</h2>
+      <p>Use a deliberate type scale, a comfortable line length and a line-height that supports reading. Prefer relative sizes and preserve the ability to zoom. Load only font weights and subsets you actually use, and specify a system fallback.</p>
+      <pre><code>body {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.article {
+  max-width: 68ch;
+  margin-inline: auto;
+}
+h1 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1.05; }
+p { text-wrap: pretty; }</code></pre>
+      <ul>
+        <li><code>font-size</code>, <code>font-weight</code>, <code>font-style</code>, <code>font-family</code> and <code>font-variant</code> control glyph selection and emphasis.</li>
+        <li><code>line-height</code> controls line box height; unitless values inherit proportionally.</li>
+        <li><code>letter-spacing</code>, <code>word-spacing</code>, <code>text-align</code>, <code>text-transform</code> and <code>text-decoration</code> tune text appearance.</li>
+        <li><code>overflow-wrap: anywhere</code> helps long URLs; use <code>white-space</code> carefully because it can cause overflow.</li>
+        <li>Don't communicate meaning with color or font weight alone; use semantic HTML and clear labels.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="layout">
+      <h2>6. Display, Flexbox &amp; Grid</h2>
+      <h3>Display establishes formatting behavior</h3>
+      <p><code>block</code> starts on a new line and normally fills available inline space. <code>inline</code> flows with text; width and height generally do not apply. <code>inline-block</code> flows inline but accepts box dimensions. <code>none</code> removes the element from layout and accessibility tree. <code>flex</code> and <code>grid</code> create layout contexts for children.</p>
+      <div class="demo-grid">
+        <div class="demo-card"><div class="demo-head">Flexbox: one-dimensional alignment</div><div class="preview"><div class="flex-demo"><span>A</span><span>B</span><span>C</span></div></div><pre><code>.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}</code></pre></div>
+        <div class="demo-card"><div class="demo-head">Grid: rows, columns and track placement</div><div class="preview"><div class="grid-demo"><span>1</span><span>2 spans 2</span><span>3</span><span>4 spans rows</span><span>5</span><span>6</span></div></div><pre><code>.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 1rem;
+}
+.wide { grid-column: span 2; }</code></pre></div>
+      </div>
+      <h3>Flexbox essentials</h3>
+      <ul>
+        <li>Container: <code>flex-direction</code>, <code>flex-wrap</code>, <code>justify-content</code>, <code>align-items</code>, <code>align-content</code>, <code>gap</code>.</li>
+        <li>Items: <code>flex-grow</code>, <code>flex-shrink</code>, <code>flex-basis</code>, shorthand <code>flex</code>, and <code>align-self</code>.</li>
+        <li>Flex items may shrink below their content's intrinsic width; set <code>min-width: 0</code> when text needs to truncate or wrap inside a constrained item.</li>
+      </ul>
+      <h3>Grid essentials</h3>
+      <ul>
+        <li>Define tracks with <code>grid-template-columns</code>/<code>rows</code>; place items with line numbers, named areas or spans.</li>
+        <li><code>repeat()</code>, <code>minmax()</code>, <code>auto-fit</code> and <code>auto-fill</code> create adaptive tracks.</li>
+        <li>Use <code>justify-items</code>/<code>align-items</code> for items within cells, and <code>justify-content</code>/<code>align-content</code> for the overall grid.</li>
+        <li>Grid is ideal when rows and columns both matter; Flexbox is often simpler for a single axis. They work well together.</li>
+      </ul>
+      <pre><code>.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+}</code></pre>
+    </section>
+
+    <section class="guide-section" id="positioning">
+      <h2>7. Positioning &amp; stacking</h2>
+      <p><code>static</code> is the normal flow. <code>relative</code> stays in flow and can offset itself; it also establishes a containing block for positioned descendants. <code>absolute</code> is removed from normal flow and positioned against a containing block. <code>fixed</code> is typically viewport-relative; <code>sticky</code> behaves like flow until a scroll threshold is reached.</p>
+      <div class="demo-grid">
+        <div class="demo-card"><div class="demo-head">Absolute child anchored to a relative parent</div><div class="preview"><div class="position-demo"><span>bottom: 8px; right: 8px</span></div></div><pre><code>.parent { position: relative; }
+.badge {
+  position: absolute;
+  inset: auto .5rem .5rem auto;
+}</code></pre></div>
+        <div class="demo-card"><div class="demo-head">Sticky header pattern</div><div class="preview"><div style="width:100%;padding:14px;border:1px dashed #99a7c2;background:linear-gradient(white 45%,#e8edff 45%)"><div style="position:sticky;top:0;padding:9px;border-radius:7px;background:#172033;color:white;font-size:12px">position: sticky; top: 0</div></div></div><pre><code>.section-heading {
+  position: sticky;
+  top: 1rem;
+  z-index: 1;
+}</code></pre></div>
+      </div>
+      <p><strong>Stacking contexts</strong> determine how overlapping elements are painted. They can be created by positioned elements with non-auto <code>z-index</code>, transforms, opacity below 1, filters, isolation and other properties. A child cannot escape its parent's stacking context just by using a huge <code>z-index</code>.</p>
+      <p>Prefer a documented, small z-index scale for layers such as content, sticky navigation, menus and dialogs. Watch for transformed ancestors changing fixed-position behavior and for overflow clipping overlays.</p>
+    </section>
+
+    <section class="guide-section" id="responsive">
+      <h2>8. Responsive design</h2>
+      <p>Responsive design adapts content to available space, input method and user preferences—not just device labels. Start with a fluid layout and add breakpoints when the content needs them. Use the viewport meta tag in HTML.</p>
+      <div class="demo-grid">
+        <div class="demo-card"><div class="demo-head">Intrinsic grid adapts to available width</div><div class="preview"><div class="responsive-demo"><span>Card A</span><span>Card B</span><span>Card C</span></div></div><pre><code>.cards {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}</code></pre></div>
+        <div class="demo-card"><div class="demo-head">Media query for a genuine layout change</div><div class="preview"><div style="display:flex;gap:8px;width:100%;max-width:320px"><span style="flex:1;padding:20px 8px;border-radius:8px;background:#e8edff;color:#334aab;text-align:center;font-size:12px">Main</span><span style="width:90px;padding:20px 8px;border-radius:8px;background:#dff4ed;color:#14725c;text-align:center;font-size:12px">Aside</span></div></div><pre><code>.page { display: grid; gap: 1rem; }
+@media (min-width: 48rem) {
+  .page { grid-template-columns: 2fr 1fr; }
+}</code></pre></div>
+      </div>
+      <ul>
+        <li><strong>Fluid sizing:</strong> percentages, fractional tracks, <code>max-width</code>, <code>min()</code> and <code>clamp()</code>.</li>
+        <li><strong>Media queries:</strong> <code>@media (min-width: 48rem)</code>, <code>orientation</code>, <code>hover</code>, <code>pointer</code>, <code>prefers-reduced-motion</code>, <code>prefers-color-scheme</code>.</li>
+        <li><strong>Container queries:</strong> style a component based on its parent's size, not only the viewport.</li>
+        <li>Test narrow and wide layouts, zoom, long content, keyboard navigation and touch targets—not only a few named devices.</li>
+      </ul>
+      <pre><code>.card-list { container-type: inline-size; }
+@container (min-width: 34rem) {
+  .card { display: grid; grid-template-columns: 8rem 1fr; }
+}</code></pre>
+    </section>
+
+    <section class="guide-section" id="visual-details">
+      <h2>9. Backgrounds, borders &amp; visual effects</h2>
+      <p>CSS can layer multiple backgrounds, gradients and images. Each background layer is comma-separated; the first listed layer is painted on top. Keep text contrast readable over imagery and account for image loading and cropping.</p>
+      <pre><code>.hero {
+  background:
+    linear-gradient(90deg, rgb(10 20 40 / 85%), transparent),
+    url("hero.webp") center / cover no-repeat;
+}
+.panel {
+  border: 1px solid #dfe5ef;
+  border-radius: 1rem;
+  box-shadow: 0 12px 32px rgb(20 35 70 / 10%);
+}</code></pre>
+      <ul>
+        <li><code>background-color</code>, <code>background-image</code>, <code>background-position</code>, <code>background-size</code>, <code>background-repeat</code>.</li>
+        <li><code>border</code>, <code>border-radius</code>, <code>outline</code> and <code>box-shadow</code>. Outlines do not take up layout space and are useful for focus indicators.</li>
+        <li><code>opacity</code> affects the entire element and its contents; use alpha colors if only the background should be translucent.</li>
+        <li><code>filter</code> and <code>backdrop-filter</code> can be expensive; use them sparingly and provide a solid fallback where appropriate.</li>
+        <li>Use <code>object-fit: cover</code> and <code>object-position</code> to control replaced content such as images inside fixed-ratio frames.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="interaction">
+      <h2>10. States, pseudo-elements &amp; motion</h2>
+      <h3>Interactive states</h3>
+      <pre><code>a:hover { text-decoration-thickness: .12em; }
+button:focus-visible { outline: 3px solid royalblue; }
+input:disabled { opacity: .6; cursor: not-allowed; }
+li:nth-child(even) { background: #f6f8fc; }
+form:has(:invalid) .submit { opacity: .6; }</code></pre>
+      <p>Useful pseudo-classes include <code>:hover</code>, <code>:active</code>, <code>:focus</code>, <code>:focus-visible</code>, <code>:checked</code>, <code>:disabled</code>, <code>:valid</code>, <code>:invalid</code>, <code>:first-child</code>, <code>:nth-child()</code> and relational <code>:has()</code>. Support for modern selectors is broad in current browsers but check your project targets.</p>
+      <h3>Pseudo-elements and transitions</h3>
+      <div class="demo-grid">
+        <div class="demo-card"><div class="demo-head">Decorative generated content</div><div class="preview"><div class="pseudo-demo">Use pseudo-elements for decoration, not essential information.</div></div><pre><code>.quote::before { content: "“"; }
+.quote::after  { content: "”"; }</code></pre></div>
+        <div class="demo-card"><div class="demo-head">Motion preview (reduced-motion aware)</div><div class="preview"><div class="motion-demo" aria-hidden="true"></div></div><pre><code>.button { transition: transform .18s ease; }
+.button:hover { transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+  }
+}</code></pre></div>
+      </div>
+      <p>Use <code>::before</code>/<code>::after</code> for non-essential decoration; generated content is not a reliable place for meaningful text. Transition specific properties rather than <code>all</code>. Animate transforms and opacity when possible, and honor the reduced-motion preference.</p>
+      <p>Other useful pseudo-elements include <code>::marker</code> for list markers, <code>::selection</code> for selected text, and <code>::placeholder</code> for input hints. Always retain a visible keyboard focus style.</p>
+    </section>
+
+    <section class="guide-section" id="modern">
+      <h2>11. Modern CSS toolkit</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Feature</th><th>Example</th><th>Why it helps</th></tr></thead>
+        <tbody>
+          <tr><td>Custom properties</td><td><code>--space-3: 1rem</code></td><td>Reusable runtime tokens; can be scoped and changed by themes.</td></tr>
+          <tr><td>Logical properties</td><td><code>margin-inline: auto</code></td><td>Direction-aware layout for left-to-right and right-to-left languages.</td></tr>
+          <tr><td>Container queries</td><td><code>@container (min-width: 30rem)</code></td><td>Components respond to their own available space.</td></tr>
+          <tr><td>Subgrid</td><td><code>grid-template-columns: subgrid</code></td><td>Nested grid items can align to ancestor tracks.</td></tr>
+          <tr><td>Cascade layers</td><td><code>@layer reset, base, components</code></td><td>Explicitly organize precedence across large stylesheets.</td></tr>
+          <tr><td>Feature queries</td><td><code>@supports (display: grid)</code></td><td>Progressively enhance when a capability is available.</td></tr>
+          <tr><td>Color scheme</td><td><code>color-scheme: light dark</code></td><td>Tell the browser which native controls and surfaces are supported.</td></tr>
+          <tr><td>Scroll snap</td><td><code>scroll-snap-type: x mandatory</code></td><td>Build guided scroll experiences; avoid trapping users.</td></tr>
+          <tr><td>Anchor positioning / view transitions</td><td>Emerging platform APIs</td><td>Newer layout and transition capabilities; verify browser support and provide fallbacks.</td></tr>
+        </tbody>
+      </table></div>
+      <pre><code>@layer reset, base, components, utilities;
+
+@layer base {
+  :root { --color-brand: #3156d3; --space-3: 1rem; }
+  body { color: #172033; }
+}
+@layer components {
+  .button { background: var(--color-brand); padding: var(--space-3); }
+}
+@supports (text-wrap: balance) {
+  h1 { text-wrap: balance; }
+}</code></pre>
+      <p>Normal declarations in later layers win over earlier layers; unlayered normal declarations outrank layered normal declarations. Important declarations reverse layer ordering. Establish a layer strategy early and avoid mixing layered and unlayered author rules by accident.</p>
+    </section>
+
+    <section class="guide-section" id="architecture">
+      <h2>12. Maintainable CSS</h2>
+      <ul>
+        <li><strong>Choose a naming strategy:</strong> component-scoped names, BEM-style naming or CSS Modules can all work. Consistency matters more than the acronym.</li>
+        <li><strong>Use design tokens:</strong> define colors, spacing, typography, radii and elevation as custom properties.</li>
+        <li><strong>Keep selectors simple:</strong> prefer a single class over long descendant chains, tag-qualified classes and ID selectors.</li>
+        <li><strong>Scope component rules:</strong> avoid broad global selectors that create accidental coupling.</li>
+        <li><strong>Separate structure from state:</strong> use explicit modifier classes or data attributes such as <code>[aria-expanded="true"]</code>.</li>
+        <li><strong>Delete obsolete rules:</strong> unused CSS increases download, maintenance and debugging cost.</li>
+        <li><strong>Use native CSS features first:</strong> add preprocessors or utility frameworks when they solve a real team or project need.</li>
+      </ul>
+      <pre><code>:root {
+  --color-text: #172033;
+  --color-surface: #fff;
+  --color-border: #e3e8f0;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-4: 1rem;
+}
+
+.card { color: var(--color-text); border: 1px solid var(--color-border); }
+.card__title { margin-block: 0 var(--space-2); }</code></pre>
+      <p><strong>CSS Modules</strong> locally scope class names at build time. <strong>CSS-in-JS</strong> colocates styles with components and may generate styles at build or runtime. <strong>Utility CSS</strong> composes small classes in markup. Each approach has trade-offs in theming, performance, authoring, tooling and team familiarity.</p>
+    </section>
+
+    <section class="guide-section" id="accessibility">
+      <h2>13. Accessibility &amp; performance</h2>
+      <h3>Accessible styling checklist</h3>
+      <ul>
+        <li>Maintain sufficient text and non-text contrast; verify actual foreground/background pairs.</li>
+        <li>Keep a clear <code>:focus-visible</code> indicator. Never remove outlines without a visible replacement.</li>
+        <li>Don't hide content solely for visual polish when it contains meaning; use visually-hidden patterns only when appropriate.</li>
+        <li>Support 200% zoom, text resizing, reflow at narrow widths and user color-scheme preferences.</li>
+        <li>Respect <code>prefers-reduced-motion</code>; don't make essential information depend on animation.</li>
+        <li>Use CSS for presentation, not to change semantic reading order. Visual reordering can confuse keyboard and screen-reader users.</li>
+        <li>Make controls large and well spaced enough to use, especially on touch devices.</li>
+      </ul>
+      <h3>Rendering performance basics</h3>
+      <ul>
+        <li>Prefer simple selectors and remove unused styles; avoid huge, frequently invalidated stylesheets.</li>
+        <li>Use transforms/opacity for short animations where appropriate; avoid animating layout-heavy properties without a reason.</li>
+        <li>Do not add <code>will-change</code> speculatively; it may consume memory and create extra layers.</li>
+        <li>Use responsive images and avoid blocking rendering with unnecessary font and stylesheet requests.</li>
+        <li>Measure with browser performance tools before optimizing; don't assume a selector or layout is slow.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="recipes">
+      <h2>14. Practical layout recipes</h2>
+      <div class="recipe-grid">
+        <article class="recipe"><h3>Center a page container</h3><p>Fluid gutters, bounded reading width.</p><pre><code>.container {
+  width: min(100% - 2rem, 72rem);
+  margin-inline: auto;
+}</code></pre></article>
+        <article class="recipe"><h3>Center a panel</h3><p>Grid centers on both axes with minimal code.</p><pre><code>.viewport {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+}</code></pre></article>
+        <article class="recipe"><h3>Responsive card grid</h3><p>No breakpoint required for the common case.</p><pre><code>.cards {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}</code></pre></article>
+        <article class="recipe"><h3>Sticky footer layout</h3><p>Footer follows short pages and content on long pages.</p><pre><code>body {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; }</code></pre></article>
+        <article class="recipe"><h3>Truncate one line</h3><p>Remember that a flex/grid child may need <code>min-width: 0</code>.</p><pre><code>.truncate {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}</code></pre></article>
+        <article class="recipe"><h3>Accessible visually-hidden text</h3><p>Keep the label available to assistive technology.</p><pre><code>.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0);
+  white-space: nowrap; border: 0;
+}</code></pre></article>
+      </div>
+    </section>
+
+    <section class="guide-section" id="debugging">
+      <h2>15. Debugging &amp; interview questions</h2>
+      <h3>A reliable CSS debugging loop</h3>
+      <ol>
+        <li>Reproduce the issue at the exact viewport, browser and content where it occurs.</li>
+        <li>Inspect the element and box model in DevTools; check computed and overridden styles.</li>
+        <li>Identify the layout context, containing block, intrinsic size constraints and overflow ancestors.</li>
+        <li>Disable one suspicious declaration at a time; make the smallest targeted change.</li>
+        <li>Retest keyboard, responsive sizes, long content and neighboring components.</li>
+        <li>Keep the fix at the correct layer: structure, component styles, tokens or global styles.</li>
+      </ol>
+      <h3>Interview questions to practice</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Question</th><th>What a strong answer covers</th></tr></thead>
+        <tbody>
+          <tr><td>How does the cascade work?</td><td>Origin and importance, layers, specificity, scoping and source order; demonstrate why <code>!important</code> is not the first fix.</td></tr>
+          <tr><td>When do you choose Grid or Flexbox?</td><td>Two-dimensional versus one-dimensional needs, intrinsic sizing, gaps, wrapping and how both can compose.</td></tr>
+          <tr><td>What creates a stacking context?</td><td>Common triggers, why z-index is local to a context, and how to inspect overlay bugs.</td></tr>
+          <tr><td>How do you make a component responsive?</td><td>Fluid constraints first, content-driven breakpoints, container queries, overflow and real device/input testing.</td></tr>
+          <tr><td>How do you avoid specificity wars?</td><td>Simple class selectors, clear ownership, deliberate layers, tokens and removing stale overrides.</td></tr>
+          <tr><td>How do you build accessible focus and motion?</td><td>Keyboard-visible focus, reduced-motion preference, contrast, semantic HTML and non-color cues.</td></tr>
+          <tr><td>Why is width unexpected?</td><td>Box sizing, min/max constraints, intrinsic size, flex shrink, grid tracks, margins and containing block.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="callout"><p><strong>Golden principle:</strong> CSS is a layout and rendering system, not a pile of visual tweaks. Understand the formatting context, sizing constraints and cascade before reaching for another override.</p></div>
+    </section>
+
+    <section class="guide-section" aria-labelledby="quick-check-title">
+      <h2 id="quick-check-title">Front-end CSS quick check</h2>
+      <ul class="checklist">
+        <li>Use semantic HTML and external stylesheets by default.</li>
+        <li>Apply <code>box-sizing: border-box</code> consistently.</li>
+        <li>Prefer Flexbox/Grid and intrinsic sizing over layout hacks.</li>
+        <li>Use a small, documented spacing and color system.</li>
+        <li>Keep selectors readable and specificity low.</li>
+        <li>Test keyboard focus, contrast and reduced motion.</li>
+        <li>Design for content and constraints, not device names.</li>
+        <li>Use DevTools and measure before optimizing.</li>
+      </ul>
+    </section>
+    <p><a href="../index.html#blogs">&larr; Back to all learning guides</a></p>
+  </main>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
