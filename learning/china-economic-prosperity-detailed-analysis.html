@@ -27,12 +27,27 @@
     .callout{margin:28px 0;padding:18px 20px;border-left:4px solid var(--red);border-radius:0 12px 12px 0;background:var(--red-soft);color:#651827}.callout p{margin:4px 0;color:inherit}.callout.blue{border-color:var(--blue);background:var(--blue-soft);color:#2d3e73}.callout.green{border-color:var(--green);background:var(--green-soft);color:#28583a}.callout.amber{border-color:var(--amber);background:var(--amber-soft);color:#66450b}
     .timeline{border-left:3px solid #dbe5ff;margin:24px 0;padding-left:24px}.timeline article{margin-bottom:24px}.timeline time{display:block;color:var(--red);font-size:14px;font-weight:800;margin-bottom:5px}.timeline h3{margin-top:0}
     .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}.stat{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--wash)}.stat strong{display:block;color:var(--red);font-size:24px;letter-spacing:-.04em}.stat span{color:var(--muted);font-size:13px}
+    .data-story{margin:30px 0;padding:clamp(20px,4vw,36px);border-radius:20px;background:#172033;color:#fff;box-shadow:0 16px 36px rgba(23,32,51,.15)}
+    .data-story h3{margin:0;color:#fff;font-size:clamp(1.25rem,3vw,1.7rem)}
+    .data-story > p{color:#d5deed;margin:8px 0 22px}
+    .chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .chart-card{min-width:0;padding:18px;border:1px solid #42506a;border-radius:14px;background:#202c43}
+    .chart-card h4{margin:0 0 4px;color:#fff;font-size:16px}
+    .chart-card > p{margin:0 0 16px;color:#c4cede;font-size:13px}
+    .bar-row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;margin:12px 0}
+    .bar-label{color:#e0e7f1;font-size:12px;font-weight:600}
+    .bar-track{height:16px;overflow:hidden;border-radius:99px;background:#34425a}
+    .bar{height:100%;min-width:3px;border-radius:inherit;background:linear-gradient(90deg,#f6b54b,#ffdb8b)}
+    .bar.later{background:linear-gradient(90deg,#d64c61,#ff9a9f)}
+    .bar-value{min-width:72px;color:#fff;text-align:right;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+    .chart-insight{margin:16px 0 0;padding-top:14px;border-top:1px solid #42506a;color:#f3d9a5;font-size:14px;font-weight:700}
+    .data-note{margin:18px 0 0!important;color:#bdc8d9!important;font-size:12px!important;line-height:1.6}
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}.card{padding:18px;border:1px solid var(--line);border-radius:12px;background:white}.card h3{margin-top:0}.card p{margin-bottom:0;font-size:15px}
     .table-wrap{overflow-x:auto;margin:20px 0 28px;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:680px;font-size:14px}th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--wash);color:var(--ink)}tr:last-child td{border-bottom:0}
     .scenario{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.scenario article{padding:16px;border:1px solid var(--line);border-radius:12px}.scenario h3{margin-top:0;font-size:16px}.scenario p{font-size:14px}
     .sources{border-top:1px solid var(--line);margin-top:48px;font-size:14px}.sources li{margin:12px 0}footer{border-top:1px solid #f3f4f6;padding:32px 24px;text-align:center;font-size:14px;color:#6b7280}
     @media(max-width:900px){.hero-inner{grid-template-columns:1fr}.hero-art{max-width:650px}.layout{grid-template-columns:1fr}.toc{position:static}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.scenario{grid-template-columns:1fr}}
-    @media(max-width:600px){.topbar nav{align-items:flex-start}.hero-inner{padding:56px 18px 50px}.hero-art{max-width:520px}.layout{padding:32px 18px 70px}.grid,.stats{grid-template-columns:1fr}}
+    @media(max-width:600px){.topbar nav{align-items:flex-start}.hero-inner{padding:56px 18px 50px}.hero-art{max-width:520px}.layout{padding:32px 18px 70px}.grid,.stats,.chart-grid{grid-template-columns:1fr}.data-story{padding:18px}.chart-card{padding:14px}.bar-row{grid-template-columns:56px minmax(0,1fr) auto;gap:7px}.bar-value{min-width:58px;font-size:11px}}
   </style>
 </head>
 <body>
@@ -74,6 +89,27 @@
             <div class="stat"><strong>Upper-middle</strong><span>income status achieved after moving beyond low-income status</span></div>
             <div class="stat"><strong>4.5-4.6%</strong><span>world institutional projections for 2026, subject to revision</span></div>
           </div>
+          <section class="data-story" aria-labelledby="data-story-title">
+            <h3 id="data-story-title">China's transformation, in two decades</h3>
+            <p>Reported national indicators from 1978 to 2003 show how rapidly the economy and its links to world trade expanded.</p>
+            <div class="chart-grid">
+              <article class="chart-card" role="img" aria-label="Bar chart: China's nominal GDP increased from 147.3 billion US dollars in 1978 to more than 1.4 trillion US dollars in 2003, approximately 9.5 times larger.">
+                <h4>Nominal GDP</h4>
+                <p>Reported current US dollars</p>
+                <div class="bar-row"><span class="bar-label">1978</span><div class="bar-track"><div class="bar" style="width:10.5%"></div></div><span class="bar-value">$147.3B</span></div>
+                <div class="bar-row"><span class="bar-label">2003</span><div class="bar-track"><div class="bar later" style="width:100%"></div></div><span class="bar-value">$1.4T+</span></div>
+                <p class="chart-insight">≈9.5× larger in nominal US-dollar terms</p>
+              </article>
+              <article class="chart-card" role="img" aria-label="Bar chart: China's total foreign trade volume increased from 20.6 billion US dollars in 1978 to 851.2 billion US dollars in 2003, approximately 41 times larger.">
+                <h4>Total foreign trade</h4>
+                <p>Reported goods and services trade volume</p>
+                <div class="bar-row"><span class="bar-label">1978</span><div class="bar-track"><div class="bar" style="width:2.5%"></div></div><span class="bar-value">$20.6B</span></div>
+                <div class="bar-row"><span class="bar-label">2003</span><div class="bar-track"><div class="bar later" style="width:100%"></div></div><span class="bar-value">$851.2B</span></div>
+                <p class="chart-insight">≈41× larger over the same period</p>
+              </article>
+            </div>
+            <p class="data-note">Source: figures quoted in the supplied 2006 Finextra article, attributed there to a speech by President Hu Jintao. Dollar values are nominal—not inflation-adjusted—and compare endpoints rather than annual growth paths. Ratios are approximate; the 2026 GDP growth range above is a separate institutional forecast.</p>
+          </section>
           <aside class="callout blue"><strong>Core judgment:</strong> China's problem is no longer simply how to grow rapidly. It is how to preserve prosperity as growth becomes slower, capital is less abundant, populations age and the old investment-export model reaches its limits.</aside>
         </section>
 
