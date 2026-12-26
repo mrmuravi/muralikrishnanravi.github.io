@@ -1,0 +1,247 @@
+/* Shared mobile and tablet rules for the portfolio and article pages. */
+:root { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+html, body { max-width: 100%; overflow-x: hidden; }
+body { min-width: 280px; }
+main, article, section, header, footer, nav { min-width: 0; }
+
+img, picture, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+pre {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre;
+  -webkit-overflow-scrolling: touch;
+}
+
+code { overflow-wrap: anywhere; }
+
+.table-wrap,
+main table,
+.body table,
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+table { max-width: 100%; }
+th, td { overflow-wrap: anywhere; }
+
+h1, h2, h3, h4, p, li, dd, dt, blockquote {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 900px) {
+  [class*="layout"],
+  [class*="grid"] {
+    min-width: 0;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  main,
+  article,
+  .layout,
+  .hero-inner {
+    max-width: 100%;
+  }
+
+  .toc {
+    position: static !important;
+  }
+
+  .table-wrap,
+  .table-scroll,
+  main table,
+  .body table {
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+
+  a, button {
+    touch-action: manipulation;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav a,
+  nav button {
+    min-height: 44px;
+  }
+
+  h1 {
+    max-width: 100%;
+    font-size: clamp(2.15rem, 12vw, 3.2rem) !important;
+  }
+
+  h2 {
+    font-size: clamp(1.55rem, 8vw, 2rem) !important;
+  }
+
+  h3 {
+    font-size: 1.08rem !important;
+  }
+
+  main,
+  .layout,
+  .hero-inner,
+  .hero,
+  footer {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+
+  .layout {
+    display: block !important;
+  }
+
+  .toc {
+    margin-bottom: 28px;
+  }
+
+  .toc ol {
+    columns: 1 !important;
+  }
+
+  .intro,
+  .lede,
+  .hero p:not(.eyebrow),
+  .body,
+  .lead {
+    font-size: 1rem !important;
+  }
+
+  .share-actions {
+    margin-top: 0;
+  }
+
+  .share-actions button,
+  .share-actions a {
+    width: 44px;
+    height: 44px;
+  }
+
+  .hero {
+    padding-top: 48px !important;
+    padding-bottom: 44px !important;
+  }
+
+  .hero-inner {
+    display: block !important;
+  }
+
+  .hero-art,
+  .hero figure,
+  figure {
+    margin-top: 24px;
+  }
+
+  .levels,
+  .checklist,
+  .grid,
+  .product-grid,
+  .glossary,
+  .scenario,
+  .stats,
+  .cost-grid,
+  .service-grid,
+  .phase-list,
+  .alphabet,
+  .pills,
+  .hero-pills {
+    grid-template-columns: 1fr !important;
+  }
+
+  .pills,
+  .hero-pills {
+    display: flex;
+  }
+
+  .service {
+    grid-template-columns: 82px minmax(0, 1fr) !important;
+  }
+
+  .flow {
+    min-width: 590px;
+  }
+
+  .diagram,
+  .table-wrap,
+  .table-scroll {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th,
+  td {
+    padding: 8px 10px !important;
+  }
+
+  .callout {
+    padding: 16px;
+  }
+
+  form,
+  input,
+  textarea,
+  button,
+  select {
+    max-width: 100%;
+  }
+
+  input,
+  textarea,
+  select {
+    width: 100%;
+  }
+
+  #mobile-menu {
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+
+  section,
+  .guide-section {
+    scroll-margin-top: 76px;
+  }
+}
+
+@media (max-width: 380px) {
+  main,
+  .layout,
+  .hero-inner,
+  .hero,
+  footer {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  h1 {
+    font-size: 2rem !important;
+  }
+
+  .service {
+    grid-template-columns: 72px minmax(0, 1fr) !important;
+  }
+
+  .service-icon {
+    width: 72px !important;
+  }
+}
