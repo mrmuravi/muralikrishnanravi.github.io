@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AWS Architecture Simplified: Components, Cost and Migration Guide | Muralikrishnan Ravi</title>
+  <meta name="description" content="A simplified AWS architecture guide covering core services, uses, icons, cost management and a practical adoption or migration plan." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/learning/aws-architecture-simplified.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AWS Architecture Simplified" />
+  <meta property="og:description" content="Core AWS components, cost controls and a practical cloud adoption roadmap." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/learning/aws-architecture-simplified.html" />
+  <meta name="theme-color" content="#232f3e" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ink:#232f3e; --muted:#566176; --orange:#ff9900; --orange-dark:#cc7a00; --orange-soft:#fff4df; --blue:#1e4e79; --blue-soft:#edf4fb; --green:#147d64; --green-soft:#eaf7f3; --line:#e3e8ef; --wash:#f7f9fc; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:24px; }
+    body { margin:0; font-family:Inter,system-ui,sans-serif; color:var(--ink); background:#fff; line-height:1.65; }
+    a { color:#1e4e79; text-underline-offset:3px; }
+    a:hover { color:#173b5c; }
+    a:focus-visible { outline:3px solid var(--orange); outline-offset:3px; }
+    .skip { position:absolute; left:-9999px; top:8px; z-index:3; padding:10px 14px; background:white; }
+    .skip:focus { left:12px; }
+    .topbar { border-bottom:1px solid var(--line); background:white; }
+    .topbar nav { max-width:1120px; margin:auto; padding:16px 24px; display:flex; justify-content:space-between; gap:20px; }
+    .brand { color:var(--ink); text-decoration:none; font-weight:800; }
+    .topbar nav a:last-child { font-size:14px; }
+    .hero { color:white; background:radial-gradient(circle at 82% 12%,rgba(255,153,0,.22),transparent 27%),linear-gradient(135deg,#17212e,#232f3e 70%,#34485f); padding:74px 24px 64px; }
+    .hero-inner,.layout,footer { max-width:1120px; margin:auto; }
+    .eyebrow { margin:0 0 12px; color:#ffc96b; text-transform:uppercase; letter-spacing:.16em; font-size:12px; font-weight:800; }
+    h1 { max-width:900px; margin:0; font-size:clamp(2.5rem,7vw,5rem); letter-spacing:-.06em; line-height:1.02; }
+    .hero p:not(.eyebrow) { max-width:780px; margin:22px 0 0; color:#dfe6ef; font-size:clamp(1.05rem,2.2vw,1.3rem); }
+    .pills { display:flex; flex-wrap:wrap; gap:8px; margin-top:26px; }
+    .pills span { border:1px solid #69798c; border-radius:99px; padding:5px 11px; color:#edf2f7; font-size:12px; }
+    .layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:48px; padding:44px 24px 90px; align-items:start; }
+    .toc { position:sticky; top:24px; padding:18px; border:1px solid var(--line); border-radius:14px; background:var(--wash); }
+    .toc h2 { margin:0 0 10px; font-size:15px; }
+    .toc ol { margin:0; padding-left:18px; }
+    .toc li { margin:5px 0; font-size:13px; }
+    main article { min-width:0; }
+    main h2 { margin:48px 0 16px; font-size:clamp(1.65rem,4vw,2.25rem); letter-spacing:-.04em; line-height:1.2; }
+    main h3 { margin:26px 0 10px; font-size:1.2rem; }
+    main p { margin:10px 0 16px; color:var(--muted); }
+    main ul,main ol { padding-left:24px; color:var(--muted); }
+    main li { margin:7px 0; }
+    strong { color:var(--ink); }
+    .share-actions { display:flex; align-items:center; gap:10px; margin:24px 0 8px; }
+    .share-actions button,.share-actions a { width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;background:#fff;color:#566176;text-decoration:none;cursor:pointer; }
+    .share-actions button:hover,.share-actions a:hover { border-color:var(--orange);color:var(--orange-dark);background:var(--orange-soft); }
+    .share-actions svg { width:17px;height:17px; }
+    .share-status { font-size:12px;color:#6b7280; }
+    .callout { padding:18px 20px; margin:24px 0; border-left:4px solid var(--orange); border-radius:0 12px 12px 0; background:var(--orange-soft); color:#62430c; }
+    .callout p { margin:4px 0; color:inherit; }
+    .diagram { overflow-x:auto; margin:22px 0 30px; padding:20px; border:1px solid var(--line); border-radius:14px; background:var(--wash); }
+    .flow { min-width:720px; display:grid; grid-template-columns:110px 38px 138px 38px 138px 38px 138px 38px 138px; align-items:center; }
+    .node { display:grid; min-height:82px; place-items:center; padding:10px; border:1px solid #cbd5e1; border-radius:12px; background:white; text-align:center; font-size:12px; font-weight:700; }
+    .node.edge { border-color:#94b5d2; background:var(--blue-soft); }
+    .node.compute { border-color:#8cc6b4; background:var(--green-soft); }
+    .node.data { border-color:#d6b779; background:var(--orange-soft); }
+    .node.security { border-color:#aab4c2; background:#f1f3f6; }
+    .arrow { color:var(--orange-dark); text-align:center; font-size:20px; font-weight:800; }
+    .service-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:20px 0 32px; }
+    .service { display:grid; grid-template-columns:82px minmax(0,1fr); gap:12px; min-height:130px; padding:16px; border:1px solid var(--line); border-radius:14px; background:white; }
+    .service-icon { width:82px;height:58px;display:grid;place-items:center;border-radius:12px;background:var(--ink);color:white;font-size:11px;line-height:1.25;text-align:center;font-weight:800;letter-spacing:.01em;box-shadow:0 5px 14px rgba(35,47,62,.12); }
+    .service-icon.orange { background:var(--orange);color:#232f3e; }
+    .service-icon.blue { background:#2d5f8b; }
+    .service-icon.green { background:var(--green); }
+    .service h3 { margin:1px 0 5px; font-size:16px; }
+    .service p { margin:0; font-size:13px; line-height:1.55; }
+    .table-wrap { overflow-x:auto; margin:20px 0 30px; border:1px solid var(--line); border-radius:12px; }
+    table { width:100%; border-collapse:collapse; min-width:660px; font-size:14px; }
+    th,td { padding:12px 14px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { background:var(--wash);color:var(--ink); }
+    tr:last-child td { border-bottom:0; }
+    .steps { counter-reset:aws-step; list-style:none !important; padding:0 !important; }
+    .steps li { position:relative; min-height:64px; margin:12px 0 !important; padding:14px 18px 14px 62px; border:1px solid var(--line); border-radius:12px; background:white; }
+    .steps li::before { counter-increment:aws-step; content:counter(aws-step); position:absolute; left:16px; top:14px; width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--orange);color:var(--ink);font-weight:800; }
+    .cost-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .cost-card { padding:16px; border:1px solid var(--line); border-radius:12px; background:var(--wash); }
+    .cost-card h3 { margin-top:0; }
+    .sources { border-top:1px solid var(--line); margin-top:48px; font-size:14px; }
+    footer { border-top:1px solid #f3f4f6; padding:32px 24px; text-align:center; font-size:14px;color:#6b7280; }
+    @media(max-width:900px){ .layout { grid-template-columns:1fr; } .toc { position:static; } .service-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:600px){ .topbar nav { align-items:flex-start; } .layout { padding:32px 18px 70px; } .hero { padding:58px 18px 52px; } .service-grid,.cost-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to article</a>
+  <header class="topbar">
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#ff9900">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All blogs</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Technical Interview</p>
+      <h1>AWS Architecture Simplified</h1>
+      <p>Understand the AWS building blocks, how they work together, what they cost and how to migrate without turning a cloud move into a risky “lift and pray.”</p>
+      <div class="pills"><span>Compute</span><span>Storage</span><span>Database</span><span>Networking</span><span>Security</span><span>Cost</span><span>Migration</span></div>
+    </div>
+  </section>
+  <div class="layout">
+    <aside class="toc" aria-label="Article contents">
+      <h2>In this guide</h2>
+      <ol>
+        <li><a href="#mental-model">Mental model</a></li>
+        <li><a href="#components">Core components</a></li>
+        <li><a href="#architecture">Reference architecture</a></li>
+        <li><a href="#cost">Cost management</a></li>
+        <li><a href="#adopt">Adopt or migrate</a></li>
+        <li><a href="#trade-offs">Interview trade-offs</a></li>
+      </ol>
+    </aside>
+    <main id="main">
+      <article aria-labelledby="post-title">
+        <div class="share-actions" aria-label="Share this article">
+          <button type="button" class="share-button" aria-label="Share article" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.1M8.7 13.3l6.6 4.1"/></svg></button>
+          <a href="mailto:?subject=AWS%20Architecture%20Simplified&amp;body=https%3A%2F%2Fmuralikrishnanravi.github.io%2Flearning%2Faws-architecture-simplified.html" aria-label="Share by email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+          <span class="share-status" role="status" aria-live="polite"></span>
+        </div>
+        <p class="meta" style="color:#6b7280;font-size:14px;margin:0 0 20px">By Muralikrishnan Ravi · <time datetime="2026-12-26">26 December 2026</time></p>
+        <section id="mental-model">
+          <h2>The simple mental model</h2>
+          <p>AWS is a collection of managed building blocks. Start with <strong>where the application runs</strong>, <strong>where data lives</strong>, <strong>how traffic arrives</strong>, <strong>how identities and permissions work</strong>, and <strong>how cost and operations are controlled</strong>.</p>
+          <aside class="callout"><strong>Architect's rule:</strong> do not select every AWS service available. Select the smallest set that meets reliability, latency, security and operational requirements, then measure it in production.</aside>
+        </section>
+
+        <section id="components">
+          <h2>Core AWS components and uses</h2>
+          <div class="service-grid">
+            <article class="service"><div class="service-icon orange">Elastic<br>Compute<br>Cloud</div><div><h3>Amazon Elastic Compute Cloud (EC2)</h3><p>Virtual servers for general compute, legacy workloads and applications that need OS-level control.</p></div></article>
+            <article class="service"><div class="service-icon orange">Lambda</div><div><h3>AWS Lambda</h3><p>Event-driven serverless functions for short tasks, APIs and automation without managing servers.</p></div></article>
+            <article class="service"><div class="service-icon orange">Elastic<br>Container<br>Service</div><div><h3>Amazon Elastic Container Service (ECS) / Elastic Kubernetes Service (EKS)</h3><p>Container orchestration. Elastic Container Service is AWS-native; Elastic Kubernetes Service adds managed Kubernetes compatibility.</p></div></article>
+            <article class="service"><div class="service-icon blue">Virtual<br>Private<br>Cloud</div><div><h3>Amazon Virtual Private Cloud (VPC)</h3><p>Private virtual network with subnets, routing, internet gateways and network isolation controls.</p></div></article>
+            <article class="service"><div class="service-icon blue">Application<br>Load<br>Balancer</div><div><h3>Elastic Load Balancing - Application Load Balancer (ALB)</h3><p>Distributes traffic across targets and supports health checks, Transport Layer Security (TLS) and application routing.</p></div></article>
+            <article class="service"><div class="service-icon blue">CloudFront</div><div><h3>Amazon CloudFront</h3><p>Global content delivery network that caches and distributes static or dynamic content with low latency.</p></div></article>
+            <article class="service"><div class="service-icon green">Simple<br>Storage<br>Service</div><div><h3>Amazon Simple Storage Service (S3)</h3><p>Durable object storage for files, backups, data lakes, static sites and application artifacts.</p></div></article>
+            <article class="service"><div class="service-icon green">Elastic<br>Block<br>Store</div><div><h3>Amazon Elastic Block Store (EBS)</h3><p>Block storage for Elastic Compute Cloud (EC2) volumes that behave like disks: databases, boot volumes and file systems.</p></div></article>
+            <article class="service"><div class="service-icon green">Relational<br>Database<br>Service</div><div><h3>Amazon Relational Database Service (RDS)</h3><p>Managed relational databases such as PostgreSQL and MySQL, including backups and patching.</p></div></article>
+            <article class="service"><div class="service-icon green">DynamoDB</div><div><h3>Amazon DynamoDB</h3><p>Managed serverless key-value and document database for predictable low-latency access at scale.</p></div></article>
+            <article class="service"><div class="service-icon">Simple<br>Notification<br>Service</div><div><h3>Amazon Simple Notification Service (SNS)</h3><p>Publish-subscribe notifications and fan-out to email, HTTP endpoints, queues and mobile services.</p></div></article>
+            <article class="service"><div class="service-icon">Simple<br>Queue<br>Service</div><div><h3>Amazon Simple Queue Service (SQS)</h3><p>Managed queue for decoupling producers and consumers and absorbing traffic spikes reliably.</p></div></article>
+            <article class="service"><div class="service-icon">API<br>Gateway</div><div><h3>Amazon API Gateway</h3><p>Creates, publishes and secures Application Programming Interface (API) endpoints, with routing, throttling and usage controls.</p></div></article>
+            <article class="service"><div class="service-icon">Identity &amp;<br>Access<br>Management</div><div><h3>AWS Identity and Access Management (IAM)</h3><p>Identity and permission layer for users, roles, workloads and cross-account access.</p></div></article>
+            <article class="service"><div class="service-icon">Key<br>Management<br>Service</div><div><h3>AWS Key Management Service (KMS)</h3><p>Creates and manages encryption keys and controls which identities can use them.</p></div></article>
+            <article class="service"><div class="service-icon">CloudWatch</div><div><h3>Amazon CloudWatch</h3><p>Metrics, logs, dashboards and alarms for performance, troubleshooting and operational response.</p></div></article>
+            <article class="service"><div class="service-icon">X-Ray</div><div><h3>AWS X-Ray</h3><p>Distributed request tracing across APIs and services, useful for latency and dependency diagnosis.</p></div></article>
+            <article class="service"><div class="service-icon">AWS CDK /<br>CloudFormation</div><div><h3>AWS Cloud Development Kit (CDK) / CloudFormation</h3><p>Infrastructure as code for repeatable, reviewed and automated AWS resource provisioning.</p></div></article>
+          </div>
+        </section>
+
+        <section id="architecture">
+          <h2>A simplified three-tier reference architecture</h2>
+          <div class="diagram" role="img" aria-label="Amazon CloudFront and AWS Web Application Firewall route traffic through an application load balancer to application instances in a virtual private cloud, with managed databases, object storage and observability">
+            <div class="flow">
+              <div class="node edge">User</div><div class="arrow">→</div>
+              <div class="node edge">Amazon CloudFront &amp; AWS Web Application Firewall</div><div class="arrow">→</div>
+              <div class="node compute">Public Application Load Balancer<br />+ Transport Layer Security</div><div class="arrow">→</div>
+              <div class="node compute">Elastic Container Service / Elastic Compute Cloud<br />App tier</div><div class="arrow">→</div>
+              <div class="node data">Relational Database Service / DynamoDB<br />Simple Storage Service</div>
+            </div>
+          </div>
+          <p>Place application and data resources in private subnets, expose only required endpoints, use AWS Identity and Access Management (IAM) roles rather than embedded credentials, and keep secrets in AWS Secrets Manager or AWS Systems Manager Parameter Store. Add Amazon Simple Queue Service (SQS) for asynchronous work and Amazon CloudWatch alarms for service health. The exact design may also use Amazon Route 53, Network Address Translation (NAT) gateways, private endpoints and multiple Availability Zones according to recovery and network requirements.</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Need</th><th>Start simple</th><th>Add when necessary</th></tr></thead>
+              <tbody>
+                <tr><td>Web application</td><td>Simple Storage Service + CloudFront for static content; Elastic Container Service or Elastic Compute Cloud for server APIs</td><td>API Gateway or AWS Lambda for independent event/API boundaries</td></tr>
+                <tr><td>Relational data</td><td>Amazon Relational Database Service across multiple Availability Zones (Multi-AZ) for managed failover</td><td>Read replicas, caching or Amazon Aurora according to workload evidence</td></tr>
+                <tr><td>Asynchronous processing</td><td>Simple Queue Service between producers and workers</td><td>Simple Notification Service fan-out, Amazon EventBridge event routing or AWS Step Functions workflows</td></tr>
+                <tr><td>High availability</td><td>Multiple Availability Zones and health-checked targets</td><td>Multi-Region only for a measured business requirement</td></tr>
+                <tr><td>Security</td><td>Identity and Access Management least privilege, Key Management Service encryption and private networking</td><td>Amazon GuardDuty, AWS Security Hub, AWS Organizations service control policies and AWS Config</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="cost">
+          <h2>Cost management: from day one</h2>
+          <p>Cloud cost is usage accounting combined with architecture. Tagging, budgets and rightsizing help, but the largest savings usually come from choosing the right purchasing model and avoiding idle, oversized or unnecessarily transferred resources.</p>
+          <div class="cost-grid">
+            <div class="cost-card"><h3>Prevent surprise bills</h3><p>Set AWS Budgets, billing alarms, account limits and cost anomaly detection. Give every workload an owner and required cost-allocation tags.</p></div>
+            <div class="cost-card"><h3>Right-size continuously</h3><p>Review utilization and performance with Cost Explorer and Compute Optimizer. Never reduce capacity without an agreed latency and error budget.</p></div>
+            <div class="cost-card"><h3>Choose commitment carefully</h3><p>Use Savings Plans or Reserved Instances after stable baselines exist. Evaluate flexibility, forecast confidence and break-even period.</p></div>
+            <div class="cost-card"><h3>Optimize data movement</h3><p>Cache appropriately, keep traffic in-region where practical, use private endpoints and lifecycle policies, and understand inter-Region and public transfer charges.</p></div>
+          </div>
+          <h3>Practical cost operating rhythm</h3>
+          <ol>
+            <li><strong>Tag.</strong> Identify environment, product, owner, cost centre and application for allocation.</li>
+            <li><strong>Budget.</strong> Define monthly threshold and forecast alerts; separate expected growth from anomaly spend.</li>
+            <li><strong>Review.</strong> Hold a regular FinOps review with engineering and finance, not only the finance team.</li>
+            <li><strong>Act.</strong> Delete unused volumes and Elastic IP addresses, stop idle resources, use schedules and tune storage tiers.</li>
+            <li><strong>Measure.</strong> Track unit cost—for example cost per active user, transaction or workload—not only total spend.</li>
+          </ol>
+          <aside class="callout"><strong>Important:</strong> Pricing changes frequently and varies by region and commitment. Use the AWS Pricing Calculator and the AWS Cost Management console for current estimates.</aside>
+        </section>
+
+        <section id="adopt">
+          <h2>How to adopt or migrate to AWS</h2>
+          <ol class="steps">
+            <li><strong>Define the business outcome.</strong> Document why AWS is needed: resilience, speed, elasticity, geographic reach, cost or operational consolidation.</li>
+            <li><strong>Create an AWS landing zone.</strong> Establish AWS Organizations, accounts, governance, AWS Identity and Access Management identity federation, logging, guardrails and billing access.</li>
+            <li><strong>Inventory applications and dependencies.</strong> Map services, data, users, network flows, certificates, licences and operational ownership.</li>
+            <li><strong>Assess each workload.</strong> Use the six migration strategies: rehost, replatform, repurchase, refactor, retire and retain.</li>
+            <li><strong>Classify risk.</strong> Separate easy, reversible workloads from regulated, stateful or customer-critical systems.</li>
+            <li><strong>Measure a baseline.</strong> Record latency, availability, throughput, failure modes, cost, support effort and recovery objectives.</li>
+            <li><strong>Choose the target architecture.</strong> Prefer managed services where operational overhead is low and managed constraints fit the workload.</li>
+            <li><strong>Build with infrastructure as code.</strong> Use CDK or CloudFormation and repeatable pipelines for network, security and application resources.</li>
+            <li><strong>Design security and observability before cutover.</strong> Implement Identity and Access Management, encryption, secrets, logs, metrics, traces and alarms.</li>
+            <li><strong>Migrate data deliberately.</strong> Select AWS Database Migration Service (DMS), AWS DataSync, AWS Storage Gateway or direct transfer based on size, downtime and connectivity. Validate integrity and reconciliation.</li>
+            <li><strong>Pilot, test and rehearse.</strong> Run functional, performance, security, backup, restore and rollback tests. Do not declare readiness until rollback is demonstrably tested.</li>
+            <li><strong>Cut over in controlled waves.</strong> Monitor SLOs and cost, keep rollback criteria explicit, optimize after stable production evidence and decommission old systems only after a retention period.</li>
+          </ol>
+        </section>
+
+        <section id="trade-offs">
+          <h2>Questions to answer in an AWS interview</h2>
+          <ul>
+            <li><strong>Elastic Compute Cloud vs containers vs AWS Lambda:</strong> What is the workload's execution model, startup requirement and operational ownership?</li>
+            <li><strong>Relational Database Service vs DynamoDB:</strong> Which access patterns, transaction needs and consistency requirements are real—not assumed?</li>
+            <li><strong>Synchronous vs asynchronous:</strong> What should fail visibly, and what can be retried safely through a queue?</li>
+            <li><strong>High availability vs cost:</strong> Is the availability target stated in business terms, and does the architecture have a matching recovery test?</li>
+            <li><strong>Multi-AZ vs Multi-Region:</strong> A Multi-AZ design protects within a Region; Multi-Region protects against broader regional failure but adds replication and consistency complexity.</li>
+            <li><strong>Managed vs controlled:</strong> Managed services reduce operations but introduce AWS constraints, quotas and service-design dependencies.</li>
+          </ul>
+          <aside class="callout"><strong>Strong answer pattern:</strong> requirements → trade-offs → evidence → architecture → failure behavior → cost → operations. A component name alone is not architecture.</aside>
+        </section>
+
+        <section class="sources" aria-labelledby="sources-heading">
+          <h2 id="sources-heading">Sources &amp; further reading</h2>
+          <ol>
+            <li><a href="https://aws.amazon.com/well-architected/">AWS Well-Architected Framework</a>.</li>
+            <li><a href="https://docs.aws.amazon.com/whitepapers/latest/aws-cloud-adoption-framework/welcome.html">AWS Cloud Adoption Framework</a>.</li>
+            <li><a href="https://aws.amazon.com/aws-cost-management/">AWS Cost Management</a>.</li>
+            <li><a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/welcome.html">AWS Prescriptive Guidance — large migration guide</a>.</li>
+          </ol>
+        </section>
+      </article>
+      <p style="margin-top:40px"><a href="../index.html#blogs">&larr; Back to blogs</a></p>
+    </main>
+  </div>
+  <script>
+    document.querySelector('.share-button').addEventListener('click', async () => {
+      const status = document.querySelector('.share-status');
+      const data = { title: document.title, url: window.location.href };
+      if (navigator.share) {
+        try { await navigator.share(data); } catch (error) { if (error.name !== 'AbortError') status.textContent = 'Unable to share'; }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(window.location.href);
+        status.textContent = 'Link copied';
+      } else {
+        status.textContent = window.location.href;
+      }
+    });
+  </script>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
