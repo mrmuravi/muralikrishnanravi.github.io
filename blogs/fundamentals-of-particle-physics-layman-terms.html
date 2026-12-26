@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fundamentals of Particle Physics in Layman's Terms | Muralikrishnan Ravi</title>
+  <meta name="description" content="A simple, layman's guide to particles, atoms, forces, the Standard Model, antimatter and the unanswered questions of particle physics." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/blogs/fundamentals-of-particle-physics-layman-terms.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Fundamentals of Particle Physics in Layman's Terms" />
+  <meta property="og:description" content="Matter, forces and the smallest known ingredients of nature explained without equations." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/blogs/fundamentals-of-particle-physics-layman-terms.html" />
+  <meta property="og:image" content="https://muralikrishnanravi.github.io/assets/particle-physics-fundamentals.svg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #1f2328; background: #fff; }
+    a { color: #1e3a8a; text-underline-offset: 4px; }
+    a:hover { color: #172554; }
+    a:focus-visible { outline: 2px solid #1e3a8a; outline-offset: 5px; }
+    nav { max-width: 1024px; margin: auto; padding: 22px 24px; display: flex; justify-content: space-between; gap: 24px; }
+    nav a { text-decoration: none; font-size: 14px; }
+    .brand { font-weight: 600; color: #1f2328; }
+    body > header { border-bottom: 1px solid #f3f4f6; }
+    main { max-width: 760px; margin: auto; padding: 72px 24px 80px; }
+    .eyebrow { color: #1e3a8a; text-transform: uppercase; letter-spacing: .15em; font-size: 12px; font-weight: 600; }
+    h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -.045em; line-height: 1.12; margin: 20px 0; }
+    .intro { font-size: 21px; line-height: 1.65; color: #4b5563; }
+    .meta { font-size: 14px; color: #6b7280; margin: 24px 0 48px; }
+    .body { font-size: 18px; line-height: 1.85; color: #374151; }
+    h2 { font-size: 25px; line-height: 1.35; letter-spacing: -.025em; color: #1f2328; margin: 42px 0 16px; }
+    h3 { color: #1f2328; margin: 30px 0 10px; }
+    strong { color: #1f2328; }
+    figure { margin: 36px 0 44px; }
+    figure img { width: 100%; height: auto; display: block; border: 1px solid #e5e7eb; border-radius: 12px; }
+    figcaption { margin-top: 10px; font-size: 13px; line-height: 1.6; color: #6b7280; }
+    .callout { background: #eff3ff; border-left: 3px solid #1e3a8a; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 32px 0; }
+    .particle-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px 0; }
+    .particle-card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; background: #f8fafc; }
+    .particle-card strong { display: block; color: #1e3a8a; margin-bottom: 8px; }
+    .particle-card span { color: #4b5563; font-size: 14px; line-height: 1.55; }
+    .reference-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 28px 0 36px; }
+    .reference-card { overflow: hidden; border: 1px solid #e5e7eb; border-radius: 14px; background: #fff; }
+    .reference-card img { width: 100%; height: 250px; object-fit: cover; object-position: center 22%; display: block; background: #e5e7eb; }
+    .reference-card .portrait { object-position: center 18%; }
+    .reference-card figcaption { min-height: 76px; margin: 0; padding: 14px 16px; font-size: 12px; line-height: 1.55; }
+    .laboratory-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0 36px; }
+    .laboratory-grid figure { margin: 0; border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; }
+    .laboratory-grid img { height: 280px; object-fit: cover; }
+    .laboratory-grid figcaption { margin: 0; padding: 14px 16px; }
+    ul, ol { padding-left: 24px; }
+    li { margin-bottom: 12px; }
+    .sources { border-top: 1px solid #e5e7eb; margin-top: 48px; padding-top: 24px; font-size: 14px; line-height: 1.8; }
+    footer { border-top: 1px solid #f3f4f6; padding: 32px 24px; text-align: center; font-size: 14px; color: #6b7280; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 16px; top: 16px; padding: 12px; background: white; }
+    @media (max-width: 620px) { main { padding-top: 48px; } .particle-grid, .reference-grid, .laboratory-grid { grid-template-columns: 1fr; } .reference-card img, .laboratory-grid img { height: 220px; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to article</a>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#1e3a8a">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All blogs</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article aria-labelledby="post-title">
+      <header>
+        <p class="eyebrow">Particle Physics</p>
+        <h1 id="post-title">Fundamentals of Particle Physics in Layman's Terms</h1>
+        <p class="intro">Particle physics asks what the universe is made of and how its smallest components interact. It begins with familiar matter, but quickly reveals that atoms are mostly empty space and that the rules inside the atomic world are surprisingly different from everyday life.</p>
+        <p class="meta">By Muralikrishnan Ravi · <time datetime="2026-12-20">20 December 2026</time></p>
+      </header>
+      <figure>
+        <img src="../assets/particle-physics-fundamentals.svg" alt="Illustration of an atom, particles and electron-like paths" />
+        <figcaption>The picture is conceptual: particles do not orbit a nucleus like tiny planets on fixed tracks.</figcaption>
+      </figure>
+      <div class="body">
+        <figure>
+          <img src="../assets/particle-physics-timeline.svg" alt="Timeline showing five major milestones in particle physics" />
+          <figcaption>Key moments in particle physics, from the discovery of the electron to observation of the Higgs boson. Original educational diagram for this article.</figcaption>
+        </figure>
+
+        <h2>The people who changed the picture</h2>
+        <p>Particle physics advanced through a long chain of experimental insight, theoretical prediction and large international teams. These reference portraits represent a few figures in that story.</p>
+        <div class="reference-grid" aria-label="Portraits of important particle physicists">
+          <figure class="reference-card">
+            <img class="portrait" src="../assets/ernest-rutherford.jpg" alt="Portrait of Ernest Rutherford" />
+            <figcaption><strong>Ernest Rutherford</strong> helped establish nuclear physics and proposed the structure of the atom. Public-domain Library of Congress portrait via <a href="https://commons.wikimedia.org/wiki/File:Prof._Ernest_Rutherford%2C_portrait_LCCN2014683386.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption>
+          </figure>
+          <figure class="reference-card">
+            <img class="portrait" src="../assets/marie-curie.jpg" alt="Portrait of Marie Curie" />
+            <figcaption><strong>Marie Curie</strong> pioneered radioactivity research and opened an experimental window into nuclear change. Public-domain portrait via <a href="https://commons.wikimedia.org/wiki/File:Marie_Curie_(Nobel-Chem).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption>
+          </figure>
+          <figure class="reference-card">
+            <img class="portrait" src="../assets/hideki-yukawa.jpg" alt="Portrait of Hideki Yukawa" />
+            <figcaption><strong>Hideki Yukawa</strong> predicted a nuclear-force carrier before the pion was found experimentally. Public-domain photograph via <a href="https://commons.wikimedia.org/wiki/File:Hideki_Yukawa_1949.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption>
+          </figure>
+          <figure class="reference-card">
+            <img class="portrait" src="../assets/peter-higgs.jpg" alt="Portrait of Peter Higgs" />
+            <figcaption><strong>Peter Higgs</strong> was one of the physicists who proposed the Higgs mechanism. Portrait by Lady Lucinda L. Mackay, <a href="https://commons.wikimedia.org/wiki/File:Peter_Higgs_portrait_by_Lady_Lucinda_L._Mackay.jpg" target="_blank" rel="noopener">CC BY-SA 4.0 via Wikimedia Commons</a>.</figcaption>
+          </figure>
+        </div>
+
+        <h2>From Rutherford's laboratory to CERN</h2>
+        <p>Experiments changed the field as instruments became larger and more precise. Rutherford's early work used compact apparatus; modern particle research uses underground accelerators, massive detectors and thousands of collaborators.</p>
+        <div class="laboratory-grid" aria-label="Historical and modern particle physics laboratories">
+          <figure>
+            <img src="../assets/rutherford-laboratory.jpg" alt="Historic photograph of Ernest Rutherford's laboratory" />
+            <figcaption><strong>Rutherford's laboratory, early 20th century.</strong> The era of compact nuclear-physics experiments. <a href="https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherfords_laboratory,_early_20th_century._(9660575343).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>; license: CC BY-SA 2.0.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/cern-large-hadron-collider.jpg" alt="Photograph of the CERN Large Hadron Collider" />
+            <figcaption><strong>The Large Hadron Collider at CERN.</strong> Underground rings accelerate particle beams to extreme energies. <a href="https://commons.wikimedia.org/wiki/File:CERN_Large_Hadron_Collider.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>; license: CC BY-SA 4.0.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/cern-atlas-detector.jpg" alt="The ATLAS particle detector at CERN" />
+            <figcaption><strong>The ATLAS detector.</strong> One of CERN's experiments for recording debris from high-energy proton collisions. <a href="https://commons.wikimedia.org/wiki/File:CERN_ATLAS_Detector.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>; license: CC BY-SA 4.0.</figcaption>
+          </figure>
+        </div>
+
+        <h2>Start with an atom</h2>
+        <p>Everything familiar—a chair, a star, a drop of water—is assembled from <strong>atoms</strong>. An atom has a small nucleus surrounded by a much larger region occupied by electrons. The nucleus contains <strong>protons</strong> and, except in ordinary hydrogen, <strong>neutrons</strong>.</p>
+        <p>Protons and neutrons are not fundamental in the same sense as electrons. They are themselves made of smaller particles called <strong>quarks</strong>, held together with a force called the strong interaction. A proton has two up quarks and one down quark; a neutron has one up quark and two down quarks.</p>
+
+        <aside class="callout" aria-label="Key idea">In everyday language, particle means a very small piece of matter. In particle physics, it also means a small packet or excitation of a quantum field. We will use the familiar word while keeping that distinction in mind.</aside>
+
+        <h2>The Standard Model is the basic catalogue</h2>
+        <p>The <strong>Standard Model</strong> is the working theory that describes the known elementary particles and three of nature's fundamental forces: electromagnetism, the weak interaction and the strong interaction. It does not include gravity, and it does not explain dark matter or dark energy.</p>
+        <p>The model is not a list of “balls that build everything.” It is a tested mathematical framework that predicts how particles are created, transformed and detected.</p>
+
+        <h2>Fermions: the particles that make matter</h2>
+        <p>Particles that make up matter are called <strong>fermions</strong>. They include quarks and leptons.</p>
+        <div class="particle-grid" aria-label="The fundamental matter particles">
+          <div class="particle-card"><strong>Quarks</strong><span>Six types: up, down, charm, strange, top and bottom. They form protons and neutrons.</span></div>
+          <div class="particle-card"><strong>Charged leptons</strong><span>Electron, muon and tau. The electron is the one found in ordinary atoms.</span></div>
+          <div class="particle-card"><strong>Neutrinos</strong><span>Electron, muon and tau neutrinos. They have tiny masses and interact very weakly.</span></div>
+        </div>
+        <p>Ordinary matter mainly uses the first quarks—up and down—and the electron. The other particles are heavier, unstable or both. They can be made in cosmic-ray collisions or in particle accelerators, but they quickly decay into lighter particles.</p>
+
+        <h2>Forces are described through interactions</h2>
+        <p>Classical physics imagines a force as an invisible pull or push. Particle physics describes forces through interactions between particles, carried in the theory by force particles called <strong>bosons</strong>.</p>
+
+        <h3>Electromagnetic interaction</h3>
+        <p>Electric charges attract or repel through the electromagnetic interaction. The associated particle is the <strong>photon</strong>. It also makes up light. Chemistry happens because electrons and atomic nuclei interact electromagnetically.</p>
+
+        <h3>Strong interaction</h3>
+        <p>The strong interaction binds quarks inside protons and neutrons. It is carried by particles called <strong>gluons</strong>. A residual effect of this interaction also helps hold nuclei together.</p>
+
+        <h3>Weak interaction</h3>
+        <p>The weak interaction allows certain particles to change type. It is responsible for some forms of radioactive decay and is carried by the <strong>W and Z bosons</strong>. These particles are very heavy, which helps explain why the weak force acts only across extremely short distances.</p>
+
+        <h3>Gravity</h3>
+        <p>Gravity is familiar and immensely important on large scales, but the Standard Model has no complete, tested particle description of it comparable to the other three forces. General relativity describes gravity as the geometry of spacetime. Physicists continue searching for a quantum theory that unifies gravity with particle physics.</p>
+
+        <h2>The Higgs field gives many particles mass</h2>
+        <p>Particles interact with an invisible field called the <strong>Higgs field</strong>, spread throughout space. Different particles interact with it differently, which appears as different masses. The associated <strong>Higgs boson</strong> was discovered in 2012 at CERN's Large Hadron Collider.</p>
+        <p>The Higgs mechanism does not give mass to every particle. For example, photons remain massless. Nor does it explain all sources of mass in familiar matter: most of the mass of a proton comes from strong-interaction energy, not just the masses of its three quarks.</p>
+
+        <h2>Antimatter: a particle with an opposite charge</h2>
+        <p>Every charged particle has an antiparticle with the same mass and opposite charge. The positron is the electron's antimatter partner. A proton has an antiproton. When a particle meets its matching antiparticle, they can annihilate and produce other particles or photons.</p>
+        <p>Antimatter is real, measurable and used in technologies such as positron-emission tomography. It also creates a major mystery: the early universe appears to have contained both matter and antimatter, yet matter dominates today. A complete explanation of that imbalance is still unknown.</p>
+
+        <h2>Why physicists build particle accelerators</h2>
+        <p>Particle accelerators speed charged particles to very high energies and steer them toward collisions or targets. The collisions create short-lived particles and reveal how matter behaves under extreme conditions.</p>
+        <ul>
+          <li><strong>Electric fields</strong> increase particle energy.</li>
+          <li><strong>Magnetic fields</strong> steer and focus particle beams.</li>
+          <li><strong>Detectors</strong> record the tracks and energies of particles produced in collisions.</li>
+          <li><strong>Computing</strong> processes enormous volumes of noisy detector data.</li>
+        </ul>
+        <p>A detector is rather like a very fast, highly precise camera that watches for debris from a microscopic collision. The debris is used to reconstruct what happened, because many interesting particles live too briefly to reach a detector directly.</p>
+
+        <h2>What the Standard Model explains well</h2>
+        <p>Despite its limitations, the Standard Model has made predictions confirmed across many experiments: particle masses and lifetimes, collision rates, electron behaviour and the properties of weak-force bosons. It has endured many precise tests and remains the foundation of modern particle physics.</p>
+        <p>Its successes do not mean it is complete. A successful theory can be an excellent description within a known range while leaving deeper questions unanswered.</p>
+
+        <h2>Open questions researchers are investigating</h2>
+        <ol>
+          <li><strong>Dark matter:</strong> galaxies rotate and cluster in ways suggesting unseen matter. What is it?</li>
+          <li><strong>Dark energy:</strong> why is the universe's expansion accelerating?</li>
+          <li><strong>Neutrino mass:</strong> how do neutrinos obtain their tiny masses?</li>
+          <li><strong>Gravity:</strong> how can quantum physics and general relativity be unified?</li>
+          <li><strong>Unification:</strong> can the separate forces be understood as expressions of one deeper structure?</li>
+          <li><strong>Matter–antimatter asymmetry:</strong> why did matter survive the early universe?</li>
+        </ol>
+
+        <h2>A simpler way to remember the picture</h2>
+        <p>Think of matter as being built from a small set of elementary components. Quarks combine to make protons and neutrons; electrons surround nuclei; photons connect with electric charges; gluons hold quarks together; W and Z bosons mediate radioactive transformations; and the Higgs field relates to particle masses.</p>
+        <p>Particle physics is then the study of these components and their interactions—often at energies or scales that ordinary experience cannot reveal. It is complicated at the technical level, but its central idea is simple: use careful experiments to discover the smallest ingredients and the rules that govern their behaviour.</p>
+      </div>
+      <section class="sources" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Sources &amp; further reading</h2>
+        <ol>
+          <li><a href="https://home.cern/science/physics/standard-model" target="_blank" rel="noopener">CERN: The Standard Model</a>.</li>
+          <li><a href="https://home.cern/science/physics/higgs-boson" target="_blank" rel="noopener">CERN: The Higgs boson</a>.</li>
+          <li><a href="https://home.cern/science/physics/accelerators" target="_blank" rel="noopener">CERN: How accelerators work</a>.</li>
+          <li><a href="https://www.energy.gov/science/particle-physics" target="_blank" rel="noopener">U.S. Department of Energy: Particle physics overview</a>.</li>
+          <li><a href="https://pdg.lbl.gov/" target="_blank" rel="noopener">Particle Data Group: The Review of Particle Physics</a>.</li>
+        </ol>
+      </section>
+    </article>
+    <p style="margin-top:40px"><a href="../index.html#blogs">&larr; Back to all blogs</a></p>
+  </main>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
