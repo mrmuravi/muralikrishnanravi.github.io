@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="../assets/responsive.css" />
+  <title>Six Sigma: Why It Matters for Quality and Continuous Improvement | Muralikrishnan Ravi</title>
+  <meta name="description" content="A practical guide to Six Sigma, DMAIC, process measures, Lean comparisons and how organizations improve quality around customer needs." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/blogs/six-sigma-quality-improvement.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Six Sigma: Why It Matters for Quality and Continuous Improvement" />
+  <meta property="og:description" content="Understand Six Sigma principles, DMAIC, metrics, benefits, limitations and practical project selection." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/blogs/six-sigma-quality-improvement.html" />
+  <meta property="og:image" content="https://muralikrishnanravi.github.io/assets/six-sigma-journey-to-excellence.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ink:#1f2328;--muted:#4b5563;--line:#e5e7eb;--wash:#f8fafc;--blue:#1e3a8a;--blue-soft:#eff3ff;--green:#166534;--green-soft:#edf8f1;--amber:#8a5a00;--amber-soft:#fff7df; }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7}a{color:var(--blue);text-underline-offset:4px}a:hover{color:#172554}a:focus-visible{outline:3px solid #c9a227;outline-offset:3px}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;padding:12px;background:#fff;z-index:5}
+    .topbar{border-bottom:1px solid #f3f4f6}.topbar nav{max-width:1024px;margin:auto;padding:22px 24px;display:flex;justify-content:space-between;gap:24px}.topbar nav a{text-decoration:none;font-size:14px}.brand{font-weight:700;color:var(--ink)}
+    main{max-width:800px;margin:auto;padding:64px 24px 80px}.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:700}.meta{font-size:14px;color:#6b7280;margin:24px 0 32px}h1{font-size:clamp(2.4rem,6vw,3.8rem);letter-spacing:-.045em;line-height:1.12;margin:16px 0}.intro{font-size:21px;line-height:1.65;color:var(--muted)}h2{font-size:25px;line-height:1.35;letter-spacing:-.025em;margin:42px 0 16px}h3{font-size:19px;line-height:1.4;margin:26px 0 10px}.body{font-size:18px;line-height:1.85;color:#374151}.body p{margin:0 0 1.1em}strong{color:var(--ink)}ul,ol{padding-left:24px}li{margin:9px 0}
+    .callout{background:var(--blue-soft);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:18px 20px;margin:28px 0;color:#2d3e73}.callout p{margin:4px 0;color:inherit}.callout.green{background:var(--green-soft);border-color:var(--green);color:#28583a}.callout.amber{background:var(--amber-soft);border-color:var(--amber);color:#66450b}
+    .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.step{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--wash)}.step span{display:grid;width:32px;height:32px;place-items:center;margin-bottom:10px;border-radius:50%;background:var(--blue);color:white;font-size:13px;font-weight:700}.step h3{margin:0 0 6px;font-size:17px}.step p{margin:0;font-size:14px;line-height:1.6;color:var(--muted)}
+    .case-study{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0;background:var(--wash)}.case-study h3{margin-top:0}
+    .article-hero{margin:28px 0 36px}.article-hero img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 12px 30px rgba(31,35,40,.14)}.article-hero figcaption{margin-top:9px;color:#6b7280;font-size:13px}
+    .table-wrap{overflow-x:auto;margin:22px 0;border:1px solid var(--line);border-radius:12px}table{width:100%;min-width:620px;border-collapse:collapse;font-size:15px}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--wash);color:var(--ink)}tr:last-child td{border-bottom:0}
+    .share-actions{display:flex;align-items:center;gap:10px;margin:0 0 32px}.share-actions button,.share-actions a{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;background:#fff;color:#4b5563;text-decoration:none;cursor:pointer}.share-actions button:hover,.share-actions a:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}.share-actions svg{width:18px;height:18px}.share-status{font-size:12px;color:#6b7280}
+    .sources{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;font-size:14px}.sources li{margin:10px 0}footer{border-top:1px solid #f3f4f6;padding:32px 24px;text-align:center;font-size:14px;color:#6b7280}
+    @media(max-width:700px){.steps{grid-template-columns:1fr}.body{font-size:17px}main{padding-top:44px}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to article</a>
+  <header class="topbar">
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#1e3a8a">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All blogs</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article aria-labelledby="post-title">
+      <header>
+        <p class="eyebrow">Quality · Process Improvement</p>
+        <h1 id="post-title">Six Sigma: Why It Matters for Quality and Continuous Improvement</h1>
+        <p class="intro">Six Sigma is a disciplined way to improve the performance of a process by understanding customer needs, measuring defects and variation, testing causes with data, and sustaining better results.</p>
+        <p class="meta">By Muralikrishnan Ravi · <time datetime="2026-12-26">26 December 2026</time></p>
+      </header>
+      <figure class="article-hero">
+        <img src="../assets/six-sigma-journey-to-excellence.png" alt="Six Sigma principles and the five DMAIC stages: Define, Measure, Analyze, Improve and Control, illustrated as a journey toward quality excellence" />
+        <figcaption>Six Sigma connects customer focus and data-driven decisions through the DMAIC improvement cycle.</figcaption>
+      </figure>
+      <div class="share-actions" aria-label="Share this article">
+        <button type="button" class="share-button" aria-label="Share article" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.1M8.7 13.3l6.6 4.1"/></svg></button>
+        <a href="mailto:?subject=Six%20Sigma%20and%20Quality%20Improvement&amp;body=https%3A%2F%2Fmuralikrishnanravi.github.io%2Fblogs%2Fsix-sigma-quality-improvement.html" aria-label="Share by email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        <span class="share-status" role="status" aria-live="polite"></span>
+      </div>
+      <div class="body">
+        <aside class="callout"><strong>In one sentence:</strong> Six Sigma helps teams make important processes more predictable by reducing defects and unwanted variation—not by asking people to work faster or by treating a statistical target as a universal promise.</aside>
+
+        <h2>What is Six Sigma?</h2>
+        <p>The word <strong>sigma</strong> (σ) is the statistical symbol for standard deviation, a measure of how spread out observations are. Six Sigma is both a quality-improvement approach and a set of tools for defining process performance, finding root causes and reducing the chance that outputs fall outside customer or business requirements.</p>
+        <p>The approach was developed at Motorola in the 1980s and later became widely associated with General Electric's enterprise quality programme in the 1990s. Its methods build on earlier statistical process control and quality-management work; it is not a single invention or one certification.</p>
+        <p>You may see “3.4 defects per million opportunities” used as the Six Sigma benchmark. That figure depends on a conventional 1.5-sigma long-term shift assumption and specific statistical definitions. It is not a guaranteed outcome, nor is it meaningful until a team defines a defect, an opportunity, a process boundary and a measurement system.</p>
+
+        <h2>Why does Six Sigma matter?</h2>
+        <ul>
+          <li><strong>Better customer outcomes:</strong> translate customer expectations into measurable requirements and reduce failures customers notice.</li>
+          <li><strong>Less rework and waste:</strong> defects often create repeat work, scrap, returns, support calls and delays that consume capacity.</li>
+          <li><strong>More predictable delivery:</strong> reducing process variation helps teams plan lead times, throughput and service quality with greater confidence.</li>
+          <li><strong>Evidence-based decisions:</strong> teams test causes with data instead of jumping to a preferred solution or relying only on anecdotes.</li>
+          <li><strong>Clear ownership:</strong> process owners, project sponsors and practitioners agree on the problem, expected benefit and control plan.</li>
+          <li><strong>Continuous improvement:</strong> documented baselines and follow-up measures make it easier to see whether a change lasted.</li>
+        </ul>
+        <aside class="callout green"><strong>Where it helps:</strong> repeated, measurable processes with meaningful defects, cost or delays—such as invoice processing, manufacturing yields, claims handling, order fulfilment, incident resolution and software test escapes.</aside>
+
+        <h2>DMAIC: the improvement cycle</h2>
+        <p>For an existing process that is not meeting requirements, Six Sigma teams commonly use <strong>DMAIC</strong>. Each stage produces evidence and a decision; it should not become a paperwork exercise.</p>
+        <div class="steps" aria-label="DMAIC improvement stages">
+          <article class="step"><span>1</span><h3>Define</h3><p>Clarify the customer, problem, scope, process owner, baseline question and measurable project goal.</p></article>
+          <article class="step"><span>2</span><h3>Measure</h3><p>Map the process and validate that data definitions and measurement methods are reliable.</p></article>
+          <article class="step"><span>3</span><h3>Analyze</h3><p>Identify and verify root causes; distinguish correlation from a cause that can be acted upon.</p></article>
+          <article class="step"><span>4</span><h3>Improve</h3><p>Design and pilot changes, assess risks, and compare results with the baseline and requirements.</p></article>
+          <article class="step"><span>5</span><h3>Control</h3><p>Assign a process owner, use control plans and monitoring, and respond when performance drifts.</p></article>
+        </div>
+        <p>For a new product or process, teams may use <strong>DMADV</strong> (Define, Measure, Analyze, Design, Verify), sometimes called Design for Six Sigma. DMAIC improves an existing process; DMADV designs a new one to meet requirements from the start.</p>
+
+        <h2>Useful measures and tools</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Measure or tool</th><th>What it helps answer</th><th>Important caution</th></tr></thead>
+            <tbody>
+              <tr><td>Customer critical-to-quality requirement</td><td>What outcome or specification matters to the customer?</td><td>Do not substitute an easy internal metric for customer value.</td></tr>
+              <tr><td>Defect rate / first-pass yield</td><td>How often does an output fail or pass without rework?</td><td>Define the unit, defect and opportunity consistently.</td></tr>
+              <tr><td>Process map / SIPOC</td><td>Where does the process start and end, and who supplies or receives it?</td><td>Validate the map with people doing the work.</td></tr>
+              <tr><td>Measurement system analysis</td><td>Can the data collection method distinguish real changes?</td><td>Bad measurement creates false confidence in analysis.</td></tr>
+              <tr><td>Control chart</td><td>Is a process stable over time, or is there evidence of special-cause variation?</td><td>Control limits describe process behavior; they are not customer specification limits.</td></tr>
+              <tr><td>Capability analysis</td><td>How does stable process spread compare with specification limits?</td><td>Capability indices require suitable data and a stable process.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Six Sigma and other improvement approaches</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Approach</th><th>Main emphasis</th><th>How it complements Six Sigma</th></tr></thead>
+            <tbody>
+              <tr><td>Six Sigma</td><td>Reduce defects and variation using structured, data-led projects</td><td>Strong for a specific, measurable performance problem</td></tr>
+              <tr><td>Lean</td><td>Improve flow and remove non-value-adding work</td><td>Lean Six Sigma combines flow improvement with variation reduction</td></tr>
+              <tr><td>Kaizen</td><td>Frequent, incremental improvement involving the people doing the work</td><td>Supports everyday improvement; not every improvement needs a formal Six Sigma project</td></tr>
+              <tr><td>Total Quality Management</td><td>Organization-wide customer focus, leadership and quality culture</td><td>Provides a broader management philosophy around methods such as Six Sigma</td></tr>
+              <tr><td>Agile / DevOps</td><td>Short feedback loops and continuous delivery of software value</td><td>Can use process measures and root-cause techniques without adding heavyweight project gates</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>How to introduce Six Sigma responsibly</h2>
+        <ol>
+          <li><strong>Start with customer or business pain.</strong> Select a recurring problem with a clear owner, reliable data and material impact.</li>
+          <li><strong>Set a baseline before choosing a solution.</strong> Define the process boundary, operational definition and measurement period.</li>
+          <li><strong>Use the lightest suitable method.</strong> Apply a quick problem-solving cycle for a small issue; reserve formal DMAIC and advanced statistics for complex, high-value problems.</li>
+          <li><strong>Include process experts.</strong> Work with frontline staff and affected teams; improvement should not be imposed as a hidden performance-management exercise.</li>
+          <li><strong>Test changes safely.</strong> Pilot, check unintended consequences and compare results over an appropriate period.</li>
+          <li><strong>Make the result sustainable.</strong> Transfer ownership, update procedures or automation, and continue monitoring the outcome after the project closes.</li>
+        </ol>
+
+        <h2>Real-world Six Sigma case studies</h2>
+        <p>These examples show both organization-wide adoption and a focused process improvement. They are documented deployments, not evidence that the organizations or processes held a universal “Six Sigma certification.”</p>
+        <section class="case-study" aria-labelledby="mount-sinai-case">
+          <h3 id="mount-sinai-case">Mount Sinai Medical Center: applying Six Sigma across a medical center</h3>
+          <p>Mount Sinai began a Six Sigma program in 2000 to assess its value in a large academic medical center. A 2008 article describes an organization-wide effort with projects addressing patient care as well as business processes and outcomes.</p>
+          <p><strong>Why it matters:</strong> the case illustrates how a method developed in industry can be adapted to healthcare, where the process measures must support patient care rather than optimize speed or cost alone. The article discusses the program and project examples; this summary does not assign unreported numerical results.</p>
+          <p><strong>Evidence:</strong> Robert Chassin, “The Six Sigma Initiative at Mount Sinai Medical Center,” <em>Mount Sinai Journal of Medicine</em>, 2008. <a href="https://doi.org/10.1002/msj.20011">Read the article record and abstract</a>.</p>
+        </section>
+        <section class="case-study" aria-labelledby="baruch-padeh-case">
+          <h3 id="baruch-padeh-case">Baruch Padeh Medical Center: improving the stroke-care pathway</h3>
+          <p>In 2017, the rural hospital in northern Israel used Lean Six Sigma and DMAIC to redesign its acute ischemic stroke pathway. The team combined process observation, measurement, interviews and Gemba work to identify causes of delay.</p>
+          <p><strong>Reported results:</strong> the published case reports a 15.2% increase in intravenous thrombolytic treatment (IV-tPA) administration, a reduction in door-to-computed-tomography time from 52 to 26 minutes, and a reduction in door-to-needle time from 94 to 75 minutes.</p>
+          <p><strong>Evidence and caution:</strong> these are results reported for one hospital’s case study, not a guarantee that another organization will achieve the same changes. B. Tzadok et al., “Lean six sigma and stroke in rural hospital - The case of Baruch Padeh Medical Center,” <em>International Journal of Health Care Quality Assurance</em>, 2022. <a href="https://doi.org/10.1108/IJHCQA-01-2021-0005">Read the article record and abstract</a>.</p>
+        </section>
+        <aside class="callout amber"><strong>Certification is a separate question:</strong> Six Sigma is an improvement methodology, not a single universal organization badge. Belt certifications generally credential individuals. <a href="https://www.iso.org/standard/62413.html">ISO 18404</a> specifies competency requirements for key personnel and organizations implementing Six Sigma and Lean. When an organization claims certification, check the standard, certification body, covered scope and validity; adopting Six Sigma or earning a quality award does not by itself establish certification.</aside>
+
+        <h2>Limitations and common mistakes</h2>
+        <ul>
+          <li><strong>Chasing a “six sigma” score:</strong> the level is not a substitute for a customer-relevant goal or a sound process definition.</li>
+          <li><strong>Overcomplicating small problems:</strong> extensive certification, forms and statistical analysis can cost more than the problem being solved.</li>
+          <li><strong>Confusing correlation with causation:</strong> statistical tools inform judgment; they do not remove the need for process knowledge and validation.</li>
+          <li><strong>Ignoring people and system constraints:</strong> training alone cannot repair poor workflow design, unclear ownership or inadequate tools.</li>
+          <li><strong>Optimizing one measure in isolation:</strong> improving speed at the expense of safety, equity, customer experience or downstream quality is not an improvement.</li>
+          <li><strong>Stopping after the pilot:</strong> gains fade without an accountable process owner, monitoring and a response plan.</li>
+        </ul>
+        <aside class="callout amber"><strong>Bottom line:</strong> Six Sigma matters when it helps an organization solve the right quality problem with trustworthy evidence and sustain the improvement. It is a means to better outcomes—not a goal, a guarantee or a replacement for leadership.</aside>
+
+        <section class="sources" aria-labelledby="sources-heading">
+          <h2 id="sources-heading">Sources &amp; further reading</h2>
+          <ol>
+            <li><a href="https://asq.org/quality-resources/six-sigma">American Society for Quality (ASQ) - Six Sigma</a>.</li>
+            <li><a href="https://asq.org/quality-resources/dmaic">ASQ - DMAIC process definition</a>.</li>
+            <li><a href="https://www.nist.gov/">National Institute of Standards and Technology (NIST) - statistical process and measurement resources</a>.</li>
+            <li><a href="https://www.iso.org/standard/62085.html">ISO 13053-1 - Quantitative methods in process improvement - Six Sigma - DMAIC methodology</a>.</li>
+            <li><a href="https://doi.org/10.1002/msj.20011">Chassin (2008) - The Six Sigma Initiative at Mount Sinai Medical Center</a>.</li>
+            <li><a href="https://doi.org/10.1108/IJHCQA-01-2021-0005">Tzadok et al. (2022) - Lean Six Sigma and stroke in rural hospital: Baruch Padeh Medical Center</a>.</li>
+            <li><a href="https://www.iso.org/standard/62413.html">ISO 18404 - Competencies for key personnel and their organizations in relation to Six Sigma and Lean implementation</a>.</li>
+          </ol>
+        </section>
+      </div>
+    </article>
+    <p style="margin-top:40px"><a href="../index.html#blogs">&larr; Back to blogs</a></p>
+  </main>
+  <script>
+    document.querySelector('.share-button').addEventListener('click', async () => {
+      const status = document.querySelector('.share-status');
+      const data = { title: document.title, url: window.location.href };
+      if (navigator.share) {
+        try { await navigator.share(data); } catch (error) { if (error.name !== 'AbortError') status.textContent = 'Unable to share'; }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(window.location.href);
+        status.textContent = 'Link copied';
+      } else {
+        status.textContent = window.location.href;
+      }
+    });
+  </script>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
