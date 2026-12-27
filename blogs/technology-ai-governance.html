@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="../assets/responsive.css" />
+  <title>Technology &amp; AI Governance: Building Responsible Enterprises | Muralikrishnan Ravi</title>
+  <meta name="description" content="A practical guide to technology and AI governance, enterprise accountability, five governance pillars, industry frameworks and responsible AI adoption." />
+  <link rel="canonical" href="https://muralikrishnanravi.github.io/blogs/technology-ai-governance.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Technology &amp; AI Governance: Building Responsible, Secure and Sustainable Enterprises" />
+  <meta property="og:description" content="How organisations align technology and AI with business value, security, accountability and responsible risk management." />
+  <meta property="og:url" content="https://muralikrishnanravi.github.io/blogs/technology-ai-governance.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { --ink:#1f2328;--muted:#4b5563;--line:#e5e7eb;--wash:#f8fafc;--blue:#1e3a8a;--blue-soft:#eff3ff;--green:#166534;--green-soft:#edf8f1;--amber:#8a5a00;--amber-soft:#fff7df; }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7}a{color:var(--blue);text-underline-offset:4px}a:hover{color:#172554}a:focus-visible{outline:3px solid #c9a227;outline-offset:3px}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;padding:12px;background:#fff;z-index:5}
+    .topbar{border-bottom:1px solid #f3f4f6}.topbar nav{max-width:1024px;margin:auto;padding:22px 24px;display:flex;justify-content:space-between;gap:24px}.topbar nav a{text-decoration:none;font-size:14px}.brand{font-weight:700;color:var(--ink)}
+    main{max-width:800px;margin:auto;padding:64px 24px 80px}.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:700}.meta{font-size:14px;color:#6b7280;margin:24px 0 32px}h1{font-size:clamp(2.4rem,6vw,3.8rem);letter-spacing:-.045em;line-height:1.12;margin:16px 0}.intro{font-size:21px;line-height:1.65;color:var(--muted)}h2{font-size:25px;line-height:1.35;letter-spacing:-.025em;margin:42px 0 16px}h3{font-size:19px;line-height:1.4;margin:26px 0 10px}.body{font-size:18px;line-height:1.85;color:#374151}.body p{margin:0 0 1.1em}strong{color:var(--ink)}ul,ol{padding-left:24px}li{margin:9px 0}
+    .callout{background:var(--blue-soft);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:18px 20px;margin:28px 0;color:#2d3e73}.callout.green{background:var(--green-soft);border-color:var(--green);color:#28583a}.callout.amber{background:var(--amber-soft);border-color:var(--amber);color:#66450b}
+    .table-wrap{overflow-x:auto;margin:22px 0;border:1px solid var(--line);border-radius:12px}table{width:100%;min-width:620px;border-collapse:collapse;font-size:15px}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--wash);color:var(--ink)}tr:last-child td{border-bottom:0}
+    .pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}.pillar{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--wash)}.pillar h3{margin:0 0 8px;color:var(--blue)}.pillar ul{margin:0;padding-left:20px;font-size:15px;line-height:1.65}.pillar li{margin:5px 0}.pillar:last-child{grid-column:1/-1}
+    .steps{counter-reset:step;display:grid;gap:12px;margin:22px 0}.steps li{list-style:none;position:relative;padding:16px 18px 16px 56px;border:1px solid var(--line);border-radius:12px;background:var(--wash);margin:0}.steps li::before{counter-increment:step;content:counter(step);position:absolute;left:16px;top:15px;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--blue);color:white;font-size:13px;font-weight:700}
+    .share-actions{display:flex;align-items:center;gap:10px;margin:0 0 32px}.share-actions button,.share-actions a{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;background:#fff;color:#4b5563;text-decoration:none;cursor:pointer}.share-actions button:hover,.share-actions a:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}.share-actions svg{width:18px;height:18px}.share-status{font-size:12px;color:#6b7280}
+    .sources{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;font-size:14px}.sources li{margin:10px 0}footer{border-top:1px solid #f3f4f6;padding:32px 24px;text-align:center;font-size:14px;color:#6b7280}
+    @media(max-width:700px){.body{font-size:17px}main{padding-top:44px}.pillars{grid-template-columns:1fr}.pillar:last-child{grid-column:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to article</a>
+  <header class="topbar">
+    <nav aria-label="Primary">
+      <a class="brand" href="../index.html">M<span style="color:#1e3a8a">.</span>Ravi</a>
+      <a href="../index.html#blogs">&larr; All blogs</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article aria-labelledby="post-title">
+      <header>
+        <p class="eyebrow">Artificial Intelligence · Technology Governance</p>
+        <h1 id="post-title">Technology &amp; AI Governance: Building Responsible, Secure and Sustainable Enterprises</h1>
+        <p class="intro">As AI changes how organisations make decisions and deliver services, governance helps ensure that technology creates measurable value while remaining secure, accountable, transparent and aligned with organisational responsibilities.</p>
+        <p class="meta">By Muralikrishnan Ravi · <time datetime="2026-12-27">27 December 2026</time></p>
+      </header>
+      <div class="share-actions" aria-label="Share this article">
+        <button type="button" class="share-button" aria-label="Share article" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.1M8.7 13.3l6.6 4.1"/></svg></button>
+        <a href="mailto:?subject=Technology%20and%20AI%20Governance&amp;body=https%3A%2F%2Fmuralikrishnanravi.github.io%2Fblogs%2Ftechnology-ai-governance.html" aria-label="Share by email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        <span class="share-status" role="status" aria-live="polite"></span>
+      </div>
+      <div class="body">
+        <aside class="callout"><strong>The central idea:</strong> Technology governance sets the organisation-wide direction and accountability for technology. AI governance applies those responsibilities to AI systems, their data, models, outputs and impacts throughout their lifecycle.</aside>
+
+        <h2>What is technology governance?</h2>
+        <p>Technology governance establishes the principles, policies, decision rights and oversight mechanisms that guide how an organisation selects, builds, deploys, operates and retires technology. Its purpose is to connect investment and engineering choices to organisational objectives while managing operational, financial, security and regulatory risks.</p>
+        <p>It is broader than an IT policy checklist. Effective governance connects leadership priorities with the decisions teams make about architecture, cloud services, software, data, suppliers and technical debt. It clarifies who can make a decision, who is accountable for its outcome, and how success or risk will be measured.</p>
+        <ul>
+          <li><strong>Enterprise architecture:</strong> shared principles and standards that guide system design and integration.</li>
+          <li><strong>Technology strategy:</strong> investment choices and roadmaps tied to business goals.</li>
+          <li><strong>Lifecycle management:</strong> controlled adoption, operation, upgrades and retirement of technology.</li>
+          <li><strong>Risk and security:</strong> identification, ownership and treatment of technical and operational risks.</li>
+          <li><strong>Cloud and cost governance:</strong> appropriate access, resource use, resilience, compliance and cost visibility.</li>
+          <li><strong>Technical debt:</strong> deliberate management of maintainability and architectural health over time.</li>
+        </ul>
+
+        <h2>Why AI governance needs particular attention</h2>
+        <p>AI systems can produce outputs that are probabilistic, difficult to explain or sensitive to changes in data and context. They may reproduce harmful patterns in their data, expose sensitive information, generate inaccurate content or influence decisions in ways that are hard to detect after deployment. Human review is not automatically effective unless reviewers have the authority, context and time to intervene.</p>
+        <p>AI governance therefore extends existing technology, data, privacy, security and risk controls. It makes responsibilities explicit for system purpose, affected people, acceptable use, model selection, validation, monitoring, incident response and retirement. The level of control should reflect the system’s context and potential impact rather than treating every AI use as equally risky.</p>
+
+        <h2>Five connected pillars</h2>
+        <p>A practical enterprise approach can organise governance around five connected pillars. They work together; a gap in data quality, for example, can undermine model validation and risk reporting.</p>
+        <div class="pillars">
+          <section class="pillar">
+            <h3>1. Technology governance</h3>
+            <ul><li>Enterprise architecture and design standards</li><li>Technology strategy and roadmaps</li><li>Cloud and infrastructure oversight</li><li>Software and lifecycle standards</li></ul>
+          </section>
+          <section class="pillar">
+            <h3>2. AI governance</h3>
+            <ul><li>Responsible AI principles and use policies</li><li>Risk classification and review</li><li>Model validation and monitoring</li><li>Explainability, human oversight and accountability</li></ul>
+          </section>
+          <section class="pillar">
+            <h3>3. Data &amp; security governance</h3>
+            <ul><li>Privacy, protection and permitted use</li><li>Data ownership, lineage and quality</li><li>Identity and access management</li><li>Encryption, integrity and secure handling</li></ul>
+          </section>
+          <section class="pillar">
+            <h3>4. Risk &amp; regulatory governance</h3>
+            <ul><li>Risk assessment and regulatory obligations</li><li>Auditability and evidence retention</li><li>Supplier and third-party risk</li><li>Incident management and reporting</li></ul>
+          </section>
+          <section class="pillar">
+            <h3>5. Business &amp; operational governance</h3>
+            <ul><li>Investment and use-case evaluation</li><li>Cost, benefit and outcome measurement</li><li>Adoption planning and workforce readiness</li><li>Governance performance monitoring</li></ul>
+          </section>
+        </div>
+
+        <h2>Frameworks and standards: useful tools, not substitutes for ownership</h2>
+        <p>Recognised frameworks can help an organisation structure its programme and communicate a common vocabulary. Their purposes differ, and adopting a framework does not by itself establish compliance or guarantee safe outcomes.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Framework or standard</th><th>How it can help</th><th>Important distinction</th></tr></thead>
+            <tbody>
+              <tr><td>NIST AI Risk Management Framework</td><td>Organises AI risk activities around Govern, Map, Measure and Manage.</td><td>A voluntary risk-management framework; tailor its practices to the context.</td></tr>
+              <tr><td>ISO/IEC 42001</td><td>Specifies requirements for establishing and continually improving an AI management system.</td><td>A management-system standard, not a guarantee that every AI output is correct or harmless.</td></tr>
+              <tr><td>COBIT 2019</td><td>Supports enterprise governance and management of information and technology.</td><td>Broader IT governance guidance rather than an AI-specific law.</td></tr>
+              <tr><td>ISO/IEC 27001</td><td>Provides requirements for an information security management system.</td><td>Security management complements, but does not replace, AI-specific impact and model controls.</td></tr>
+              <tr><td>EU AI Act</td><td>Sets legal requirements for covered AI systems and relevant actors within its scope.</td><td>Applicability depends on the system, role, use and legal context; obtain qualified advice.</td></tr>
+              <tr><td>NIST Generative AI Profile</td><td>Applies the AI RMF approach to risks associated with generative AI.</td><td>Use alongside broader security, privacy, product and legal review.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>A practical governance roadmap</h2>
+        <ol class="steps">
+          <li><strong>Set sponsorship and decision rights.</strong> Assign an executive sponsor, accountable owners and a cross-functional forum. Make clear which decisions teams can make and which require escalation.</li>
+          <li><strong>Inventory technology and AI use.</strong> Record systems, models, business purposes, data, suppliers, owners and affected groups—including unsanctioned or embedded AI where it can be identified.</li>
+          <li><strong>Assess context and risk.</strong> Evaluate intended use, potential harms, data sensitivity, security exposure, human reliance and applicable obligations. Use proportionate review tiers, not one blanket approval path.</li>
+          <li><strong>Define controls before deployment.</strong> Set requirements for data handling, evaluation, access, human review, disclosure, logging, fallback behaviour and incident response based on the risk assessment.</li>
+          <li><strong>Validate and approve.</strong> Test performance and limitations in realistic conditions. Document evidence, residual risks, approval conditions and the person accountable for the decision.</li>
+          <li><strong>Monitor, learn and retire.</strong> Track outcomes and changes after release, investigate incidents, update controls when circumstances change and retire systems that no longer meet requirements.</li>
+        </ol>
+
+        <h2>Make oversight operational</h2>
+        <p>Governance is effective when it is part of delivery rather than a separate paperwork exercise. Product, engineering, security, privacy, legal, procurement and business teams should participate at the points where they can influence decisions. A use-case owner remains accountable even when a vendor supplies the model or platform.</p>
+        <p>Useful evidence can include a system inventory, risk assessment, data provenance record, evaluation results, approval decision, monitoring plan and incident log. Keep records proportionate to risk and useful to the people who operate, audit or review the system.</p>
+        <aside class="callout green"><strong>Measure outcomes, not activity alone.</strong> Count whether controls work: whether high-impact systems have named owners, evaluations reflect real use, incidents reach the right teams, monitoring detects meaningful change and remediation closes identified gaps.</aside>
+
+        <h2>Common pitfalls</h2>
+        <ul>
+          <li><strong>Governance as a one-time approval:</strong> AI systems, data and use contexts change; review must continue after launch.</li>
+          <li><strong>Policy without ownership:</strong> a principle is ineffective unless a named role can make decisions and resolve exceptions.</li>
+          <li><strong>Assuming a vendor owns the risk:</strong> supplier assurances matter, but the deploying organisation still needs to understand its own responsibilities and use context.</li>
+          <li><strong>Human oversight in name only:</strong> reviewers need sufficient information, authority and a genuine ability to pause or override a system.</li>
+          <li><strong>Frameworks treated as certification or law:</strong> distinguish guidance, management-system standards and binding legal obligations.</li>
+          <li><strong>Measuring adoption without impact:</strong> usage or cost savings alone do not show that a system is accurate, fair, secure or beneficial.</li>
+        </ul>
+        <aside class="callout amber"><strong>Bottom line:</strong> Good technology and AI governance enables responsible innovation. It aligns systems with organisational goals, gives people clear accountability and makes risks visible across design, deployment and operation. It is an ongoing management capability—not a document or a promise of zero risk.</aside>
+
+        <section class="sources" aria-labelledby="sources-heading">
+          <h2 id="sources-heading">Sources &amp; further reading</h2>
+          <ol>
+            <li><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST - AI Risk Management Framework</a>.</li>
+            <li><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">NIST - Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile</a>.</li>
+            <li><a href="https://www.iso.org/standard/42001">ISO/IEC 42001 - Artificial intelligence management systems</a>.</li>
+            <li><a href="https://www.isaca.org/resources/cobit">ISACA - COBIT resources</a>.</li>
+            <li><a href="https://www.iso.org/standard/27001">ISO/IEC 27001 - Information security management systems</a>.</li>
+            <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai">European Commission - Regulatory framework for artificial intelligence</a>.</li>
+          </ol>
+        </section>
+      </div>
+    </article>
+    <p style="margin-top:40px"><a href="../index.html#blogs">&larr; Back to blogs</a></p>
+  </main>
+  <script>
+    document.querySelector('.share-button').addEventListener('click', async () => {
+      const status = document.querySelector('.share-status');
+      const data = { title: document.title, url: window.location.href };
+      if (navigator.share) {
+        try { await navigator.share(data); } catch (error) { if (error.name !== 'AbortError') status.textContent = 'Unable to share'; }
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(window.location.href);
+        status.textContent = 'Link copied';
+      } else {
+        status.textContent = window.location.href;
+      }
+    });
+  </script>
+  <footer>&copy; 2026 Muralikrishnan Ravi. All rights reserved.</footer>
+</body>
+</html>
